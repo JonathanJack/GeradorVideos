@@ -9,6 +9,7 @@
 //   status                        mostra a configuração atual
 
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { diagnosticar, relatorio } from './voz/diagnostico.mjs';
@@ -64,7 +65,11 @@ try {
       if (!projeto) { console.error('Uso: node tools/voz.mjs gerar projects/<nome> [--provedor kokoro|elevenlabs] [--voz ID] [--velocidade 1.0]'); process.exit(1); }
       const r = await gerarNarracao(raiz, projeto.replace(/\\/g, '/'), opcoesNarracao());
       console.log(JSON.stringify(r, null, 2));
-      console.log(`\nPróximo passo: ajuste duracao e audio ("${r.audio}") no storyboard e alinhe as cenas com ${projeto}/frases.json.`);
+      const arquivo=path.resolve(raiz,projeto,'storyboard.json');
+      const sb=fs.existsSync(arquivo)?JSON.parse(fs.readFileSync(arquivo,'utf8')):null;
+      if(sb?.motor==='stickman'&&sb.cenas?.every(c=>c.frases?.length)&&!flag('sem-alinhar')){
+        execFileSync(process.execPath,[path.join(raiz,'tools','stickman-cenas-alinhar.mjs'),path.dirname(arquivo)],{stdio:'inherit'});
+      }else console.log('Narração pronta. Alinhamento manual quando necessário.');
       break;
     }
     case 'testar': {

@@ -21,7 +21,7 @@ for(const item of manifest){
  if(!res.ok)throw Error('API HTTP '+res.status);
  const info=(await res.json()).query?.pages?.[0]?.imageinfo?.[0];if(!info)throw Error('arquivo não encontrado');
  const m=info.extmetadata||{},license=clean(m.LicenseShortName?.value),author=clean(m.Artist?.value),licenseUrl=clean(m.LicenseUrl?.value);
- if(!/^(CC BY(?:-SA)? [1-4]\\.[0-9]|CC0(?: 1.0)?|Public domain)$/i.test(license))throw Error('licença não aceita: '+license);
+ if(!/^(CC BY(?:-SA)? [1-4]\.[0-9](?: [\w -]+)?|CC0(?: 1.0)?|Public domain)$/i.test(license))throw Error('licença não aceita: '+license);
  if(!author&&!/public domain/i.test(license))throw Error('autor ausente');
  const expected=item.arquivo.endsWith('.svg')?'image/svg+xml':'image/jpeg';
  if(info.mime!==expected)throw Error('MIME inesperado: '+info.mime);
