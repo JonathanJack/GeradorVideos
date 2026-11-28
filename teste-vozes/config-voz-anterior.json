@@ -1,0 +1,12 @@
+{
+    "provedor":  "kokoro",
+    "kokoro":  {
+                   "runtime":  "pytorch",
+                   "voz":  "pm_santa",
+                   "velocidade":  1.1,
+                   "modelo":  "C:\\Users\\Pichau\\.cache\\huggingface\\hub\\models--hexgrad--Kokoro-82M\\snapshots\\f3ff3571791e39611d31c381e3a41a3af07b4987",
+                   "vozes":  "G:\\Ia\\Gerador videos\\.voz\\modelos\\pm_santa.pt",
+                   "whisper":  "small"
+               },
+    "origem":  "Modelos locais existentes, indicados pelo usuário"
+}

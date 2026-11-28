@@ -1,0 +1,27 @@
+NUTTY PUTTY — STICKMAN
+Extraia na raiz do gerador (faça backup de engine/stickman.js). O pacote não contém chaves, áudio ou dependências.
+
+1. No CMD:
+cd /d "G:\Ia\Gerador videos"
+node tools/voz.mjs gerar projects/nutty-putty --provedor elevenlabs --voz d0S17RELIjkqvUSKy7fr
+node tools/stickman-cenas-alinhar.mjs projects/nutty-putty
+node tools/validar.mjs projects/nutty-putty
+npm run preview
+
+2. Abra http://localhost:5173/engine/player.html?projeto=projects/nutty-putty
+
+3. Em outro CMD, na raiz do gerador:
+node tools/render.mjs projects/nutty-putty --previa
+Para a exportação em resolução completa:
+node tools/render.mjs projects/nutty-putty
+
+22 cenas, 786 palavras, duração nominal 300 segundos, 1080x1920, 30 FPS. A duração final depende da voz. O alinhador requer 44 frases; em caso de divergência, não modifica o storyboard. Os desenhos são esquemáticos e não representam fielmente a topografia real. Não há falas inventadas atribuídas à vítima.
+
+Fontes:
+https://www.sltrib.com/news/2018/07/09/nutty-putty-i-really/
+https://www.sltrib.com/news/2018/07/10/nutty-putty-were-going/
+https://www.deseret.com/2009/11/26/20354998/rescuers-committed-to-free-man-from-cave/
+https://www.ksl.com/article/8810404
+https://www.ksl.com/article/8820090
+https://www.abc.net.au/news/2009-11-27/explorer-trapped-upside-down-in-cave-dies/1159334
+https://abcnews.com/Health/man-trapped-utah-cave-limited-time-doctors/story?id=9184843

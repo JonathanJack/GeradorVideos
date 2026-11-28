@@ -1,0 +1,20 @@
+{
+  "nome": "Lucas - Engaging, Captivating and Kind",
+  "voiceId": "7lu3ze7orhWaNeSPowWx",
+  "libraryVoice": "7lu3ze7orhWaNeSPowWx",
+  "idioma": "pt-BR",
+  "genero": "male",
+  "sotaque": "brazilian",
+  "modelo": "eleven_multilingual_v2",
+  "velocidade": 1,
+  "origemRoteiro": "projects/cade-a-borracha-do-pneu-careca/narracao.txt",
+  "frases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "fonteBiblioteca": "https://elevenlabs.io/voice-library?voiceId=7lu3ze7orhWaNeSPowWx"
+}

@@ -1,0 +1,33 @@
+{
+  "provedor": "elevenlabs",
+  "voz": "Lucas - Engaging, Captivating and Kind",
+  "voiceId": "7lu3ze7orhWaNeSPowWx",
+  "idioma": "pt-BR",
+  "genero": "masculino",
+  "sotaque": "brasileiro",
+  "modelo": "eleven_multilingual_v2",
+  "audio": "amostra-lucas-15s.wav",
+  "duracao": 15,
+  "sampleRate": 44100,
+  "canais": 1,
+  "palavras": 52,
+  "frases": 6,
+  "coberturaTempos": 1,
+  "origem": "projects/cade-a-borracha-do-pneu-careca/narracao.txt",
+  "frasesDoRoteiro": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "duracaoOriginal": 15.789569,
+  "ajusteTempo": 1.063271,
+  "observacao": "Ajuste local de ritmo de 1.063271x, preservando o tom, e pausa final para completar 15 segundos.",
+  "picoDbfs": -2.58,
+  "rmsDbfs": -20.07,
+  "amostrasClipadas": 0,
+  "ultimoSomAcimaDeMenos46Db": 14.823,
+  "geradoEm": "2026-11-18T03:48:50.971Z"
+}

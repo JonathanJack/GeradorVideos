@@ -1,0 +1,4 @@
+import fs from 'node:fs';import path from 'node:path';
+const p=process.argv[2];if(!p)throw Error('Uso: node tools/stickman-alinhar.mjs projects/stick-demo');
+const read=f=>JSON.parse(fs.readFileSync(path.join(p,f),'utf8'));const s=read('storyboard.json'),v=read('voz.json');if(s.motor!=='stickman'||!(v.duracao>0)||!v.audio)throw Error('Storyboard ou voz inválidos');
+const duration=Math.ceil(v.duracao*s.formato.fps)/s.formato.fps;const ratio=duration/s.duracao;for(const c of s.cenas){c.inicio*=ratio;c.fim*=ratio;for(const a of [...(c.textos||[]),...(c.personagens||[]).flatMap(p=>p.acoes||[])]){if(a.de!==undefined)a.de*=ratio;if(a.ate!==undefined)a.ate*=ratio;}}s.duracao=duration;s.audio=v.audio;s.palavras='palavras.json';fs.writeFileSync(path.join(p,'storyboard.json'),JSON.stringify(s,null,2));console.log('Storyboard alinhado proporcionalmente; revise os cortes com frases.json.');

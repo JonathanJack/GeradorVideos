@@ -1,0 +1,17 @@
+NUTTY PUTTY — documentário ilustrado 16:9
+Extraia na raiz do gerador. Faça backup de engine/stickman-player.js. Requer atualização Stickman anterior; não altera o motor 3D nem a chave ElevenLabs.
+1. node tools/stickman-fotos.mjs
+Se falhar, baixe o arquivo original em https://commons.wikimedia.org/wiki/File:Jaskinia_Nutty_Putty.jpg e salve em projects/nutty-putty-hibrido/assets/entrada.jpg.
+Crédito: Dave Cawley, 2019, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ (redimensionamento para exibição). A fotografia mostra o local após fechamento. Não é fotografia do resgate.
+2. node tools/voz.mjs gerar projects/nutty-putty-hibrido --provedor elevenlabs --voz d0S17RELIjkqvUSKy7fr
+3. node tools/stickman-cenas-alinhar.mjs projects/nutty-putty-hibrido
+4. npm run preview
+http://localhost:5173/engine/player.html?projeto=projects/nutty-putty-hibrido
+5. Em outro CMD: node tools/render.mjs projects/nutty-putty-hibrido
+Fontes históricas:
+https://www.deseret.com/2009/11/28/20355443/body-will-remain-in-sealed-utah-county-cave/
+https://www.deseret.com/2009/11/26/20354998/rescuers-committed-to-free-man-from-cave/
+https://www.ksl.com/article/8810404
+https://www.ksl.com/article/46523673/cold-theory-of-susan-powell-in-nutty-putty-cave-debunked
+https://www.deseret.com/2009/12/4/20356677/nutty-putty-cave-to-be-sealed-today/
+Mapas e desenhos são esquemáticos. O balão é comentário do narrador, não fala real atribuída a John. A versão inicial tem zoom pontual e cortes estáticos. Não há áudio incluído; será gerado no computador do usuário.

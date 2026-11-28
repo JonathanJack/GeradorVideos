@@ -1,0 +1,10 @@
+{
+  "arquivo": ".env",
+  "variavelEsperada": "ELEVENLABS_API_KEY",
+  "presente": true,
+  "preenchida": true,
+  "autenticacaoElevenLabs": "aceita",
+  "conteudoPreservado": true,
+  "chaveExibida": false,
+  "verificadoEm": "2026-11-18T03:48:50.976Z"
+}

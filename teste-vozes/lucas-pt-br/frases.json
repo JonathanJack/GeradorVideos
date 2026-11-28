@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "texto": "Se o pneu ficou careca, cadê a borracha que sumiu?",
+  "inicio": 0,
+  "fim": 2.426
+ },
+ {
+  "n": 2,
+  "texto": "Ela se soltou em partículas enquanto você rodava.",
+  "inicio": 2.543,
+  "fim": 4.923
+ },
+ {
+  "n": 3,
+  "texto": "O atrito com o asfalto desgasta a superfície do pneu.",
+  "inicio": 4.969,
+  "fim": 7.802
+ },
+ {
+  "n": 4,
+  "texto": "A borracha é arrancada aos poucos, a cada viagem.",
+  "inicio": 7.86,
+  "fim": 10.832
+ },
+ {
+  "n": 5,
+  "texto": "Aqui, ampliamos esses pedacinhos para você enxergar.",
+  "inicio": 10.948,
+  "fim": 13.769
+ },
+ {
+  "n": 6,
+  "texto": "Eles também se misturam à poeira da rua.",
+  "inicio": 13.827,
+  "fim": 15.79
+ }
+]
