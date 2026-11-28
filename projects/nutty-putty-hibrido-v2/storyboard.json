@@ -27,8 +27,8 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-01.svg",
-            "documento": "assets/utah-aereo.jpg",
-            "subtitulo": "Lago Utah e montanhas • fotografia regional",
+            "documento": "assets/nutty-entrada.jpg",
+            "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
             "movimento": "in"
           },
           {
@@ -160,8 +160,8 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-05.svg",
-            "documento": "assets/utah-panorama.jpg",
-            "subtitulo": "Lago Utah • fotografia de 2024, não da entrada",
+            "documento": "assets/nutty-entrada.jpg",
+            "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
             "movimento": "in"
           },
           {
@@ -254,8 +254,8 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-08.svg",
-            "documento": "assets/caverna.jpg",
-            "subtitulo": "Timpanogos Cave, Utah • outra caverna",
+            "documento": "assets/nutty-mapa.jpg",
+            "subtitulo": "Mapa publicado da Nutty Putty • The Salt Lake Tribune",
             "movimento": "in"
           },
           {
@@ -320,8 +320,8 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-10.svg",
-            "documento": "assets/explorador.jpg",
-            "subtitulo": "Espeleologia • fotografia ilustrativa, não do acidente",
+            "documento": "assets/nutty-mapa.jpg",
+            "subtitulo": "Mapa publicado da Nutty Putty • The Salt Lake Tribune",
             "movimento": "in"
           },
           {
@@ -751,8 +751,8 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-23.svg",
-            "documento": "assets/utah-panorama.jpg",
-            "subtitulo": "Lago Utah • fotografia de 2024, não da entrada",
+            "documento": "assets/nutty-entrada.jpg",
+            "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
             "movimento": "in"
           },
           {
@@ -829,8 +829,8 @@
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-25.svg",
-            "documento": "assets/utah-panorama.jpg",
-            "subtitulo": "Lago Utah • fotografia de 2024, não da entrada",
+            "documento": "assets/nutty-entrada.jpg",
+            "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
             "movimento": "in"
           }
         ]

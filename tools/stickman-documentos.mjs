@@ -8,6 +8,14 @@ const clean=s=>String(s||'').replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').trim()
 const credits={};let failures=0;
 for(const item of manifest){
  try{
+ if(item.url){
+ const image=await fetch(item.url,{headers,signal:AbortSignal.timeout(30000)});
+ if(!image.ok||!image.headers.get('content-type')?.startsWith('image/jpeg'))throw Error('HTTP '+image.status);
+ const bytes=Buffer.from(await image.arrayBuffer());if(!bytes.length||bytes.length>25*1024*1024)throw Error('tamanho inválido');
+ await fs.writeFile(path.join(assets,item.arquivo),bytes);
+ credits['assets/'+item.arquivo]={autor:item.autor,licenca:item.licenca,fonte:item.fonte,rotulo:item.rotulo};
+ console.log('OK (prévia; direitos pendentes)',item.arquivo);continue;
+ }
  const q=new URLSearchParams({action:'query',titles:'File:'+item.titulo,prop:'imageinfo',iiprop:'url|mime|extmetadata',format:'json',formatversion:'2'});
  const res=await fetch('https://commons.wikimedia.org/w/api.php?'+q,{headers,signal:AbortSignal.timeout(30000)});
  if(!res.ok)throw Error('API HTTP '+res.status);
