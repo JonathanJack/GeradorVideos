@@ -1,0 +1,15 @@
+{
+  "nomeCanal": "Como Funciona 3D",
+  "idioma": "pt-BR",
+  "nicho": "processos de construção e como as coisas funcionam",
+  "tom": "curioso, direto e amigável; frases curtas; conversa com você",
+  "estiloNarracao": "narrador único, voz local gratuita em português brasileiro",
+  "elenco": { "guia": "construtor", "especialista": "engenheira", "ajudante": "servente", "curiosos": ["homem", "mulher"] },
+  "estiloVisual": { "horario": "dia", "chao": "terra", "regra": "animação low-poly colorida; cenário urbano; materiais e equipes trabalhando em cada etapa" },
+  "mecanismoUnico": "você acompanha a construção passo a passo; cada etapa resolve o problema anterior",
+  "abertura": "pergunta intrigante no primeiro instante",
+  "fechamento": "responde ao gancho e faz uma pergunta específica com convite para comentar",
+  "capa": "obra em destaque, personagem expressivo e pergunta curta",
+  "postagem": { "hashtagsFixas": ["#shorts", "#ComoFunciona"], "videoRelacionado": "", "linkFixo": "" },
+  "duracaoPadraoSegundos": 60
+}

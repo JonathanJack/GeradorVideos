@@ -1,0 +1,17 @@
+{
+  "provedor": "elevenlabs",
+  "kokoro": {
+    "runtime": "pytorch",
+    "voz": "pm_santa",
+    "velocidade": 1.1,
+    "modelo": "C:\\Users\\Pichau\\.cache\\huggingface\\hub\\models--hexgrad--Kokoro-82M\\snapshots\\f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "vozes": "G:\\Ia\\Gerador videos\\.voz\\modelos\\pm_santa.pt",
+    "whisper": "small"
+  },
+  "origem": "ElevenLabs; voz Jonas (PT-BR), ID solicitado no projeto do castelo.",
+  "elevenlabs": {
+    "voiceId": "wTABSOIKENuRDeLiHYDF",
+    "modelId": "eleven_multilingual_v2",
+    "velocidade": 1
+  }
+}
