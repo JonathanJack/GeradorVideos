@@ -29,18 +29,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-01.svg",
             "documento": "assets/nutty-entrada.jpg",
             "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-01.svg",
             "documento": "assets/utah-mapa.svg",
             "subtitulo": "Mapa geográfico de Utah",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-01.svg",
             "subtitulo": "Uma aventura que não terminou",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           }
         ]
       }
@@ -94,19 +97,22 @@
           {
             "arte": "../nutty-putty-hibrido/assets/cena-03.svg",
             "subtitulo": "Uma visita em família",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-03.svg",
             "documento": "assets/utah-aereo.jpg",
             "subtitulo": "Lago Utah e montanhas • fotografia regional",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-03.svg",
             "documento": "assets/utah-panorama.jpg",
             "subtitulo": "Lago Utah • fotografia de 2024, não da entrada",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           }
         ]
       }
@@ -196,18 +202,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-06.svg",
             "documento": "assets/explorador.jpg",
             "subtitulo": "Espeleologia • fotografia ilustrativa, não do acidente",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-06.svg",
             "subtitulo": "O kit de um explorador",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-06.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           }
         ]
       }
@@ -228,13 +237,15 @@
           {
             "arte": "../nutty-putty-hibrido/assets/cena-07.svg",
             "subtitulo": "A natureza não oferece botão de desfazer",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-07.svg",
             "documento": "assets/explorador.jpg",
             "subtitulo": "Espeleologia • fotografia ilustrativa, não do acidente",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           }
         ]
       }
@@ -256,18 +267,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-08.svg",
             "documento": "assets/nutty-mapa.jpg",
             "subtitulo": "Mapa publicado da Nutty Putty • The Salt Lake Tribune",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-08.svg",
             "documento": "assets/estalactite.jpg",
             "subtitulo": "Timpanogos Cave • fotografia ilustrativa",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-08.svg",
             "subtitulo": "Uma rede de passagens",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           }
         ]
       }
@@ -322,18 +336,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-10.svg",
             "documento": "assets/nutty-mapa.jpg",
             "subtitulo": "Mapa publicado da Nutty Putty • The Salt Lake Tribune",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-10.svg",
             "subtitulo": "24 de novembro de 2009",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-10.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/aproximacao.jpg"
           }
         ]
       }
@@ -355,18 +372,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-11.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-11.svg",
             "subtitulo": "Espaço insuficiente",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-11.svg",
             "documento": "assets/estalactite.jpg",
             "subtitulo": "Timpanogos Cave • fotografia ilustrativa",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           }
         ]
       }
@@ -388,18 +408,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-12.svg",
             "documento": "assets/diagrama.jpg",
             "subtitulo": "Diagrama publicado em 2025 • reconstrução, não levantamento oficial",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-12.svg",
             "subtitulo": "Ilustração • sem escala",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-12.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           }
         ]
       }
@@ -420,19 +443,22 @@
           {
             "arte": "../nutty-putty-hibrido/assets/cena-13.svg",
             "subtitulo": "Pedido de socorro",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-13.svg",
-            "documento": "assets/resgate.jpg",
-            "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "out"
+            "documento": "assets/resgate-peru.jpg",
+            "subtitulo": "Resgate em outra caverna • Peru",
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-13.svg",
             "documento": "assets/maca.jpg",
             "subtitulo": "Treinamento de resgate • imagem ilustrativa",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -452,20 +478,23 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-14.svg",
-            "documento": "assets/resgate.jpg",
-            "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "in"
+            "documento": "assets/resgate-apoio.jpg",
+            "subtitulo": "Acampamento de resgate em outra caverna • Alemanha, 2014",
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-14.svg",
-            "documento": "assets/maca.jpg",
-            "subtitulo": "Treinamento de resgate • imagem ilustrativa",
-            "movimento": "out"
+            "documento": "assets/resgate-transporte.jpg",
+            "subtitulo": "Transporte de resgate em outra caverna • Alemanha, 2014",
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-14.svg",
             "subtitulo": "Mais de 130 voluntários",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -487,19 +516,22 @@
             "arte": "../nutty-putty-hibrido/assets/cena-15.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-15.svg",
             "documento": "assets/resgate.jpg",
             "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/exploracao-close.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-15.svg",
             "documento": "assets/estalactite.jpg",
             "subtitulo": "Timpanogos Cave • fotografia ilustrativa",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/exploracao.jpg"
           }
         ]
       }
@@ -519,20 +551,23 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-16.svg",
-            "documento": "assets/maca.jpg",
-            "subtitulo": "Treinamento de resgate • imagem ilustrativa",
-            "movimento": "in"
+            "documento": "assets/resgate-cabos.jpg",
+            "subtitulo": "Equipamento de resgate • Alemanha, 2014",
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-16.svg",
             "documento": "assets/resgate.jpg",
             "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-16.svg",
             "subtitulo": "Cordas e equipamentos",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -587,18 +622,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-18.svg",
             "documento": "assets/diagrama.jpg",
             "subtitulo": "Diagrama publicado em 2025 • reconstrução, não levantamento oficial",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-18.svg",
-            "documento": "assets/maca.jpg",
-            "subtitulo": "Treinamento de resgate • imagem ilustrativa",
-            "movimento": "out"
+            "documento": "assets/resgate-peru-2.jpg",
+            "subtitulo": "Resgate em outra caverna • Peru",
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-18.svg",
             "subtitulo": "Um resgate tecnicamente difícil",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -618,21 +656,24 @@
         "planos": [
           {
             "arte": "../nutty-putty-hibrido/assets/cena-19.svg",
-            "documento": "assets/resgate.jpg",
-            "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "in"
+            "documento": "assets/resgate-entrada.jpg",
+            "subtitulo": "Operação de resgate em outra caverna • Alemanha, 2014",
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-19.svg",
-            "documento": "assets/maca.jpg",
-            "subtitulo": "Treinamento de resgate • imagem ilustrativa",
-            "movimento": "out"
+            "documento": "assets/resgate-peru-3.jpg",
+            "subtitulo": "Resgate em outra caverna • Peru",
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-19.svg",
             "documento": "assets/utah-aereo.jpg",
             "subtitulo": "Lago Utah e montanhas • fotografia regional",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -653,19 +694,22 @@
           {
             "arte": "../nutty-putty-hibrido/assets/cena-20.svg",
             "subtitulo": "27 horas de esforços",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-20.svg",
             "documento": "assets/resgate.jpg",
             "subtitulo": "Treinamento de resgate em Zion • não é a operação de 2009",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-20.svg",
             "documento": "assets/diagrama.jpg",
             "subtitulo": "Diagrama publicado em 2025 • reconstrução, não levantamento oficial",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/equipamentos.jpg"
           }
         ]
       }
@@ -753,19 +797,22 @@
             "arte": "../nutty-putty-hibrido/assets/cena-23.svg",
             "documento": "assets/nutty-entrada.jpg",
             "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/memorial.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-23.svg",
             "documento": "assets/utah-aereo.jpg",
             "subtitulo": "Lago Utah e montanhas • fotografia regional",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/memorial.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-23.svg",
             "documento": "assets/utah-nebo.jpg",
             "subtitulo": "Vista aérea regional • Utah",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/memorial.jpg"
           }
         ]
       }
@@ -787,18 +834,21 @@
             "arte": "../nutty-putty-hibrido/assets/cena-24.svg",
             "documento": "assets/explorador.jpg",
             "subtitulo": "Espeleologia • fotografia ilustrativa, não do acidente",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-24.svg",
             "documento": "assets/caverna.jpg",
             "subtitulo": "Timpanogos Cave, Utah • outra caverna",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-24.svg",
             "subtitulo": "O que podemos aprender",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/planejamento.jpg"
           }
         ]
       }
@@ -819,19 +869,22 @@
           {
             "arte": "../nutty-putty-hibrido/assets/cena-25.svg",
             "subtitulo": "Em memória de John Edward Jones",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/memorial-final.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-25.svg",
             "documento": "assets/utah-nebo.jpg",
             "subtitulo": "Vista aérea regional • Utah",
-            "movimento": "out"
+            "movimento": "out",
+            "ilustracao": "assets/geradas/memorial.jpg"
           },
           {
             "arte": "../nutty-putty-hibrido/assets/cena-25.svg",
             "documento": "assets/nutty-entrada.jpg",
             "subtitulo": "Entrada selada da Nutty Putty • registro de 2019",
-            "movimento": "in"
+            "movimento": "in",
+            "ilustracao": "assets/geradas/memorial-final.jpg"
           }
         ]
       }
