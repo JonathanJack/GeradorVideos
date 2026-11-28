@@ -1,0 +1,6125 @@
+{
+  "versao": 1,
+  "titulo": "Cadê a borracha do pneu careca?",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "duracao": 60,
+  "audio": "narracao-mix.wav",
+  "palavras": "palavras.json",
+  "legendas": {
+    "ativo": false
+  },
+  "ambiente": {
+    "fundo": "cidade",
+    "chao": "concreto",
+    "horario": "dia",
+    "clima": "limpo",
+    "decoracao": false,
+    "nuvens": true
+  },
+  "qualidade": "alta",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.52,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "novo-borracha",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            1.0125,
+            0
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.4,
+              1.4,
+              0.4
+            ],
+            "cor": "#343b43",
+            "apoiada": false
+          },
+          "anim": {
+            "pulsa": 0.003
+          }
+        },
+        {
+          "id": "novo-taco0",
+          "asset": "forma",
+          "pos": [
+            -0.2799999999999999,
+            1.0125,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                -90
+              ],
+              [
+                60,
+                -90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco1",
+          "asset": "forma",
+          "pos": [
+            -0.3500308300896161,
+            1.3645687577758825,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                -67.5
+              ],
+              [
+                60,
+                -67.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco2",
+          "asset": "forma",
+          "pos": [
+            -0.5494617613083762,
+            1.6630382386916236,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                -45
+              ],
+              [
+                60,
+                -45
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco3",
+          "asset": "forma",
+          "pos": [
+            -0.8479312422241173,
+            1.862469169910384,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                -22.5
+              ],
+              [
+                60,
+                -22.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco4",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            1.9325,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco5",
+          "asset": "forma",
+          "pos": [
+            -1.5520687577758825,
+            1.862469169910384,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                22.5
+              ],
+              [
+                60,
+                22.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco6",
+          "asset": "forma",
+          "pos": [
+            -1.8505382386916236,
+            1.6630382386916236,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                45
+              ],
+              [
+                60,
+                45
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco7",
+          "asset": "forma",
+          "pos": [
+            -2.049969169910384,
+            1.3645687577758827,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                67.5
+              ],
+              [
+                60,
+                67.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco8",
+          "asset": "forma",
+          "pos": [
+            -2.12,
+            1.0125000000000002,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco9",
+          "asset": "forma",
+          "pos": [
+            -2.049969169910384,
+            0.6604312422241174,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                112.5
+              ],
+              [
+                60,
+                112.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco10",
+          "asset": "forma",
+          "pos": [
+            -1.8505382386916238,
+            0.3619617613083763,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                135
+              ],
+              [
+                60,
+                135
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco11",
+          "asset": "forma",
+          "pos": [
+            -1.5520687577758832,
+            0.16253083008961633,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                157.5
+              ],
+              [
+                60,
+                157.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco12",
+          "asset": "forma",
+          "pos": [
+            -1.2000000000000002,
+            0.09249999999999992,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                180
+              ],
+              [
+                60,
+                180
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco13",
+          "asset": "forma",
+          "pos": [
+            -0.8479312422241172,
+            0.16253083008961622,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                202.5
+              ],
+              [
+                60,
+                202.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco14",
+          "asset": "forma",
+          "pos": [
+            -0.5494617613083763,
+            0.3619617613083761,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                225
+              ],
+              [
+                60,
+                225
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-taco15",
+          "asset": "forma",
+          "pos": [
+            -0.35003083008961633,
+            0.6604312422241168,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.26,
+              0.065,
+              0.44
+            ],
+            "cor": "#10151a",
+            "apoiada": false
+          },
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                247.5
+              ],
+              [
+                60,
+                247.5
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-aro",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            1.0125,
+            0.27
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.95,
+              0.065,
+              0.95
+            ],
+            "cor": "#bacbd4",
+            "brilho": true,
+            "apoiada": false
+          },
+          "anim": {
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ],
+            "eixo": "x"
+          }
+        },
+        {
+          "id": "novo-raio0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            1.0125,
+            0.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": 0,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "novo-raio1",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            1.0125,
+            0.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": 0,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "careca-borracha",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.96,
+            0
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.4,
+              1.4,
+              0.4
+            ],
+            "cor": "#24282f",
+            "apoiada": false
+          },
+          "anim": {
+            "pulsa": 0.003
+          }
+        },
+        {
+          "id": "careca-aro",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.96,
+            0.27
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.95,
+              0.065,
+              0.95
+            ],
+            "cor": "#bacbd4",
+            "brilho": true,
+            "apoiada": false
+          },
+          "anim": {
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ],
+            "eixo": "x"
+          }
+        },
+        {
+          "id": "careca-raio0",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.96,
+            0.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": 0,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "careca-raio1",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.96,
+            0.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": 0,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lasca",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.13,
+            0.25
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.12,
+              0.06,
+              0.13
+            ],
+            "cor": "#171b20",
+            "apoiada": false
+          },
+          "aparece": 2.05,
+          "movimentos": [
+            {
+              "de": 2.05,
+              "ate": 3.52,
+              "para": [
+                -0.3,
+                0.8
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            -1.2,
+            0.18,
+            0
+          ],
+          "destino": [
+            -0.6,
+            0.1,
+            0.6
+          ],
+          "de": 2.05,
+          "ate": 3.52,
+          "taxa": 14,
+          "tamanho": 0.035
+        }
+      ],
+      "textos": [
+        {
+          "texto": "O pneu se desgasta",
+          "de": 0,
+          "ate": 3.52,
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          2.4,
+          2.8,
+          11
+        ],
+        "olha": [
+          0,
+          0.9,
+          0
+        ],
+        "fov": 43
+      },
+      "elementos": [
+        {
+          "tipo": "etiqueta",
+          "texto": "NOVO",
+          "pos": [
+            0.25,
+            0.64
+          ],
+          "tamanho": 0.85,
+          "de": 0,
+          "ate": 3.52
+        },
+        {
+          "tipo": "etiqueta",
+          "texto": "CARECA",
+          "pos": [
+            0.75,
+            0.64
+          ],
+          "tamanho": 0.85,
+          "de": 0,
+          "ate": 3.52
+        }
+      ]
+    },
+    {
+      "inicio": 3.52,
+      "fim": 7.2,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "carro",
+          "asset": "carro_hatch",
+          "pos": [
+            -5,
+            0,
+            1
+          ],
+          "params": {
+            "color": "#299bc2"
+          },
+          "movimentos": [
+            {
+              "de": 3.52,
+              "ate": 7.2,
+              "para": [
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            -1,
+            0.2,
+            4.8
+          ],
+          "movimentos": [
+            {
+              "de": 3.52,
+              "ate": 7.2,
+              "para": [
+                1,
+                4.8
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": {
+            "ancora": "carro",
+            "desloca": [
+              -0.9,
+              0.11,
+              -1.2
+            ]
+          },
+          "destino": {
+            "ancora": "carro",
+            "desloca": [
+              -0.9,
+              0.1,
+              -2.1
+            ]
+          },
+          "de": 3.52,
+          "ate": 7.2,
+          "taxa": 22,
+          "tamanho": 0.035
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            3,
+            1.25,
+            9
+          ],
+          "olha": [
+            -1,
+            0.65,
+            1
+          ]
+        },
+        "para": {
+          "pos": [
+            5,
+            1,
+            7
+          ],
+          "olha": [
+            2,
+            0.5,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "inicio": 7.2,
+      "fim": 10.74,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "asfalto-detalhe",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.015,
+              3
+            ],
+            "cor": "#7b8589"
+          }
+        },
+        {
+          "id": "grao0",
+          "asset": "forma",
+          "pos": [
+            0.7,
+            0.09,
+            0.8
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao1",
+          "asset": "forma",
+          "pos": [
+            -0.4,
+            0.09,
+            1.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao2",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.09,
+            1.7
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao3",
+          "asset": "forma",
+          "pos": [
+            -1.1,
+            0.09,
+            0.4
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "roda-borracha",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.4,
+              1.4,
+              0.4
+            ],
+            "cor": "#343b43",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            0.86
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.1400000000000001
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-aro",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.27
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.95,
+              0.065,
+              0.95
+            ],
+            "cor": "#bacbd4",
+            "brilho": true,
+            "apoiada": false
+          },
+          "anim": {
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ],
+            "eixo": "x"
+          }
+        },
+        {
+          "id": "roda-raio0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "roda-raio1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lateral-carro",
+          "asset": "forma",
+          "pos": [
+            0,
+            1.8,
+            0.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              3,
+              0.8,
+              1
+            ],
+            "cor": "#299bc2"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            2.2,
+            0.06,
+            1.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 7.2,
+              "ate": 10.74
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 7.2,
+              "alvo": "camera"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            0,
+            0.1,
+            1
+          ],
+          "destino": [
+            1.6,
+            0.12,
+            1.8
+          ],
+          "de": 7.2,
+          "ate": 10.74,
+          "taxa": 35,
+          "tamanho": 0.035,
+          "dispersao": 0.07,
+          "espalha": 0.28
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            2.4,
+            0.7,
+            5
+          ],
+          "olha": [
+            0,
+            0.5,
+            1
+          ]
+        },
+        "para": {
+          "pos": [
+            1.4,
+            0.32,
+            3.3
+          ],
+          "olha": [
+            0,
+            0.22,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "inicio": 10.74,
+      "fim": 14.06,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "asfalto-detalhe",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.015,
+              3
+            ],
+            "cor": "#7b8589"
+          }
+        },
+        {
+          "id": "grao0",
+          "asset": "forma",
+          "pos": [
+            0.7,
+            0.09,
+            0.8
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao1",
+          "asset": "forma",
+          "pos": [
+            -0.4,
+            0.09,
+            1.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao2",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.09,
+            1.7
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao3",
+          "asset": "forma",
+          "pos": [
+            -1.1,
+            0.09,
+            0.4
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "roda-borracha",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.4,
+              1.4,
+              0.4
+            ],
+            "cor": "#343b43",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            0.86
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-sulco2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.1400000000000001
+          ],
+          "params": {
+            "tipo": "toro",
+            "tamanho": [
+              1.7,
+              1.7,
+              0.16
+            ],
+            "cor": "#101419",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z"
+          }
+        },
+        {
+          "id": "roda-aro",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.27
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.95,
+              0.065,
+              0.95
+            ],
+            "cor": "#bacbd4",
+            "brilho": true,
+            "apoiada": false
+          },
+          "anim": {
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ],
+            "eixo": "x"
+          }
+        },
+        {
+          "id": "roda-raio0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "roda-raio1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.99,
+            1.33
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.12,
+              1.02,
+              0.06
+            ],
+            "cor": "#5b6a78",
+            "apoiada": false
+          },
+          "anim": {
+            "gira": -170,
+            "eixo": "z",
+            "giro": [
+              [
+                0,
+                90
+              ],
+              [
+                60,
+                90
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lateral-carro",
+          "asset": "forma",
+          "pos": [
+            0,
+            1.8,
+            0.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              3,
+              0.8,
+              1
+            ],
+            "cor": "#299bc2"
+          }
+        },
+        {
+          "id": "lasca-proxima",
+          "asset": "forma",
+          "pos": [
+            0.2,
+            0.13,
+            1.2
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.11,
+              0.05,
+              0.13
+            ],
+            "cor": "#14191d",
+            "apoiada": false
+          },
+          "aparece": 10.94,
+          "movimentos": [
+            {
+              "de": 10.94,
+              "ate": 14.06,
+              "para": [
+                1.4,
+                1.65
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            1.9,
+            0.06,
+            0.5
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 10.74,
+              "ate": 14.06
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 10.74,
+              "alvo": "camera"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            0,
+            0.1,
+            1
+          ],
+          "destino": [
+            1.2,
+            0.11,
+            1.6
+          ],
+          "de": 10.74,
+          "ate": 14.06,
+          "taxa": 30,
+          "tamanho": 0.035,
+          "arco": 0.18,
+          "espalha": 0.2
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          1,
+          0.22,
+          3.1
+        ],
+        "olha": [
+          0.1,
+          0.2,
+          1
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 14.06,
+      "fim": 17.58,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "asfalto-detalhe",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.015,
+              3
+            ],
+            "cor": "#7b8589"
+          }
+        },
+        {
+          "id": "grao0",
+          "asset": "forma",
+          "pos": [
+            0.7,
+            0.09,
+            0.8
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao1",
+          "asset": "forma",
+          "pos": [
+            -0.4,
+            0.09,
+            1.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao2",
+          "asset": "forma",
+          "pos": [
+            1.2,
+            0.09,
+            1.7
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "grao3",
+          "asset": "forma",
+          "pos": [
+            -1.1,
+            0.09,
+            0.4
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.045,
+              0.018,
+              0.035
+            ],
+            "cor": "#bbc3c5",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            0.1,
+            0.08,
+            1.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": true
+          },
+          "movimentos": [
+            {
+              "de": 14.06,
+              "ate": 17.58,
+              "para": [
+                0.5,
+                1.45
+              ]
+            }
+          ],
+          "anim": {
+            "escala": [
+              [
+                14.06,
+                0.2
+              ],
+              [
+                15.82,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            -1,
+            0.11,
+            1
+          ],
+          "destino": [
+            1.6,
+            0.11,
+            1.6
+          ],
+          "de": 14.06,
+          "ate": 17.58,
+          "taxa": 12,
+          "tamanho": 0.022
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            1.5,
+            0.7,
+            4
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            0.9,
+            0.32,
+            2.6
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 17.58,
+      "fim": 20.58,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            0.1,
+            0.205,
+            2.65
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 17.58,
+              "ate": 20.58,
+              "para": [
+                0.8,
+                3.05
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            -1,
+            0.15,
+            2.5
+          ],
+          "destino": [
+            1.5,
+            0.13,
+            3.1
+          ],
+          "de": 17.58,
+          "ate": 20.58,
+          "taxa": 17,
+          "tamanho": 0.035
+        },
+        {
+          "material": "poeira",
+          "origem": [
+            0.3,
+            0.12,
+            2.7
+          ],
+          "de": 17.58,
+          "ate": 20.58,
+          "taxa": 10,
+          "tamanho": 0.08,
+          "subida": 0.15,
+          "vento": 0.25
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          3.4,
+          1.4,
+          7
+        ],
+        "olha": [
+          0.6,
+          0.35,
+          3
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 20.58,
+      "fim": 23.58,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "solo-lateral",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.2,
+            5.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.025,
+              2
+            ],
+            "cor": "#8aa86f"
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.16,
+            3.15
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 20.58,
+              "ate": 23.58,
+              "para": [
+                0.7,
+                3.3
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        },
+        {
+          "id": "solo-residuo0",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0.25,
+            5.1
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.09,
+              0.04,
+              0.11
+            ],
+            "cor": "#272a2d",
+            "apoiada": false
+          },
+          "aparece": 20.58
+        },
+        {
+          "id": "solo-residuo1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.25,
+            5.1
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.09,
+              0.04,
+              0.11
+            ],
+            "cor": "#272a2d",
+            "apoiada": false
+          },
+          "aparece": 21.029999999999998
+        },
+        {
+          "id": "solo-residuo2",
+          "asset": "forma",
+          "pos": [
+            1,
+            0.25,
+            5.1
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.09,
+              0.04,
+              0.11
+            ],
+            "cor": "#272a2d",
+            "apoiada": false
+          },
+          "aparece": 21.479999999999997
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            1.8,
+            0.225,
+            4.7
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 20.58,
+              "ate": 23.58
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 20.58,
+              "alvo": "camera"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            -0.5,
+            0.18,
+            3.2
+          ],
+          "destino": [
+            0.5,
+            0.31,
+            5.1
+          ],
+          "de": 20.58,
+          "ate": 23.58,
+          "taxa": 15,
+          "tamanho": 0.035,
+          "arco": 0.18
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          4,
+          2.3,
+          9
+        ],
+        "olha": [
+          0.3,
+          0.7,
+          4
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 23.58,
+      "fim": 26.58,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "carro",
+          "asset": "carro_hatch",
+          "pos": [
+            -5,
+            0,
+            0
+          ],
+          "params": {
+            "color": "#299bc2"
+          },
+          "movimentos": [
+            {
+              "de": 23.58,
+              "ate": 26.58,
+              "para": [
+                4,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            0.4,
+            0.2,
+            4.7
+          ],
+          "movimentos": [
+            {
+              "de": 23.58,
+              "ate": 26.58,
+              "para": [
+                2.3,
+                4.7
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.12,
+            1
+          ],
+          "de": 23.58,
+          "ate": 26.58,
+          "taxa": 16,
+          "tamanho": 0.09,
+          "subida": 0.6,
+          "vento": 0.5
+        },
+        {
+          "material": "asfalto",
+          "origem": [
+            0,
+            0.1,
+            1
+          ],
+          "destino": [
+            1.5,
+            0.1,
+            1.8
+          ],
+          "de": 23.58,
+          "ate": 26.58,
+          "taxa": 12,
+          "tamanho": 0.025
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          5,
+          1.3,
+          9
+        ],
+        "olha": [
+          0.4,
+          0.95,
+          1.8
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 26.58,
+      "fim": 29.8,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "pista-molhada",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              24,
+              0.012,
+              6.5
+            ],
+            "cor": "#435765",
+            "brilho": true
+          },
+          "opacidade": 0.8
+        },
+        {
+          "id": "poca0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.08,
+            1.8
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.6,
+              0.016,
+              1.6
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0.08,
+            2.5
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              2.2,
+              0.016,
+              2.2
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca2",
+          "asset": "forma",
+          "pos": [
+            4.1,
+            0.08,
+            1.6
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.4,
+              0.016,
+              1.4
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "reflexo-raso",
+          "asset": "forma",
+          "pos": [
+            0.6,
+            0.1,
+            1.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.1,
+              0.012,
+              2.2
+            ],
+            "cor": "#c5dfdf"
+          },
+          "opacidade": 0.32,
+          "anim": {
+            "oscila": {
+              "eixo": "x",
+              "amp": 0.05,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "carro",
+          "asset": "carro_hatch",
+          "pos": [
+            -5,
+            0,
+            0.5
+          ],
+          "params": {
+            "color": "#299bc2"
+          },
+          "movimentos": [
+            {
+              "de": 26.58,
+              "ate": 29.8,
+              "para": [
+                3,
+                0.5
+              ]
+            }
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            -0.5,
+            0.2,
+            4.8
+          ],
+          "movimentos": [
+            {
+              "de": 26.58,
+              "ate": 29.8,
+              "para": [
+                1,
+                4.8
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -8,
+              0.14,
+              3.07
+            ],
+            [
+              5,
+              0.14,
+              3.07
+            ]
+          ],
+          "de": 26.58,
+          "ate": 29.8,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 2.4,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -8,
+              0.16,
+              3.08
+            ],
+            [
+              5,
+              0.16,
+              3.08
+            ]
+          ],
+          "de": 26.58,
+          "ate": 29.8,
+          "taxa": 8,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        },
+        {
+          "material": "agua",
+          "origem": [
+            1,
+            0.2,
+            0.8
+          ],
+          "destino": [
+            2,
+            0.1,
+            2.9
+          ],
+          "de": 26.58,
+          "ate": 29.8,
+          "taxa": 35,
+          "tamanho": 0.025,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        }
+      ],
+      "textos": [
+        {
+          "texto": "A chuva carrega",
+          "de": 26.58,
+          "ate": 29.8,
+          "estilo": "titulo"
+        }
+      ],
+      "ambiente": {
+        "clima": "chuva",
+        "fundo": "cidade",
+        "chao": "concreto",
+        "horario": "dia"
+      },
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          4,
+          0.36,
+          8
+        ],
+        "olha": [
+          0.4,
+          0.13,
+          2.5
+        ],
+        "fov": 43
+      }
+    },
+    {
+      "inicio": 29.8,
+      "fim": 33.02,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "pista-molhada",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              24,
+              0.012,
+              6.5
+            ],
+            "cor": "#435765",
+            "brilho": true
+          },
+          "opacidade": 0.8
+        },
+        {
+          "id": "poca0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.08,
+            1.8
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.6,
+              0.016,
+              1.6
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0.08,
+            2.5
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              2.2,
+              0.016,
+              2.2
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca2",
+          "asset": "forma",
+          "pos": [
+            4.1,
+            0.08,
+            1.6
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.4,
+              0.016,
+              1.4
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "reflexo-raso",
+          "asset": "forma",
+          "pos": [
+            0.6,
+            0.1,
+            1.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.1,
+              0.012,
+              2.2
+            ],
+            "cor": "#c5dfdf"
+          },
+          "opacidade": 0.32,
+          "anim": {
+            "oscila": {
+              "eixo": "x",
+              "amp": 0.05,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            -2,
+            0.205,
+            1.7
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 29.8,
+              "ate": 33.02,
+              "para": [
+                -0.7,
+                2.5
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -8,
+              0.14,
+              3.07
+            ],
+            [
+              5,
+              0.14,
+              3.07
+            ]
+          ],
+          "de": 29.8,
+          "ate": 33.02,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 2.4,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -8,
+              0.16,
+              3.08
+            ],
+            [
+              5,
+              0.16,
+              3.08
+            ]
+          ],
+          "de": 29.8,
+          "ate": 33.02,
+          "taxa": 8,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        },
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -3,
+              0.13,
+              1
+            ],
+            [
+              -1,
+              0.13,
+              2.1
+            ],
+            [
+              0,
+              0.13,
+              3.05
+            ]
+          ],
+          "de": 29.8,
+          "ate": 33.02,
+          "taxa": 55,
+          "tamanho": 0.025,
+          "velocidade": 1.5,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "chuva"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            0.2,
+            0.55,
+            4.5
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            1.1,
+            0.6,
+            4.4
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 33.02,
+      "fim": 36.02,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "pista-molhada",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              24,
+              0.012,
+              6.5
+            ],
+            "cor": "#435765",
+            "brilho": true
+          },
+          "opacidade": 0.8
+        },
+        {
+          "id": "poca0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.08,
+            1.8
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.6,
+              0.016,
+              1.6
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0.08,
+            2.5
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              2.2,
+              0.016,
+              2.2
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca2",
+          "asset": "forma",
+          "pos": [
+            4.1,
+            0.08,
+            1.6
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.4,
+              0.016,
+              1.4
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "reflexo-raso",
+          "asset": "forma",
+          "pos": [
+            0.6,
+            0.1,
+            1.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.1,
+              0.012,
+              2.2
+            ],
+            "cor": "#c5dfdf"
+          },
+          "opacidade": 0.32,
+          "anim": {
+            "oscila": {
+              "eixo": "x",
+              "amp": 0.05,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            -0.7,
+            0.205,
+            2.5
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 33.02,
+              "ate": 36.02,
+              "para": [
+                0.2,
+                3.05
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            2.7,
+            0.2,
+            4.8
+          ],
+          "movimentos": [
+            {
+              "de": 33.02,
+              "ate": 36.02,
+              "para": [
+                3.4,
+                4.8
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -8,
+              0.14,
+              3.07
+            ],
+            [
+              5,
+              0.14,
+              3.07
+            ]
+          ],
+          "de": 33.02,
+          "ate": 36.02,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 2.4,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -8,
+              0.16,
+              3.08
+            ],
+            [
+              5,
+              0.16,
+              3.08
+            ]
+          ],
+          "de": 33.02,
+          "ate": 36.02,
+          "taxa": 8,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        },
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -1.5,
+              0.13,
+              2.25
+            ],
+            [
+              -0.5,
+              0.13,
+              2.75
+            ],
+            [
+              0.5,
+              0.13,
+              3.05
+            ]
+          ],
+          "de": 33.02,
+          "ate": 36.02,
+          "taxa": 55,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "chuva"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            1.3,
+            0.65,
+            4.6
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            1.8,
+            0.65,
+            4.7
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 36.02,
+      "fim": 39.02,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "pista-molhada",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              24,
+              0.012,
+              6.5
+            ],
+            "cor": "#435765",
+            "brilho": true
+          },
+          "opacidade": 0.8
+        },
+        {
+          "id": "poca0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.08,
+            1.8
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.6,
+              0.016,
+              1.6
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0.08,
+            2.5
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              2.2,
+              0.016,
+              2.2
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca2",
+          "asset": "forma",
+          "pos": [
+            4.1,
+            0.08,
+            1.6
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.4,
+              0.016,
+              1.4
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "reflexo-raso",
+          "asset": "forma",
+          "pos": [
+            0.6,
+            0.1,
+            1.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.1,
+              0.012,
+              2.2
+            ],
+            "cor": "#c5dfdf"
+          },
+          "opacidade": 0.32,
+          "anim": {
+            "oscila": {
+              "eixo": "x",
+              "amp": 0.05,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            0.2,
+            0.205,
+            3.05
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 36.02,
+              "ate": 39.02,
+              "para": [
+                3.7,
+                3.05
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -8,
+              0.14,
+              3.07
+            ],
+            [
+              5,
+              0.14,
+              3.07
+            ]
+          ],
+          "de": 36.02,
+          "ate": 39.02,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 2.4,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -8,
+              0.16,
+              3.08
+            ],
+            [
+              5,
+              0.16,
+              3.08
+            ]
+          ],
+          "de": 36.02,
+          "ate": 39.02,
+          "taxa": 8,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "chuva"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            1.2,
+            0.65,
+            4.6
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            4.7,
+            0.65,
+            4.6
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 39.02,
+      "fim": 42.02,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "pista-molhada",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.065,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              24,
+              0.012,
+              6.5
+            ],
+            "cor": "#435765",
+            "brilho": true
+          },
+          "opacidade": 0.8
+        },
+        {
+          "id": "poca0",
+          "asset": "forma",
+          "pos": [
+            -1.2,
+            0.08,
+            1.8
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.6,
+              0.016,
+              1.6
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0.08,
+            2.5
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              2.2,
+              0.016,
+              2.2
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "poca2",
+          "asset": "forma",
+          "pos": [
+            4.1,
+            0.08,
+            1.6
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.4,
+              0.016,
+              1.4
+            ],
+            "cor": "#7292a1",
+            "brilho": true
+          },
+          "opacidade": 0.6,
+          "anim": {
+            "pulsa": 0.015
+          }
+        },
+        {
+          "id": "reflexo-raso",
+          "asset": "forma",
+          "pos": [
+            0.6,
+            0.1,
+            1.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.1,
+              0.012,
+              2.2
+            ],
+            "cor": "#c5dfdf"
+          },
+          "opacidade": 0.32,
+          "anim": {
+            "oscila": {
+              "eixo": "x",
+              "amp": 0.05,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "sarjeta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            3.08
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              22,
+              0.035,
+              0.55
+            ],
+            "cor": "#8e9ca3"
+          }
+        },
+        {
+          "id": "bueiro",
+          "asset": "bueiro",
+          "pos": [
+            5,
+            0.08,
+            3.08
+          ],
+          "params": {}
+        },
+        {
+          "id": "residuo-parado0",
+          "asset": "forma",
+          "pos": [
+            1.7,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado1",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "residuo-parado2",
+          "asset": "forma",
+          "pos": [
+            4.5,
+            0.13,
+            3.04
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.055,
+              0.025,
+              0.065
+            ],
+            "cor": "#24282e",
+            "apoiada": false
+          }
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            3.7,
+            0.205,
+            3.05
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 39.02,
+              "ate": 42.02,
+              "para": [
+                5.2,
+                3.05
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          },
+          "some": 41.67
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            7.4,
+            0.2,
+            4.5
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 39.02,
+              "ate": 42.02
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 39.02,
+              "alvo": "camera"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -8,
+              0.14,
+              3.07
+            ],
+            [
+              5,
+              0.14,
+              3.07
+            ]
+          ],
+          "de": 39.02,
+          "ate": 42.02,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 2.4,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -8,
+              0.16,
+              3.08
+            ],
+            [
+              5,
+              0.16,
+              3.08
+            ]
+          ],
+          "de": 39.02,
+          "ate": 42.02,
+          "taxa": 8,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        },
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              4,
+              0.14,
+              3.05
+            ],
+            [
+              5,
+              0.1,
+              3.05
+            ],
+            [
+              5,
+              -0.35,
+              3.05
+            ]
+          ],
+          "de": 39.02,
+          "ate": 42.02,
+          "taxa": 65,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              4,
+              0.18,
+              3.05
+            ],
+            [
+              5,
+              0.1,
+              3.05
+            ],
+            [
+              5,
+              -0.3,
+              3.05
+            ]
+          ],
+          "de": 39.02,
+          "ate": 42.02,
+          "taxa": 8,
+          "tamanho": 0.035,
+          "velocidade": 1.3,
+          "dispersao": 0.015
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "chuva"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            5.3,
+            0.78,
+            4.9
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            5.8,
+            1.05,
+            4.9
+          ],
+          "olha": [
+            5,
+            0.08,
+            3.05
+          ]
+        }
+      }
+    },
+    {
+      "inicio": 42.02,
+      "fim": 46.26,
+      "objetos": [
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "solo-em-corte",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            -0.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              9,
+              1.15,
+              0.8
+            ],
+            "cor": "#c5ab82"
+          },
+          "opacidade": 0.75
+        },
+        {
+          "id": "grade-corte",
+          "asset": "bueiro",
+          "pos": [
+            -3,
+            1.2,
+            0
+          ],
+          "params": {}
+        },
+        {
+          "id": "drenagem",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -3,
+                1.2,
+                0
+              ],
+              [
+                -3,
+                0.58,
+                0
+              ],
+              [
+                4.6,
+                0.58,
+                0
+              ]
+            ],
+            "cor": "#a1b7c0",
+            "raio": 0.31
+          },
+          "opacidade": 0.32
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            -3,
+            0.58,
+            0
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 42.02,
+              "ate": 46.26,
+              "para": [
+                4.5,
+                0
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        },
+        {
+          "id": "agua-alem",
+          "asset": "forma",
+          "pos": [
+            6,
+            0.25,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4,
+              0.08,
+              7
+            ],
+            "cor": "#55b4cc",
+            "brilho": true
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            -1.8,
+            0,
+            -2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 42.02,
+              "ate": 46.26
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 42.02,
+              "alvo": "camera"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -3,
+              1.2,
+              0
+            ],
+            [
+              -3,
+              0.58,
+              0
+            ],
+            [
+              4.6,
+              0.58,
+              0
+            ]
+          ],
+          "de": 42.02,
+          "ate": 46.26,
+          "taxa": 55,
+          "tamanho": 0.025,
+          "velocidade": 2.2,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -3,
+              1.2,
+              0
+            ],
+            [
+              -3,
+              0.58,
+              0
+            ],
+            [
+              4.6,
+              0.58,
+              0
+            ]
+          ],
+          "de": 42.02,
+          "ate": 46.26,
+          "taxa": 5,
+          "tamanho": 0.03,
+          "velocidade": 1.8,
+          "dispersao": 0.015
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Da rua ao rio",
+          "de": 42.02,
+          "ate": 46.26,
+          "estilo": "titulo"
+        }
+      ],
+      "ambiente": {
+        "clima": "chuva",
+        "chao": "concreto"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            -3,
+            2,
+            6.5
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            4.5,
+            1.8,
+            6
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 46.26,
+      "fim": 51.18,
+      "objetos": [
+        {
+          "id": "agua-rio",
+          "asset": "forma",
+          "pos": [
+            7,
+            0.03,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              9,
+              0.09,
+              36
+            ],
+            "cor": "#399fbd",
+            "brilho": true
+          }
+        },
+        {
+          "id": "margem-esquerda",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              7,
+              0.16,
+              36
+            ],
+            "cor": "#81b267"
+          }
+        },
+        {
+          "id": "margem-direita",
+          "asset": "forma",
+          "pos": [
+            14,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.18,
+              36
+            ],
+            "cor": "#75ab60"
+          }
+        },
+        {
+          "id": "ponte",
+          "asset": "ponte_viga",
+          "pos": [
+            7,
+            0,
+            -9
+          ],
+          "params": {
+            "length": 22,
+            "height": 2.7,
+            "river": false
+          }
+        },
+        {
+          "id": "arvore-rio1",
+          "asset": "arvore_redonda",
+          "pos": [
+            -1,
+            0,
+            -4
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "arvore-rio2",
+          "asset": "arvore_redonda",
+          "pos": [
+            13,
+            0,
+            2
+          ],
+          "params": {
+            "height": 6,
+            "seed": 8
+          }
+        },
+        {
+          "id": "arvore-rio3",
+          "asset": "arvore_redonda",
+          "pos": [
+            14,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 1
+          }
+        },
+        {
+          "id": "casa-rio",
+          "asset": "casa_simples",
+          "pos": [
+            -7,
+            0,
+            -8
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "saida-drenagem",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -5,
+                0.39,
+                3
+              ],
+              [
+                1.8,
+                0.39,
+                3
+              ],
+              [
+                2.5,
+                0.39,
+                3
+              ]
+            ],
+            "cor": "#a4b6b9",
+            "raio": 0.28
+          },
+          "opacidade": 0.42
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            2.6,
+            0.21,
+            3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 46.26,
+              "ate": 51.18,
+              "para": [
+                4.2,
+                4.3
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              2.5,
+              0.24,
+              3
+            ],
+            [
+              4,
+              0.15,
+              3
+            ],
+            [
+              5,
+              0.15,
+              8
+            ]
+          ],
+          "de": 46.26,
+          "ate": 51.18,
+          "taxa": 40,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              8,
+              0.15,
+              -12
+            ],
+            [
+              8,
+              0.15,
+              14
+            ]
+          ],
+          "de": 46.26,
+          "ate": 51.18,
+          "taxa": 22,
+          "tamanho": 0.025,
+          "velocidade": 1.6,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "asfalto",
+          "caminho": [
+            [
+              -1,
+              0.39,
+              3
+            ],
+            [
+              2.5,
+              0.39,
+              3
+            ],
+            [
+              4,
+              0.19,
+              4.2
+            ]
+          ],
+          "de": 46.26,
+          "ate": 51.18,
+          "taxa": 5,
+          "tamanho": 0.03,
+          "velocidade": 1.2,
+          "dispersao": 0.015
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "chuva",
+        "fundo": "cidade",
+        "chao": "grama"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            4.7,
+            0.65,
+            7
+          ],
+          "olha": "particula"
+        },
+        "para": {
+          "pos": [
+            6.1,
+            1.1,
+            9
+          ],
+          "olha": "particula"
+        }
+      }
+    },
+    {
+      "inicio": 51.18,
+      "fim": 54.46,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2,
+            "laneWidth": 3.4,
+            "sidewalk": 2.2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-azul",
+          "asset": "casa_simples",
+          "pos": [
+            -8,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "casa-verde",
+          "asset": "casa_simples",
+          "pos": [
+            2,
+            0,
+            -10
+          ],
+          "params": {},
+          "variante": "verde"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            11,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "poste",
+          "asset": "poste_luz",
+          "pos": [
+            7,
+            0.2,
+            4.8
+          ],
+          "params": {
+            "height": 5
+          }
+        },
+        {
+          "id": "carro",
+          "asset": "carro_hatch",
+          "pos": [
+            -4,
+            0,
+            0
+          ],
+          "params": {
+            "color": "#299bc2"
+          },
+          "movimentos": [
+            {
+              "de": 51.18,
+              "ate": 54.46,
+              "para": [
+                5,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "borda-verde",
+          "asset": "forma",
+          "pos": [
+            1,
+            0.2,
+            5.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              7,
+              0.025,
+              2
+            ],
+            "cor": "#8aaf6d"
+          }
+        },
+        {
+          "id": "resto0",
+          "asset": "forma",
+          "pos": [
+            -0.6,
+            0.25,
+            5.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.085,
+              0.035,
+              0.1
+            ],
+            "cor": "#20252a",
+            "apoiada": false
+          },
+          "aparece": 51.18
+        },
+        {
+          "id": "resto1",
+          "asset": "forma",
+          "pos": [
+            0.2,
+            0.25,
+            5.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.085,
+              0.035,
+              0.1
+            ],
+            "cor": "#20252a",
+            "apoiada": false
+          },
+          "aparece": 51.53
+        },
+        {
+          "id": "resto2",
+          "asset": "forma",
+          "pos": [
+            1,
+            0.25,
+            5.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.085,
+              0.035,
+              0.1
+            ],
+            "cor": "#20252a",
+            "apoiada": false
+          },
+          "aparece": 51.88
+        }
+      ],
+      "personagens": [
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            2.5,
+            0.225,
+            4.8
+          ],
+          "movimentos": [
+            {
+              "de": 51.18,
+              "ate": 54.46,
+              "para": [
+                4,
+                4.8
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "asfalto",
+          "origem": [
+            0,
+            0.12,
+            1
+          ],
+          "destino": [
+            1,
+            0.33,
+            5.2
+          ],
+          "de": 51.18,
+          "ate": 54.46,
+          "taxa": 13,
+          "tamanho": 0.03
+        },
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.13,
+            1
+          ],
+          "de": 51.18,
+          "ate": 54.46,
+          "taxa": 10,
+          "tamanho": 0.07,
+          "subida": 0.5,
+          "vento": 0.4
+        }
+      ],
+      "textos": [],
+      "ambiente": {
+        "clima": "limpo",
+        "fundo": "cidade",
+        "chao": "grama",
+        "horario": "tarde"
+      },
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          3,
+          10
+        ],
+        "olha": [
+          0.8,
+          0.6,
+          2.4
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 54.46,
+      "fim": 60,
+      "objetos": [
+        {
+          "id": "agua-rio",
+          "asset": "forma",
+          "pos": [
+            7,
+            0.03,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              9,
+              0.09,
+              36
+            ],
+            "cor": "#399fbd",
+            "brilho": true
+          }
+        },
+        {
+          "id": "margem-esquerda",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              7,
+              0.16,
+              36
+            ],
+            "cor": "#81b267"
+          }
+        },
+        {
+          "id": "margem-direita",
+          "asset": "forma",
+          "pos": [
+            14,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              5,
+              0.18,
+              36
+            ],
+            "cor": "#75ab60"
+          }
+        },
+        {
+          "id": "ponte",
+          "asset": "ponte_viga",
+          "pos": [
+            7,
+            0,
+            -9
+          ],
+          "params": {
+            "length": 22,
+            "height": 2.7,
+            "river": false
+          }
+        },
+        {
+          "id": "arvore-rio1",
+          "asset": "arvore_redonda",
+          "pos": [
+            -1,
+            0,
+            -4
+          ],
+          "params": {
+            "height": 5,
+            "seed": 4
+          }
+        },
+        {
+          "id": "arvore-rio2",
+          "asset": "arvore_redonda",
+          "pos": [
+            13,
+            0,
+            2
+          ],
+          "params": {
+            "height": 6,
+            "seed": 8
+          }
+        },
+        {
+          "id": "arvore-rio3",
+          "asset": "arvore_redonda",
+          "pos": [
+            14,
+            0,
+            -7
+          ],
+          "params": {
+            "height": 5,
+            "seed": 1
+          }
+        },
+        {
+          "id": "casa-rio",
+          "asset": "casa_simples",
+          "pos": [
+            -7,
+            0,
+            -8
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "saida-drenagem",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -5,
+                0.39,
+                3
+              ],
+              [
+                1.8,
+                0.39,
+                3
+              ],
+              [
+                2.5,
+                0.39,
+                3
+              ]
+            ],
+            "cor": "#a4b6b9",
+            "raio": 0.28
+          },
+          "opacidade": 0.42
+        },
+        {
+          "id": "particula",
+          "asset": "forma",
+          "pos": [
+            4.2,
+            0.21,
+            4.3
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.22,
+              0.15,
+              0.26
+            ],
+            "cor": "#181b20",
+            "apoiada": false
+          },
+          "movimentos": [
+            {
+              "de": 54.46,
+              "ate": 60,
+              "para": [
+                5.2,
+                6.3
+              ]
+            }
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.012,
+              "freq": 1.8
+            }
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "motorista",
+          "pos": [
+            1,
+            0.16,
+            4.8
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 54.46,
+              "ate": 60
+            },
+            {
+              "clip": "talk",
+              "de": 54.46,
+              "ate": 60,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ],
+          "viraPara": [
+            {
+              "em": 54.46,
+              "alvo": "camera"
+            }
+          ]
+        },
+        {
+          "id": "pedestre",
+          "preset": "mulher",
+          "pos": [
+            -1,
+            0.16,
+            6.5
+          ],
+          "movimentos": [
+            {
+              "de": 54.46,
+              "ate": 60,
+              "para": [
+                0.5,
+                6.5
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              2.5,
+              0.24,
+              3
+            ],
+            [
+              4,
+              0.15,
+              3
+            ],
+            [
+              5,
+              0.15,
+              8
+            ]
+          ],
+          "de": 54.46,
+          "ate": 60,
+          "taxa": 40,
+          "tamanho": 0.025,
+          "velocidade": 1.3,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        },
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              8,
+              0.15,
+              -12
+            ],
+            [
+              8,
+              0.15,
+              14
+            ]
+          ],
+          "de": 54.46,
+          "ate": 60,
+          "taxa": 22,
+          "tamanho": 0.025,
+          "velocidade": 1.6,
+          "dispersao": 0.018,
+          "espalha": 0.035
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Antes de ver o vídeo, onde você achava que essa borracha ia parar?",
+          "de": 54.46,
+          "ate": 60,
+          "estilo": "pergunta"
+        }
+      ],
+      "ambiente": {
+        "clima": "limpo",
+        "fundo": "cidade",
+        "chao": "grama",
+        "horario": "tarde"
+      },
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            14,
+            8,
+            21
+          ],
+          "olha": [
+            6,
+            0.8,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            20,
+            13,
+            26
+          ],
+          "olha": [
+            6,
+            0.8,
+            -2
+          ]
+        }
+      }
+    }
+  ]
+}

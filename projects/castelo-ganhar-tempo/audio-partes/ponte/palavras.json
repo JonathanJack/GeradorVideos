@@ -1,0 +1,42 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0,
+  "fim": 0.081
+ },
+ {
+  "palavra": "prancha",
+  "inicio": 0.151,
+  "fim": 0.464
+ },
+ {
+  "palavra": "desce.",
+  "inicio": 0.511,
+  "fim": 0.964
+ },
+ {
+  "palavra": "Pronto,",
+  "inicio": 1.045,
+  "fim": 1.324
+ },
+ {
+  "palavra": "já",
+  "inicio": 1.347,
+  "fim": 1.416
+ },
+ {
+  "palavra": "dá",
+  "inicio": 1.463,
+  "fim": 1.521
+ },
+ {
+  "palavra": "pra",
+  "inicio": 1.556,
+  "fim": 1.649
+ },
+ {
+  "palavra": "passar.",
+  "inicio": 1.683,
+  "fim": 2.368
+ }
+]

@@ -1,0 +1,470 @@
+{
+  "duracao": 49.3,
+  "vozDb": 3.25,
+  "chuvaFiltro": "highpass=f=112,lowpass=f=4700",
+  "chuvaDb": [
+    [
+      0,
+      -14.4
+    ],
+    [
+      2.2,
+      -14.4
+    ],
+    [
+      5.2,
+      -14.4
+    ],
+    [
+      7,
+      -14.4
+    ],
+    [
+      8.5,
+      -12.7
+    ],
+    [
+      9.95,
+      -12.7
+    ],
+    [
+      10.35,
+      -14.6
+    ],
+    [
+      19.95,
+      -14.6
+    ],
+    [
+      20.45,
+      -14.3
+    ],
+    [
+      39.9,
+      -14.3
+    ],
+    [
+      40.4,
+      -12.7
+    ],
+    [
+      49.3,
+      -12.7
+    ]
+  ],
+  "efeitos": [
+    {
+      "arquivo": "macaneta",
+      "em": 0.157,
+      "db": -9,
+      "filtro": "lowpass=f=3000",
+      "pan": -0.21
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 0.46,
+      "db": -16,
+      "filtro": "lowpass=f=2600",
+      "pan": -0.22,
+      "reflexos": [
+        [
+          0.029,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "tecido",
+      "em": 2.06,
+      "db": -15,
+      "filtro": "lowpass=f=1800",
+      "pan": 0.48
+    },
+    {
+      "arquivo": "tecido",
+      "em": 2.87,
+      "db": -18,
+      "filtro": "lowpass=f=1800",
+      "pan": 0.48
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 5.55,
+      "db": -11,
+      "filtro": "lowpass=f=2600",
+      "pan": -0.24,
+      "ganhosDb": [
+        [
+          5.55,
+          0
+        ],
+        [
+          6.45,
+          -2
+        ],
+        [
+          7.2,
+          -8
+        ]
+      ],
+      "reflexos": [
+        [
+          0.03,
+          -20
+        ]
+      ]
+    },
+    {
+      "arquivo": "tecido",
+      "em": 5.87,
+      "db": -18,
+      "filtro": "lowpass=f=1600",
+      "pan": 0.43
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 9.06,
+      "db": -22,
+      "filtro": "lowpass=f=740",
+      "pan": -0.04,
+      "ganhosDb": [
+        [
+          9.06,
+          0
+        ],
+        [
+          9.35,
+          -2
+        ],
+        [
+          9.6,
+          -16
+        ],
+        [
+          9.8,
+          -38
+        ]
+      ],
+      "reflexos": [
+        [
+          0.049,
+          -15
+        ],
+        [
+          0.086,
+          -23
+        ]
+      ]
+    },
+    {
+      "arquivo": "lata-toque",
+      "em": 10.82,
+      "db": -23,
+      "filtro": "lowpass=f=2700",
+      "pan": 0.11
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 13.177,
+      "db": -9.5,
+      "pan": -0.13,
+      "reflexos": [
+        [
+          0.02,
+          -23
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 13.667,
+      "db": -8.8,
+      "pan": 0.09,
+      "reflexos": [
+        [
+          0.023,
+          -23
+        ]
+      ]
+    },
+    {
+      "arquivo": "lata-toque",
+      "em": 14.345,
+      "db": -16,
+      "pan": 0.11
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 14.397,
+      "db": -14,
+      "pan": -0.04
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 14.535,
+      "db": -10.8,
+      "pan": 0.06
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 14.672,
+      "db": -13,
+      "pan": -0.13
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 14.823,
+      "db": -16.4,
+      "pan": 0.11,
+      "reflexos": [
+        [
+          0.03,
+          -25
+        ]
+      ]
+    },
+    {
+      "arquivo": "tecido",
+      "em": 16.9,
+      "db": -17,
+      "pan": 0.17
+    },
+    {
+      "arquivo": "lata-toque",
+      "em": 18.267,
+      "db": -23,
+      "filtro": "lowpass=f=3800",
+      "pan": 0.19
+    },
+    {
+      "arquivo": "madeira-toque",
+      "em": 19.937,
+      "db": -14,
+      "filtro": "lowpass=f=1200",
+      "pan": -0.15
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 20.75,
+      "db": -15,
+      "filtro": "lowpass=f=2600",
+      "pan": -0.17,
+      "reflexos": [
+        [
+          0.03,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 26.9,
+      "db": -19,
+      "filtro": "lowpass=f=2200",
+      "pan": -0.09,
+      "ganhosDb": [
+        [
+          26.9,
+          0
+        ],
+        [
+          27.6,
+          -1
+        ],
+        [
+          28.17,
+          -14
+        ]
+      ]
+    },
+    {
+      "arquivo": "tecido",
+      "em": 29.98,
+      "db": -19,
+      "pan": 0.15
+    },
+    {
+      "arquivo": "macaneta",
+      "em": 31.06,
+      "db": -24,
+      "filtro": "lowpass=f=3300",
+      "pan": 0.22
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 34.95,
+      "db": -18,
+      "filtro": "lowpass=f=2600",
+      "pan": -0.15,
+      "ganhosDb": [
+        [
+          34.95,
+          0
+        ],
+        [
+          35.6,
+          -5
+        ],
+        [
+          36.3,
+          -12
+        ]
+      ]
+    },
+    {
+      "arquivo": "lata-toque",
+      "em": 35.596,
+      "db": -11.7,
+      "pan": 0.09,
+      "reflexos": [
+        [
+          0.026,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 35.717,
+      "db": -10.3,
+      "pan": 0.1,
+      "reflexos": [
+        [
+          0.029,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 36.067,
+      "db": -12,
+      "pan": -0.08
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 36.387,
+      "db": -15,
+      "pan": 0.07
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 38.907,
+      "db": -11.5,
+      "pan": -0.05,
+      "reflexos": [
+        [
+          0.024,
+          -23
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 39.177,
+      "db": -13,
+      "pan": 0.07
+    },
+    {
+      "arquivo": "tecido",
+      "em": 41.72,
+      "db": -9,
+      "pan": 0.49
+    },
+    {
+      "arquivo": "tecido",
+      "em": 42.43,
+      "db": -10,
+      "pan": 0.44
+    },
+    {
+      "arquivo": "tecido",
+      "em": 44.63,
+      "db": -17,
+      "pan": 0.46
+    },
+    {
+      "arquivo": "tecido",
+      "em": 45.48,
+      "db": -20.5,
+      "pan": 0.45
+    },
+    {
+      "arquivo": "porta-rangido",
+      "em": 45.67,
+      "db": -25,
+      "filtro": "lowpass=f=740",
+      "pan": -0.04,
+      "reflexos": [
+        [
+          0.049,
+          -15
+        ],
+        [
+          0.086,
+          -23
+        ]
+      ]
+    },
+    {
+      "arquivo": "lata-toque",
+      "em": 46.197,
+      "db": -20.2,
+      "filtro": "lowpass=f=3500",
+      "pan": -0.1,
+      "reflexos": [
+        [
+          0.037,
+          -15
+        ],
+        [
+          0.072,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 46.287,
+      "db": -11.2,
+      "filtro": "lowpass=f=3500",
+      "pan": -0.11,
+      "reflexos": [
+        [
+          0.037,
+          -15
+        ],
+        [
+          0.072,
+          -22
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-grave",
+      "em": 46.537,
+      "db": -15.2,
+      "filtro": "lowpass=f=3500",
+      "pan": -0.11,
+      "reflexos": [
+        [
+          0.037,
+          -17
+        ]
+      ]
+    },
+    {
+      "arquivo": "moeda-clara",
+      "em": 46.837,
+      "db": -19.3,
+      "filtro": "lowpass=f=3100",
+      "pan": -0.1,
+      "reflexos": [
+        [
+          0.037,
+          -19
+        ]
+      ]
+    }
+  ]
+}

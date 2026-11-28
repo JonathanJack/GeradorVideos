@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "texto": "A torneira secou.",
+  "inicio": 0,
+  "fim": 1.091
+ },
+ {
+  "n": 2,
+  "texto": "E olha quanta água tá caindo lá fora.",
+  "inicio": 1.3,
+  "fim": 3.228
+ },
+ {
+  "n": 3,
+  "texto": "Com o balde sozinho, só entra a chuva que cai bem aqui.",
+  "inicio": 3.379,
+  "fim": 6.815
+ },
+ {
+  "n": 4,
+  "texto": "O resto vai direto pro ralo.",
+  "inicio": 7.14,
+  "fim": 8.94
+ },
+ {
+  "n": 5,
+  "texto": "E se a gente abrisse uma lona?",
+  "inicio": 9.091,
+  "fim": 10.6
+ },
+ {
+  "n": 6,
+  "texto": "Agora ela pega muito mais chuva.",
+  "inicio": 10.751,
+  "fim": 12.469
+ },
+ {
+  "n": 7,
+  "texto": "Só que tem um problema…",
+  "inicio": 12.713,
+  "fim": 13.839
+ },
+ {
+  "n": 8,
+  "texto": "olha onde a água foi parar.",
+  "inicio": 13.932,
+  "fim": 15.232
+ },
+ {
+  "n": 9,
+  "texto": "O meio ficou mais baixo que a saída.",
+  "inicio": 15.407,
+  "fim": 17.322
+ },
+ {
+  "n": 10,
+  "texto": "E se a gente baixar essa ponta e esticar a lona?",
+  "inicio": 17.531,
+  "fim": 19.946
+ },
+ {
+  "n": 11,
+  "texto": "É a mesma chuva e o mesmo balde.",
+  "inicio": 20.004,
+  "fim": 21.583
+ },
+ {
+  "n": 12,
+  "texto": "Só que agora a lona inteira manda água pra ele.",
+  "inicio": 21.792,
+  "fim": 24.149
+ }
+]

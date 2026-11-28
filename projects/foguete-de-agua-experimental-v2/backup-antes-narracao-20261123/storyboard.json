@@ -1,0 +1,1624 @@
+{
+  "versao": 1,
+  "titulo": "Foguete de agua experimental V2",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "duracao": 63,
+  "audio": "audio-temporario.wav",
+  "legendas": {
+    "ativo": false
+  },
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+  },
+  "qualidade": "basica",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 7,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "pronto",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "anim": {
+            "pos": [
+              [
+                0,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                2,
+                [
+                  0,
+                  0.42,
+                  0
+                ]
+              ],
+              [
+                4,
+                [
+                  0,
+                  0.42,
+                  0
+                ]
+              ],
+              [
+                6,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "cheer",
+              "de": 0,
+              "ate": 7
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 0.4,
+              "ate": 1.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "think",
+              "de": 0,
+              "ate": 7
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            2.2,
+            2.1,
+            5.8
+          ],
+          "olha": [
+            0,
+            1.05,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            3.5,
+            2.8,
+            8
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ESSE FOGUETE VAI VOAR?",
+          "de": 0.1,
+          "ate": 4,
+          "estilo": "titulo"
+        }
+      ]
+    },
+    {
+      "inicio": 7,
+      "fim": 14,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "defeituoso",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "some": 10.9,
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                7,
+                0
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8.8,
+                -8
+              ],
+              [
+                10,
+                80
+              ]
+            ],
+            "pos": [
+              [
+                7,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                10,
+                [
+                  0.25,
+                  0.23,
+                  0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "montagem",
+          "asset": "foguete_agua",
+          "variante": "corrigido",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "aparece": 10.9,
+          "params": {
+            "montagem": true,
+            "progress": 0
+          },
+          "etapa": [
+            [
+              11,
+              0
+            ],
+            [
+              13.4,
+              1
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 7,
+              "ate": 14
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 7.4,
+              "ate": 8.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 7,
+              "ate": 10.5
+            },
+            {
+              "clip": "hammer",
+              "de": 10.9,
+              "ate": 14
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          3,
+          2.5,
+          7.2
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40
+      }
+    },
+    {
+      "inicio": 14,
+      "fim": 21,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "defeituoso",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "some": 18.3,
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                14,
+                0
+              ],
+              [
+                15,
+                -18
+              ],
+              [
+                16,
+                20
+              ],
+              [
+                17,
+                -20
+              ],
+              [
+                18,
+                10
+              ]
+            ]
+          }
+        },
+        {
+          "id": "montagem",
+          "asset": "foguete_agua",
+          "variante": "corrigido",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "aparece": 18.3,
+          "params": {
+            "montagem": true
+          },
+          "etapa": [
+            [
+              18.3,
+              0
+            ],
+            [
+              20.8,
+              1
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 14,
+              "ate": 21
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 14.4,
+              "ate": 15.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 14,
+              "ate": 18
+            },
+            {
+              "clip": "hammer",
+              "de": 18.4,
+              "ate": 21
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          -3,
+          2.7,
+          7.5
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 43
+      },
+      "fluxos": [
+        {
+          "material": "ar",
+          "origem": [
+            -2,
+            1,
+            0
+          ],
+          "destino": [
+            1.5,
+            1,
+            0
+          ],
+          "de": 14,
+          "ate": 18.3,
+          "taxa": 16
+        }
+      ]
+    },
+    {
+      "inicio": 21,
+      "fim": 28,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "caixa0",
+          "asset": "forma",
+          "pos": [
+            0.8,
+            0.15,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.42,
+              0.42,
+              0.42
+            ],
+            "cor": "#e9a14b"
+          },
+          "anim": {
+            "pos": [
+              [
+                21,
+                [
+                  0.8,
+                  0.15,
+                  0
+                ]
+              ],
+              [
+                24,
+                [
+                  1.1,
+                  0.05,
+                  0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "caixa1",
+          "asset": "forma",
+          "pos": [
+            1.08,
+            0.57,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.42,
+              0.42,
+              0.42
+            ],
+            "cor": "#e9a14b"
+          },
+          "anim": {
+            "pos": [
+              [
+                21,
+                [
+                  1.08,
+                  0.57,
+                  0
+                ]
+              ],
+              [
+                24,
+                [
+                  1.55,
+                  0.05,
+                  0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "caixa2",
+          "asset": "forma",
+          "pos": [
+            1.36,
+            0.99,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.42,
+              0.42,
+              0.42
+            ],
+            "cor": "#e9a14b"
+          },
+          "anim": {
+            "pos": [
+              [
+                21,
+                [
+                  1.36,
+                  0.99,
+                  0
+                ]
+              ],
+              [
+                24,
+                [
+                  2,
+                  0.05,
+                  0
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "desequilibrado",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "anim": {
+            "eixo": "z",
+            "giro": [
+              [
+                21,
+                0
+              ],
+              [
+                22,
+                40
+              ],
+              [
+                23,
+                135
+              ],
+              [
+                24,
+                90
+              ],
+              [
+                25,
+                90
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            "pos": [
+              [
+                21,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                23,
+                [
+                  0.8,
+                  0.32,
+                  0
+                ]
+              ],
+              [
+                24,
+                [
+                  1,
+                  0.25,
+                  0
+                ]
+              ],
+              [
+                27,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 21,
+              "ate": 28
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 21.4,
+              "ate": 22.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 21,
+              "ate": 24
+            },
+            {
+              "clip": "point",
+              "de": 24,
+              "ate": 25.5
+            },
+            {
+              "clip": "hammer",
+              "de": 25.5,
+              "ate": 28
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          3,
+          2.5,
+          7.2
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40
+      },
+      "textos": [
+        {
+          "texto": "AJUSTE DE EQUILÍBRIO",
+          "de": 25,
+          "ate": 28,
+          "estilo": "destaque"
+        }
+      ]
+    },
+    {
+      "inicio": 28,
+      "fim": 35,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "painel",
+          "asset": "forma",
+          "pos": [
+            0,
+            1,
+            -1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.5,
+              1.6,
+              0.08
+            ],
+            "cor": "#174464"
+          }
+        },
+        {
+          "id": "trajeto-ruim",
+          "asset": "forma",
+          "pos": [
+            0,
+            1.22,
+            -0.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.11,
+              1.05,
+              0.05
+            ],
+            "cor": "#ef5950"
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "z",
+              "amp": 0.45,
+              "freq": 1
+            }
+          },
+          "some": 32
+        },
+        {
+          "id": "trajeto-bom",
+          "asset": "forma",
+          "pos": [
+            0,
+            1.22,
+            -0.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.11,
+              1.05,
+              0.05
+            ],
+            "cor": "#7ee364"
+          },
+          "aparece": 32
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "corrigido",
+          "pos": [
+            0,
+            0.18,
+            0
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 28,
+              "ate": 35
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 28.4,
+              "ate": 29.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "think",
+              "de": 28,
+              "ate": 35
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          -3,
+          2.7,
+          7.5
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 43
+      }
+    },
+    {
+      "inicio": 35,
+      "fim": 42,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "colchao",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.08,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              1.6
+            ],
+            "cor": "#ed9dda"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "pronto",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "anim": {
+            "pos": [
+              [
+                35,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                36.5,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                37,
+                [
+                  0,
+                  0.8,
+                  0
+                ]
+              ],
+              [
+                38,
+                [
+                  0.45,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                42,
+                [
+                  0.45,
+                  0.18,
+                  0
+                ]
+              ]
+            ],
+            "eixo": "z",
+            "giro": [
+              [
+                35,
+                0
+              ],
+              [
+                37,
+                0
+              ],
+              [
+                38,
+                80
+              ],
+              [
+                42,
+                80
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 35,
+              "ate": 42
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 35.4,
+              "ate": 36.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 35,
+              "ate": 42
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          3,
+          2.5,
+          7.2
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 40
+      },
+      "textos": [
+        {
+          "texto": "3",
+          "de": 35,
+          "ate": 35.5,
+          "estilo": "destaque"
+        },
+        {
+          "texto": "2",
+          "de": 35.5,
+          "ate": 36,
+          "estilo": "destaque"
+        },
+        {
+          "texto": "1",
+          "de": 36,
+          "ate": 36.5,
+          "estilo": "destaque"
+        }
+      ]
+    },
+    {
+      "inicio": 42,
+      "fim": 49,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "pronto",
+          "pos": [
+            0,
+            0.18,
+            0
+          ]
+        },
+        {
+          "id": "barreira-esquerda",
+          "asset": "barreira",
+          "pos": [
+            -2.8,
+            0,
+            1.8
+          ],
+          "params": {}
+        },
+        {
+          "id": "barreira-direita",
+          "asset": "barreira",
+          "pos": [
+            2.8,
+            0,
+            1.8
+          ],
+          "params": {}
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 42,
+              "ate": 49
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 44,
+              "ate": 47,
+              "para": [
+                -2.4,
+                1
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "wave",
+              "de": 42,
+              "ate": 49
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 44,
+              "ate": 47,
+              "para": [
+                2.4,
+                1
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          4,
+          3.1,
+          8
+        ],
+        "olha": [
+          0,
+          1.1,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "PREPARAR!",
+          "de": 46,
+          "ate": 49,
+          "estilo": "destaque"
+        }
+      ]
+    },
+    {
+      "inicio": 49,
+      "fim": 56,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        },
+        {
+          "id": "foguete",
+          "asset": "foguete_agua",
+          "variante": "pronto",
+          "pos": [
+            0,
+            0.18,
+            0
+          ],
+          "anim": {
+            "pos": [
+              [
+                49,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                51.5,
+                [
+                  0,
+                  0.18,
+                  0
+                ]
+              ],
+              [
+                53,
+                [
+                  0,
+                  2,
+                  0
+                ]
+              ],
+              [
+                56,
+                [
+                  0,
+                  7,
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -2.5,
+            0,
+            1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 49,
+              "ate": 56
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            2.5,
+            0,
+            1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "cheer",
+              "de": 49,
+              "ate": 56
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            4,
+            3.1,
+            8
+          ],
+          "olha": [
+            0,
+            1.1,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            4,
+            9,
+            10
+          ],
+          "olha": [
+            0,
+            7,
+            0
+          ]
+        },
+        "janela": [
+          51.5,
+          56
+        ],
+        "fov": 42
+      },
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": {
+            "ancora": "foguete",
+            "desloca": [
+              0,
+              0,
+              0
+            ]
+          },
+          "destino": [
+            0,
+            0,
+            0
+          ],
+          "de": 51.5,
+          "ate": 53.4,
+          "taxa": 25
+        }
+      ],
+      "textos": [
+        {
+          "texto": "3",
+          "de": 49,
+          "ate": 49.8,
+          "estilo": "destaque"
+        },
+        {
+          "texto": "2",
+          "de": 49.8,
+          "ate": 50.599999999999994,
+          "estilo": "destaque"
+        },
+        {
+          "texto": "1",
+          "de": 50.6,
+          "ate": 51.4,
+          "estilo": "destaque"
+        },
+        {
+          "texto": "VAI!",
+          "de": 51.4,
+          "ate": 52.199999999999996,
+          "estilo": "destaque"
+        }
+      ]
+    },
+    {
+      "inicio": 56,
+      "fim": 63,
+      "objetos": [
+        {
+          "id": "base",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.02,
+            0
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.3,
+              0.18,
+              1.3
+            ],
+            "cor": "#697887"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "leo",
+          "preset": "construtor",
+          "pos": [
+            -1.25,
+            0,
+            0.2
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "cheer",
+              "de": 56,
+              "ate": 63
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 56.4,
+              "ate": 57.5,
+              "para": [
+                -0.9,
+                0.2
+              ],
+              "clip": "walk"
+            }
+          ]
+        },
+        {
+          "id": "bia",
+          "preset": "engenheira",
+          "pos": [
+            1.25,
+            0,
+            0.1
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "wave",
+              "de": 56,
+              "ate": 58
+            },
+            {
+              "clip": "cheer",
+              "de": 58,
+              "ate": 63,
+              "velocidade": 1.3
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            3.4,
+            2.5,
+            7
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            4.5,
+            3.3,
+            10
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "CONSEGUIMOS!",
+          "de": 56,
+          "ate": 62.8,
+          "estilo": "titulo"
+        }
+      ]
+    }
+  ],
+  "mixagem": {
+    "efeitos": [
+      {
+        "arquivo": "som/balde-piso.flac",
+        "em": 10,
+        "db": -12
+      },
+      {
+        "arquivo": "som/balde-piso.flac",
+        "em": 24,
+        "db": -12
+      },
+      {
+        "arquivo": "som/lona-estalo.flac",
+        "em": 38,
+        "db": -15
+      },
+      {
+        "arquivo": "som/jato-balde.flac",
+        "em": 51.5,
+        "db": -17,
+        "duracao": 2.2
+      },
+      {
+        "arquivo": "som/lona-manuseio.flac",
+        "em": 11.5,
+        "db": -17
+      },
+      {
+        "arquivo": "som/lona-manuseio.flac",
+        "em": 19,
+        "db": -17
+      },
+      {
+        "arquivo": "som/lona-manuseio.flac",
+        "em": 25.8,
+        "db": -17
+      }
+    ]
+  }
+}

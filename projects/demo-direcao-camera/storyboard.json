@@ -1,0 +1,371 @@
+{
+  "versao": 1,
+  "titulo": "Ensaio de direcao de camera",
+  "formato": {
+    "largura": 480,
+    "altura": 856,
+    "fps": 12
+  },
+  "duracao": 11,
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama"
+  },
+  "qualidade": "basica",
+  "legendas": {
+    "ativo": false
+  },
+  "continuidade": [
+    {
+      "id": "abrigo",
+      "deCena": 1,
+      "ateCena": 4
+    }
+  ],
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 2,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 0.55,
+            "corte": true
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -4.5,
+            0,
+            2.5
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 0,
+              "ate": 2
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            1
+          ],
+          "destino": [
+            0,
+            0.6,
+            1
+          ],
+          "de": 0,
+          "ate": 2,
+          "taxa": 2,
+          "tamanho": 0.07
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          -1,
+          6,
+          24
+        ],
+        "olha": [
+          -1,
+          1,
+          0
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 2,
+      "fim": 5,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 0.55,
+            "corte": true
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -4.5,
+            0,
+            2.5
+          ],
+          "giro": 0,
+          "movimentos": [
+            {
+              "de": 2,
+              "ate": 5,
+              "para": [
+                -3.5,
+                2.5
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -1.5,
+            0.2,
+            1.5
+          ],
+          "destino": [
+            -1.5,
+            0.6,
+            1.5
+          ],
+          "de": 2,
+          "ate": 5,
+          "taxa": 2,
+          "tamanho": 0.07
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "referencia": "guia",
+        "de": {
+          "pos": [
+            2,
+            2.4,
+            9
+          ],
+          "olha": "guia"
+        },
+        "para": {
+          "pos": [
+            -1,
+            2.1,
+            7
+          ],
+          "olha": "guia"
+        },
+        "janela": [
+          2,
+          5
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "inicio": 5,
+      "fim": 8,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 0.55,
+            "corte": true
+          },
+          "etapa": [
+            [
+              5,
+              0.55
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3.5,
+            0,
+            2.5
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 5,
+              "ate": 8
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -1.5,
+            0.2,
+            1.5
+          ],
+          "destino": [
+            -1.5,
+            0.6,
+            1.5
+          ],
+          "de": 5,
+          "ate": 8,
+          "taxa": 2,
+          "tamanho": 0.07
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            4,
+            3.6,
+            9
+          ],
+          "olha": [
+            0,
+            2,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            2.5,
+            4.5,
+            7
+          ],
+          "olha": [
+            0,
+            2.7,
+            0
+          ]
+        },
+        "janela": [
+          5,
+          8
+        ],
+        "fov": 40
+      }
+    },
+    {
+      "inicio": 8,
+      "fim": 11,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 1,
+            "corte": true
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3.5,
+            0,
+            2.5
+          ],
+          "giro": 0,
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 8,
+              "ate": 11
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -1.5,
+            0.2,
+            1.5
+          ],
+          "destino": [
+            -1.5,
+            0.6,
+            1.5
+          ],
+          "de": 8,
+          "ate": 11,
+          "taxa": 2,
+          "tamanho": 0.07
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            2.5,
+            4.5,
+            7
+          ],
+          "olha": [
+            0,
+            2.7,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            5,
+            5,
+            16
+          ],
+          "olha": [
+            0,
+            1.4,
+            0
+          ]
+        },
+        "janela": [
+          8,
+          11
+        ],
+        "fov": 40
+      }
+    }
+  ]
+}

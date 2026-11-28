@@ -1,0 +1,62 @@
+[
+ {
+  "palavra": "Cada",
+  "inicio": 0,
+  "fim": 0.267
+ },
+ {
+  "palavra": "carrinho",
+  "inicio": 0.302,
+  "fim": 0.592
+ },
+ {
+  "palavra": "leva",
+  "inicio": 0.615,
+  "fim": 0.801
+ },
+ {
+  "palavra": "um",
+  "inicio": 0.824,
+  "fim": 0.871
+ },
+ {
+  "palavra": "pouco.",
+  "inicio": 0.94,
+  "fim": 1.324
+ },
+ {
+  "palavra": "E",
+  "inicio": 1.649,
+  "fim": 1.765
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.858,
+  "fim": 1.881
+ },
+ {
+  "palavra": "vala",
+  "inicio": 1.939,
+  "fim": 2.136
+ },
+ {
+  "palavra": "vai",
+  "inicio": 2.171,
+  "fim": 2.252
+ },
+ {
+  "palavra": "contornando",
+  "inicio": 2.299,
+  "fim": 2.844
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.879,
+  "fim": 2.902
+ },
+ {
+  "palavra": "castelo.",
+  "inicio": 2.949,
+  "fim": 3.855
+ }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "palavra": "Primeiro",
+    "inicio": 0.12,
+    "fim": 0.58
+  },
+  {
+    "palavra": "você",
+    "inicio": 0.58,
+    "fim": 0.86
+  },
+  {
+    "palavra": "cava",
+    "inicio": 0.86,
+    "fim": 1.32
+  },
+  {
+    "palavra": "e",
+    "inicio": 1.32,
+    "fim": 1.48
+  },
+  {
+    "palavra": "faz",
+    "inicio": 1.48,
+    "fim": 1.64
+  },
+  {
+    "palavra": "a",
+    "inicio": 1.64,
+    "fim": 1.72
+  },
+  {
+    "palavra": "fundação,",
+    "inicio": 1.72,
+    "fim": 2.2
+  },
+  {
+    "palavra": "que",
+    "inicio": 2.2,
+    "fim": 2.62
+  },
+  {
+    "palavra": "espalha",
+    "inicio": 2.62,
+    "fim": 3
+  },
+  {
+    "palavra": "todo",
+    "inicio": 3,
+    "fim": 3.24
+  },
+  {
+    "palavra": "esse",
+    "inicio": 3.24,
+    "fim": 3.46
+  },
+  {
+    "palavra": "peso",
+    "inicio": 3.46,
+    "fim": 3.72
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 3.72,
+    "fim": 3.94
+  },
+  {
+    "palavra": "terreno.",
+    "inicio": 3.94,
+    "fim": 4.46
+  },
+  {
+    "palavra": "Depois",
+    "inicio": 4.84,
+    "fim": 5.1
+  },
+  {
+    "palavra": "sobem",
+    "inicio": 5.1,
+    "fim": 5.66
+  },
+  {
+    "palavra": "os",
+    "inicio": 5.66,
+    "fim": 5.8
+  },
+  {
+    "palavra": "pilares",
+    "inicio": 5.8,
+    "fim": 6.18
+  },
+  {
+    "palavra": "de",
+    "inicio": 6.18,
+    "fim": 6.36
+  },
+  {
+    "palavra": "concreto,",
+    "inicio": 6.36,
+    "fim": 6.82
+  },
+  {
+    "palavra": "que",
+    "inicio": 6.82,
+    "fim": 7.18
+  },
+  {
+    "palavra": "seguram",
+    "inicio": 7.18,
+    "fim": 7.56
+  },
+  {
+    "palavra": "a",
+    "inicio": 7.56,
+    "fim": 7.68
+  },
+  {
+    "palavra": "casa",
+    "inicio": 7.68,
+    "fim": 7.9
+  },
+  {
+    "palavra": "de",
+    "inicio": 7.9,
+    "fim": 8.08
+  },
+  {
+    "palavra": "pé.",
+    "inicio": 8.08,
+    "fim": 8.34
+  }
+]

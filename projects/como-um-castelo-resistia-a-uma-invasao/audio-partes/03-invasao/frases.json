@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "texto": "A torre encosta.",
+  "inicio": 0,
+  "fim": 1.207
+ },
+ {
+  "n": 2,
+  "texto": "As escadas alcançam o topo.",
+  "inicio": 1.3,
+  "fim": 3.053
+ },
+ {
+  "n": 3,
+  "texto": "O aríete rompe o portão.",
+  "inicio": 3.204,
+  "fim": 4.888
+ },
+ {
+  "n": 4,
+  "texto": "Pedras caem.",
+  "inicio": 5.097,
+  "fim": 6.095
+ },
+ {
+  "n": 5,
+  "texto": "Os defensores recuam.",
+  "inicio": 6.188,
+  "fim": 7.616
+ },
+ {
+  "n": 6,
+  "texto": "O caminho ficou aberto.",
+  "inicio": 7.686,
+  "fim": 9.334
+ }
+]

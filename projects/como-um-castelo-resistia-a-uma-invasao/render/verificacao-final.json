@@ -1,0 +1,17 @@
+{
+  "arquivo": "render/video.mp4",
+  "duracao": 60,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "quadros": 1800,
+  "codecVideo": "h264",
+  "codecAudio": "aac",
+  "audioHz": 44100,
+  "canaisAudio": 1,
+  "bytes": 44868504,
+  "decodificacaoIntegralSemErros": true,
+  "voz": "wTABSOIKENuRDeLiHYDF",
+  "legendasAutomaticas": false,
+  "verificadoEm": "2026-11-18T04:24:45.543Z"
+}

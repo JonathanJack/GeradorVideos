@@ -1,0 +1,141 @@
+{
+  "versao": 1,
+  "motor": "stickman",
+  "titulo": "O encontro na floresta",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "duracao": 9.733333333333333,
+  "legendas": {
+    "ativo": true,
+    "palavrasPorBloco": 3
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.244444444444444,
+      "cenario": "floresta",
+      "personagens": [
+        {
+          "id": "viajante",
+          "pos": [
+            0.18,
+            0.66
+          ],
+          "roupa": "#be6745",
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 0,
+              "ate": 3.244444444444444,
+              "destino": [
+                0.58,
+                0.66
+              ]
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "UM ENCONTRO INESPERADO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.08
+      }
+    },
+    {
+      "inicio": 3.244444444444444,
+      "fim": 6.488888888888888,
+      "cenario": "floresta",
+      "personagens": [
+        {
+          "id": "viajante",
+          "pos": [
+            0.32,
+            0.66
+          ],
+          "roupa": "#be6745",
+          "acoes": [
+            {
+              "clip": "talk",
+              "de": 3.244444444444444,
+              "ate": 6.488888888888888,
+              "expressao": "happy"
+            }
+          ]
+        },
+        {
+          "id": "guia",
+          "pos": [
+            0.72,
+            0.66
+          ],
+          "roupa": "#527c92",
+          "chapeu": "#557347",
+          "direcao": -1,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 3.244444444444444,
+              "ate": 6.488888888888888
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixa",
+          "pos": [
+            0.53,
+            0.66
+          ]
+        }
+      ],
+      "transicao": "fade"
+    },
+    {
+      "inicio": 6.488888888888888,
+      "fim": 9.733333333333333,
+      "cenario": "cidade",
+      "personagens": [
+        {
+          "id": "viajante",
+          "pos": [
+            0.15,
+            0.66
+          ],
+          "roupa": "#be6745",
+          "acoes": [
+            {
+              "clip": "run",
+              "de": 6.488888888888888,
+              "ate": 9.733333333333333,
+              "destino": [
+                0.8,
+                0.66
+              ]
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "O QUE HAVIA NA CAIXA?",
+          "estilo": "pergunta"
+        }
+      ],
+      "camera": {
+        "zoom": 1.05
+      },
+      "transicao": "flash"
+    }
+  ],
+  "audio": "narracao.mp3",
+  "palavras": "palavras.json"
+}

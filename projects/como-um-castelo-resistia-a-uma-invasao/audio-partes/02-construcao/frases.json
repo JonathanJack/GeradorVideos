@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "texto": "Você ergue muralhas baixas e deixa o portão exposto.",
+  "inicio": 0,
+  "fim": 2.937
+ },
+ {
+  "n": 2,
+  "texto": "Parece pronto.",
+  "inicio": 2.961,
+  "fim": 3.866
+ },
+ {
+  "n": 3,
+  "texto": "Mas o terreno plano ajuda quem vem atacar.",
+  "inicio": 4.075,
+  "fim": 6.246
+ },
+ {
+  "n": 4,
+  "texto": "Escadas e uma torre de cerco se aproximam.",
+  "inicio": 6.42,
+  "fim": 9.381
+ }
+]

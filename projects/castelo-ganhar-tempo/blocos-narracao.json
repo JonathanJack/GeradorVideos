@@ -1,0 +1,15 @@
+[
+  { "id": "gancho", "inicio": 0.22, "limite": 6.30, "texto": "Quando o sino desse castelo tocar, repara onde está a bandeira vermelha." },
+  { "id": "muralha", "inicio": 6.52, "limite": 11.92, "texto": "Pedra por pedra, a muralha sobe. Lá na estrada, a tropa vem chegando." },
+  { "id": "olhar", "inicio": 12.27, "limite": 14.94, "texto": "Ela ouve passos. Vira pra ver." },
+  { "id": "bandeira-dentro", "inicio": 15.56, "limite": 17.70, "texto": "A bandeira já passou pelo portão." },
+  { "id": "sino-tarde", "inicio": 17.98, "limite": 19.84, "texto": "Só aí o sino toca." },
+  { "id": "pa", "inicio": 22.25, "limite": 26.15, "texto": "Uma pá corta a terra. O torrão cai no carrinho." },
+  { "id": "vala", "inicio": 26.45, "limite": 32.64, "texto": "Cada carrinho leva um pouco. E a vala vai contornando o castelo." },
+  { "id": "agua", "inicio": 33.05, "limite": 36.62, "texto": "Neste castelo, a água ocupa o trecho já escavado." },
+  { "id": "ponte", "inicio": 37.03, "limite": 41.79, "texto": "A prancha desce. Pronto, já dá pra passar." },
+  { "id": "mesma-estrada", "inicio": 42.30, "limite": 44.52, "texto": "Agora olha a mesma estrada." },
+  { "id": "bandeira-fora", "inicio": 44.99, "limite": 47.91, "texto": "Ouviu? A bandeira ainda tá do outro lado." },
+  { "id": "travessia", "inicio": 48.15, "limite": 51.49, "texto": "Ela atravessa. A ponte sobe atrás dela." },
+  { "id": "consequencia", "inicio": 52.55, "limite": 58.78, "texto": "O fosso deu aos moradores tempo de chegar ao abrigo. Mas e se o cerco durasse semanas?" }
+]

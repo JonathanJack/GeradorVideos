@@ -1,0 +1,767 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0,
+  "fim": 0.156
+ },
+ {
+  "palavra": "castelo",
+  "inicio": 0.192,
+  "fim": 0.551
+ },
+ {
+  "palavra": "parece",
+  "inicio": 0.575,
+  "fim": 0.814
+ },
+ {
+  "palavra": "impossível",
+  "inicio": 0.839,
+  "fim": 1.437
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.473,
+  "fim": 1.52
+ },
+ {
+  "palavra": "invadir.",
+  "inicio": 1.545,
+  "fim": 2.107
+ },
+ {
+  "palavra": "Até",
+  "inicio": 2.227,
+  "fim": 2.479
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.527,
+  "fim": 2.551
+ },
+ {
+  "palavra": "exército",
+  "inicio": 2.598,
+  "fim": 3.102
+ },
+ {
+  "palavra": "chegar.",
+  "inicio": 3.149,
+  "fim": 3.88
+ },
+ {
+  "palavra": "Você",
+  "inicio": 4,
+  "fim": 4.31
+ },
+ {
+  "palavra": "ergue",
+  "inicio": 4.363,
+  "fim": 4.593
+ },
+ {
+  "palavra": "muralhas",
+  "inicio": 4.646,
+  "fim": 5.145
+ },
+ {
+  "palavra": "baixas",
+  "inicio": 5.226,
+  "fim": 5.831
+ },
+ {
+  "palavra": "e",
+  "inicio": 5.899,
+  "fim": 5.925
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 5.993,
+  "fim": 6.208
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.235,
+  "fim": 6.262
+ },
+ {
+  "palavra": "portão",
+  "inicio": 6.316,
+  "fim": 6.787
+ },
+ {
+  "palavra": "exposto.",
+  "inicio": 6.828,
+  "fim": 7.406
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 7.434,
+  "fim": 7.797
+ },
+ {
+  "palavra": "pronto.",
+  "inicio": 7.851,
+  "fim": 8.484
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 8.726,
+  "fim": 8.901
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.969,
+  "fim": 8.995
+ },
+ {
+  "palavra": "terreno",
+  "inicio": 9.05,
+  "fim": 9.359
+ },
+ {
+  "palavra": "plano",
+  "inicio": 9.427,
+  "fim": 9.83
+ },
+ {
+  "palavra": "ajuda",
+  "inicio": 9.885,
+  "fim": 10.248
+ },
+ {
+  "palavra": "quem",
+  "inicio": 10.288,
+  "fim": 10.409
+ },
+ {
+  "palavra": "vem",
+  "inicio": 10.464,
+  "fim": 10.571
+ },
+ {
+  "palavra": "atacar.",
+  "inicio": 10.625,
+  "fim": 11.244
+ },
+ {
+  "palavra": "Escadas",
+  "inicio": 11.446,
+  "fim": 12.308
+ },
+ {
+  "palavra": "e",
+  "inicio": 12.362,
+  "fim": 12.389
+ },
+ {
+  "palavra": "uma",
+  "inicio": 12.429,
+  "fim": 12.631
+ },
+ {
+  "palavra": "torre",
+  "inicio": 12.725,
+  "fim": 13.049
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.102,
+  "fim": 13.197
+ },
+ {
+  "palavra": "cerco",
+  "inicio": 13.251,
+  "fim": 13.682
+ },
+ {
+  "palavra": "se",
+  "inicio": 13.722,
+  "fim": 13.789
+ },
+ {
+  "palavra": "aproximam.",
+  "inicio": 13.817,
+  "fim": 14.88
+ },
+ {
+  "palavra": "A",
+  "inicio": 15,
+  "fim": 15.067
+ },
+ {
+  "palavra": "torre",
+  "inicio": 15.177,
+  "fim": 15.441
+ },
+ {
+  "palavra": "encosta.",
+  "inicio": 15.464,
+  "fim": 16.148
+ },
+ {
+  "palavra": "As",
+  "inicio": 16.237,
+  "fim": 16.37
+ },
+ {
+  "palavra": "escadas",
+  "inicio": 16.425,
+  "fim": 16.823
+ },
+ {
+  "palavra": "alcançam",
+  "inicio": 16.878,
+  "fim": 17.286
+ },
+ {
+  "palavra": "o",
+  "inicio": 17.331,
+  "fim": 17.353
+ },
+ {
+  "palavra": "topo.",
+  "inicio": 17.408,
+  "fim": 17.904
+ },
+ {
+  "palavra": "O",
+  "inicio": 18.048,
+  "fim": 18.126
+ },
+ {
+  "palavra": "aríete",
+  "inicio": 18.215,
+  "fim": 18.589
+ },
+ {
+  "palavra": "rompe",
+  "inicio": 18.667,
+  "fim": 18.965
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.998,
+  "fim": 19.02
+ },
+ {
+  "palavra": "portão.",
+  "inicio": 19.054,
+  "fim": 19.65
+ },
+ {
+  "palavra": "Pedras",
+  "inicio": 19.849,
+  "fim": 20.247
+ },
+ {
+  "palavra": "caem.",
+  "inicio": 20.335,
+  "fim": 20.798
+ },
+ {
+  "palavra": "Os",
+  "inicio": 20.887,
+  "fim": 21.03
+ },
+ {
+  "palavra": "defensores",
+  "inicio": 21.074,
+  "fim": 21.583
+ },
+ {
+  "palavra": "recuam.",
+  "inicio": 21.638,
+  "fim": 22.245
+ },
+ {
+  "palavra": "O",
+  "inicio": 22.312,
+  "fim": 22.389
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 22.455,
+  "fim": 22.775
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 22.808,
+  "fim": 23.062
+ },
+ {
+  "palavra": "aberto.",
+  "inicio": 23.118,
+  "fim": 23.88
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 24,
+  "fim": 24.261
+ },
+ {
+  "palavra": "você",
+  "inicio": 24.304,
+  "fim": 24.493
+ },
+ {
+  "palavra": "pode",
+  "inicio": 24.55,
+  "fim": 24.723
+ },
+ {
+  "palavra": "voltar",
+  "inicio": 24.753,
+  "fim": 25.028
+ },
+ {
+  "palavra": "no",
+  "inicio": 25.057,
+  "fim": 25.143
+ },
+ {
+  "palavra": "tempo.",
+  "inicio": 25.202,
+  "fim": 25.636
+ },
+ {
+  "palavra": "E",
+  "inicio": 25.94,
+  "fim": 26.346
+ },
+ {
+  "palavra": "construir",
+  "inicio": 26.49,
+  "fim": 26.968
+ },
+ {
+  "palavra": "direito.",
+  "inicio": 27.011,
+  "fim": 27.879
+ },
+ {
+  "palavra": "Primeiro,",
+  "inicio": 28,
+  "fim": 28.547
+ },
+ {
+  "palavra": "cave",
+  "inicio": 28.652,
+  "fim": 28.915
+ },
+ {
+  "palavra": "um",
+  "inicio": 28.935,
+  "fim": 28.978
+ },
+ {
+  "palavra": "fosso.",
+  "inicio": 29.051,
+  "fim": 29.461
+ },
+ {
+  "palavra": "A",
+  "inicio": 29.524,
+  "fim": 29.576
+ },
+ {
+  "palavra": "terra",
+  "inicio": 29.661,
+  "fim": 29.861
+ },
+ {
+  "palavra": "sai,",
+  "inicio": 29.924,
+  "fim": 30.176
+ },
+ {
+  "palavra": "e",
+  "inicio": 30.207,
+  "fim": 30.313
+ },
+ {
+  "palavra": "a",
+  "inicio": 30.386,
+  "fim": 30.408
+ },
+ {
+  "palavra": "água",
+  "inicio": 30.449,
+  "fim": 30.734
+ },
+ {
+  "palavra": "ocupa",
+  "inicio": 30.796,
+  "fim": 31.143
+ },
+ {
+  "palavra": "o",
+  "inicio": 31.165,
+  "fim": 31.195
+ },
+ {
+  "palavra": "espaço.",
+  "inicio": 31.227,
+  "fim": 31.753
+ },
+ {
+  "palavra": "Agora,",
+  "inicio": 32.005,
+  "fim": 32.488
+ },
+ {
+  "palavra": "o",
+  "inicio": 32.625,
+  "fim": 32.678
+ },
+ {
+  "palavra": "inimigo",
+  "inicio": 32.709,
+  "fim": 33.025
+ },
+ {
+  "palavra": "não",
+  "inicio": 33.056,
+  "fim": 33.151
+ },
+ {
+  "palavra": "chega",
+  "inicio": 33.183,
+  "fim": 33.404
+ },
+ {
+  "palavra": "direto",
+  "inicio": 33.435,
+  "fim": 33.708
+ },
+ {
+  "palavra": "à",
+  "inicio": 33.729,
+  "fim": 33.751
+ },
+ {
+  "palavra": "muralha.",
+  "inicio": 33.781,
+  "fim": 34.276
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 34.528,
+  "fim": 34.707
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 34.759,
+  "fim": 35.043
+ },
+ {
+  "palavra": "levadiça",
+  "inicio": 35.085,
+  "fim": 35.674
+ },
+ {
+  "palavra": "controla",
+  "inicio": 35.726,
+  "fim": 36.326
+ },
+ {
+  "palavra": "a",
+  "inicio": 36.399,
+  "fim": 36.451
+ },
+ {
+  "palavra": "passagem.",
+  "inicio": 36.526,
+  "fim": 37.261
+ },
+ {
+  "palavra": "Muralhas",
+  "inicio": 37.482,
+  "fim": 37.965
+ },
+ {
+  "palavra": "mais",
+  "inicio": 38.018,
+  "fim": 38.197
+ },
+ {
+  "palavra": "altas",
+  "inicio": 38.271,
+  "fim": 38.628
+ },
+ {
+  "palavra": "dificultam",
+  "inicio": 38.702,
+  "fim": 39.363
+ },
+ {
+  "palavra": "as",
+  "inicio": 39.416,
+  "fim": 39.468
+ },
+ {
+  "palavra": "escadas.",
+  "inicio": 39.532,
+  "fim": 40.163
+ },
+ {
+  "palavra": "Torres",
+  "inicio": 40.457,
+  "fim": 40.846
+ },
+ {
+  "palavra": "protegem",
+  "inicio": 40.898,
+  "fim": 41.361
+ },
+ {
+  "palavra": "os",
+  "inicio": 41.413,
+  "fim": 41.488
+ },
+ {
+  "palavra": "cantos.",
+  "inicio": 41.561,
+  "fim": 42.129
+ },
+ {
+  "palavra": "O",
+  "inicio": 42.286,
+  "fim": 42.35
+ },
+ {
+  "palavra": "portão",
+  "inicio": 42.455,
+  "fim": 42.865
+ },
+ {
+  "palavra": "ganha",
+  "inicio": 42.927,
+  "fim": 43.169
+ },
+ {
+  "palavra": "reforço.",
+  "inicio": 43.201,
+  "fim": 43.863
+ },
+ {
+  "palavra": "Lá",
+  "inicio": 44.158,
+  "fim": 44.304
+ },
+ {
+  "palavra": "em",
+  "inicio": 44.336,
+  "fim": 44.389
+ },
+ {
+  "palavra": "cima,",
+  "inicio": 44.452,
+  "fim": 44.82
+ },
+ {
+  "palavra": "arqueiros",
+  "inicio": 44.883,
+  "fim": 45.367
+ },
+ {
+  "palavra": "vigiam",
+  "inicio": 45.408,
+  "fim": 45.766
+ },
+ {
+  "palavra": "a",
+  "inicio": 45.818,
+  "fim": 45.839
+ },
+ {
+  "palavra": "aproximação.",
+  "inicio": 45.86,
+  "fim": 46.88
+ },
+ {
+  "palavra": "O",
+  "inicio": 47,
+  "fim": 47.103
+ },
+ {
+  "palavra": "ataque",
+  "inicio": 47.172,
+  "fim": 47.449
+ },
+ {
+  "palavra": "se",
+  "inicio": 47.472,
+  "fim": 47.564
+ },
+ {
+  "palavra": "repete.",
+  "inicio": 47.587,
+  "fim": 48.116
+ },
+ {
+  "palavra": "A",
+  "inicio": 48.197,
+  "fim": 48.266
+ },
+ {
+  "palavra": "torre",
+  "inicio": 48.358,
+  "fim": 48.553
+ },
+ {
+  "palavra": "para",
+  "inicio": 48.6,
+  "fim": 48.761
+ },
+ {
+  "palavra": "no",
+  "inicio": 48.807,
+  "fim": 48.876
+ },
+ {
+  "palavra": "fosso.",
+  "inicio": 48.945,
+  "fim": 49.29
+ },
+ {
+  "palavra": "As",
+  "inicio": 49.325,
+  "fim": 49.44
+ },
+ {
+  "palavra": "escadas",
+  "inicio": 49.486,
+  "fim": 49.843
+ },
+ {
+  "palavra": "ficam",
+  "inicio": 49.889,
+  "fim": 50.096
+ },
+ {
+  "palavra": "curtas,",
+  "inicio": 50.153,
+  "fim": 50.568
+ },
+ {
+  "palavra": "e",
+  "inicio": 50.591,
+  "fim": 50.625
+ },
+ {
+  "palavra": "a",
+  "inicio": 50.672,
+  "fim": 50.695
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 50.763,
+  "fim": 51.074
+ },
+ {
+  "palavra": "sobe.",
+  "inicio": 51.144,
+  "fim": 51.88
+ },
+ {
+  "palavra": "Um",
+  "inicio": 52,
+  "fim": 52.133
+ },
+ {
+  "palavra": "castelo",
+  "inicio": 52.18,
+  "fim": 52.577
+ },
+ {
+  "palavra": "não",
+  "inicio": 52.613,
+  "fim": 52.697
+ },
+ {
+  "palavra": "precisava",
+  "inicio": 52.722,
+  "fim": 53.106
+ },
+ {
+  "palavra": "ser",
+  "inicio": 53.13,
+  "fim": 53.239
+ },
+ {
+  "palavra": "impossível",
+  "inicio": 53.286,
+  "fim": 53.84
+ },
+ {
+  "palavra": "de",
+  "inicio": 53.876,
+  "fim": 53.936
+ },
+ {
+  "palavra": "atacar.",
+  "inicio": 53.96,
+  "fim": 54.465
+ },
+ {
+  "palavra": "Só",
+  "inicio": 54.718,
+  "fim": 54.85
+ },
+ {
+  "palavra": "precisava",
+  "inicio": 54.898,
+  "fim": 55.295
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 55.331,
+  "fim": 55.56
+ },
+ {
+  "palavra": "cada",
+  "inicio": 55.595,
+  "fim": 55.86
+ },
+ {
+  "palavra": "ataque",
+  "inicio": 55.884,
+  "fim": 56.281
+ },
+ {
+  "palavra": "custar",
+  "inicio": 56.317,
+  "fim": 56.654
+ },
+ {
+  "palavra": "caro.",
+  "inicio": 56.726,
+  "fim": 57.134
+ },
+ {
+  "palavra": "Qual",
+  "inicio": 57.423,
+  "fim": 57.616
+ },
+ {
+  "palavra": "defesa",
+  "inicio": 57.676,
+  "fim": 58.085
+ },
+ {
+  "palavra": "você",
+  "inicio": 58.12,
+  "fim": 58.265
+ },
+ {
+  "palavra": "colocaria",
+  "inicio": 58.337,
+  "fim": 58.782
+ },
+ {
+  "palavra": "primeiro?",
+  "inicio": 58.819,
+  "fim": 59.601
+ }
+]

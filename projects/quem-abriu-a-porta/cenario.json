@@ -1,0 +1,5094 @@
+{
+  "ambiente": {
+    "fundo": "cidade",
+    "chao": "piso",
+    "horario": "nublado",
+    "clima": "limpo",
+    "decoracao": false,
+    "nuvens": false
+  },
+  "objetosSala": [
+    {
+      "id": "sala-piso",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.02,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.16,
+          4.79
+        ],
+        "cor": "#b6ad99",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x--4",
+      "asset": "forma",
+      "pos": [
+        -2.248,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x--3",
+      "asset": "forma",
+      "pos": [
+        -1.686,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x--2",
+      "asset": "forma",
+      "pos": [
+        -1.124,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x--1",
+      "asset": "forma",
+      "pos": [
+        -0.562,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x-0",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x-1",
+      "asset": "forma",
+      "pos": [
+        0.562,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x-2",
+      "asset": "forma",
+      "pos": [
+        1.124,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x-3",
+      "asset": "forma",
+      "pos": [
+        1.686,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-x-4",
+      "asset": "forma",
+      "pos": [
+        2.248,
+        0.1004,
+        -0.845
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          4.79
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z--5",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -2.81
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z--4",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -2.248
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z--3",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -1.686
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z--2",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -1.124
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z--1",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        -0.562
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z-0",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        0
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z-1",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        0.562
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rejunte-z-2",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        1.124
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-parede-esq",
+      "asset": "forma",
+      "pos": [
+        -1.615,
+        1.46,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.17,
+          2.72,
+          0.15
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-parede-dir",
+      "asset": "forma",
+      "pos": [
+        1.615,
+        1.46,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.17,
+          2.72,
+          0.15
+        ],
+        "cor": "#8095a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-verga",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.485,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.06,
+          0.67,
+          0.15
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-batente--1",
+      "asset": "forma",
+      "pos": [
+        -0.555,
+        1.13,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.05,
+          2.06,
+          0.187
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-guarnicao--1",
+      "asset": "forma",
+      "pos": [
+        -0.601,
+        1.153,
+        -3.059
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.067,
+          2.106,
+          0.044
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-rodape--1",
+      "asset": "forma",
+      "pos": [
+        -1.63,
+        0.15,
+        -3.048
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2,
+          0.1,
+          0.028
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-batente-1",
+      "asset": "forma",
+      "pos": [
+        0.555,
+        1.13,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.05,
+          2.06,
+          0.187
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-guarnicao-1",
+      "asset": "forma",
+      "pos": [
+        0.601,
+        1.153,
+        -3.059
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.067,
+          2.106,
+          0.044
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-rodape-1",
+      "asset": "forma",
+      "pos": [
+        1.63,
+        0.15,
+        -3.048
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2,
+          0.1,
+          0.028
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-marco-topo",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.183,
+        -3.15
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.195,
+          0.075,
+          0.186
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-guarnicao-topo",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.214,
+        -3.055
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.258,
+          0.064,
+          0.045
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-soleira",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.103,
+        -3.155
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.057,
+          0.008,
+          0.192
+        ],
+        "cor": "#8d9291",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-interruptor",
+      "asset": "forma",
+      "pos": [
+        0.83,
+        1.165,
+        -3.05
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.081,
+          0.107,
+          0.032
+        ],
+        "cor": "#d3d1be",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "entrada-tecla",
+      "asset": "forma",
+      "pos": [
+        0.83,
+        1.166,
+        -3.029
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.019,
+          0.034,
+          0.012
+        ],
+        "cor": "#a9aaa0",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-parede-direita",
+      "asset": "forma",
+      "pos": [
+        2.63,
+        1.46,
+        -0.76
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          2.72,
+          4.64
+        ],
+        "cor": "#8095a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rodape-dir",
+      "asset": "forma",
+      "pos": [
+        2.543,
+        0.148,
+        -0.77
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.031,
+          0.096,
+          4.63
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-parede-janela-frente",
+      "asset": "forma",
+      "pos": [
+        -2.63,
+        1.46,
+        -1.62
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          2.72,
+          2.92
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-parede-janela-fundo",
+      "asset": "forma",
+      "pos": [
+        -2.63,
+        1.46,
+        1.4
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          2.72,
+          0.3
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-parede-peitoril",
+      "asset": "forma",
+      "pos": [
+        -2.63,
+        0.485,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          0.77,
+          1.41
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-parede-verga-janela",
+      "asset": "forma",
+      "pos": [
+        -2.63,
+        2.55,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          0.54,
+          1.41
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-rodape-esq",
+      "asset": "forma",
+      "pos": [
+        -2.543,
+        0.148,
+        -0.77
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.031,
+          0.096,
+          4.63
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-peitoril",
+      "asset": "forma",
+      "pos": [
+        -2.628,
+        0.879,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.242,
+          0.044,
+          1.52
+        ],
+        "cor": "#c0c1b7",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-trilho-alto",
+      "asset": "forma",
+      "pos": [
+        -2.62,
+        2.259,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.145,
+          0.055,
+          1.43
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-trilho-baixo",
+      "asset": "forma",
+      "pos": [
+        -2.62,
+        0.924,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.137,
+          0.055,
+          1.39
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-perfil--0.133",
+      "asset": "forma",
+      "pos": [
+        -2.62,
+        1.592,
+        -0.133
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.132,
+          1.36,
+          0.045
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-perfil-0.545",
+      "asset": "forma",
+      "pos": [
+        -2.62,
+        1.592,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.132,
+          1.36,
+          0.045
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-perfil-1.225",
+      "asset": "forma",
+      "pos": [
+        -2.62,
+        1.592,
+        1.225
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.132,
+          1.36,
+          0.045
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-vidro-0",
+      "asset": "forma",
+      "pos": [
+        -2.625,
+        1.597,
+        0.202
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.012,
+          1.27,
+          0.645
+        ],
+        "cor": "#799cbf",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      },
+      "opacidade": 0.13
+    },
+    {
+      "id": "janela-vidro-1",
+      "asset": "forma",
+      "pos": [
+        -2.625,
+        1.597,
+        0.887
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.012,
+          1.27,
+          0.645
+        ],
+        "cor": "#799cbf",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      },
+      "opacidade": 0.13
+    },
+    {
+      "id": "janela-fecho",
+      "asset": "forma",
+      "pos": [
+        -2.54,
+        1.47,
+        0.545
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.032,
+          0.117,
+          0.04
+        ],
+        "cor": "#42576c",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "janela-cortina-trilho",
+      "asset": "tubo",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "params": {
+        "pontos": [
+          [
+            -2.49,
+            2.373,
+            -0.31
+          ],
+          [
+            -2.49,
+            2.373,
+            1.39
+          ]
+        ],
+        "raio": 0.018,
+        "cor": "#61778a"
+      }
+    },
+    {
+      "id": "cortina-prega-0-0",
+      "asset": "forma",
+      "pos": [
+        -2.475,
+        1.65,
+        -0.31
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.064
+        ],
+        "cor": "#bbc8ca",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-0-1",
+      "asset": "forma",
+      "pos": [
+        -2.454,
+        1.65,
+        -0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.064
+        ],
+        "cor": "#a5b8c6",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-0-2",
+      "asset": "forma",
+      "pos": [
+        -2.475,
+        1.65,
+        -0.19
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.064
+        ],
+        "cor": "#bbc8ca",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-0-3",
+      "asset": "forma",
+      "pos": [
+        -2.454,
+        1.65,
+        -0.13
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.064
+        ],
+        "cor": "#a5b8c6",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-1-0",
+      "asset": "forma",
+      "pos": [
+        -2.475,
+        1.65,
+        1.2025
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.049
+        ],
+        "cor": "#bbc8ca",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-1-1",
+      "asset": "forma",
+      "pos": [
+        -2.454,
+        1.65,
+        1.2475
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.049
+        ],
+        "cor": "#a5b8c6",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-1-2",
+      "asset": "forma",
+      "pos": [
+        -2.475,
+        1.65,
+        1.2925
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.049
+        ],
+        "cor": "#bbc8ca",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cortina-prega-1-3",
+      "asset": "forma",
+      "pos": [
+        -2.454,
+        1.65,
+        1.3375
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.06,
+          1.37,
+          0.049
+        ],
+        "cor": "#a5b8c6",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-divisoria-esq",
+      "asset": "forma",
+      "pos": [
+        -1.715,
+        1.46,
+        1.5495
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.71,
+          2.72,
+          0.145
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-divisoria-dir",
+      "asset": "forma",
+      "pos": [
+        1.715,
+        1.46,
+        1.5495
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.71,
+          2.72,
+          0.145
+        ],
+        "cor": "#8095a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-porta-verga",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.51,
+        1.5495
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.72,
+          0.62,
+          0.145
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-marco--1",
+      "asset": "forma",
+      "pos": [
+        -0.879,
+        1.149,
+        1.562
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.038,
+          2.102,
+          0.197
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-guarnicao--1",
+      "asset": "forma",
+      "pos": [
+        -0.924,
+        1.166,
+        1.45
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.068,
+          2.13,
+          0.039
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rodape-frente--1",
+      "asset": "forma",
+      "pos": [
+        -1.78,
+        0.15,
+        1.455
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.54,
+          0.095,
+          0.034
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-marco-1",
+      "asset": "forma",
+      "pos": [
+        0.879,
+        1.149,
+        1.562
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.038,
+          2.102,
+          0.197
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-guarnicao-1",
+      "asset": "forma",
+      "pos": [
+        0.924,
+        1.166,
+        1.45
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.068,
+          2.13,
+          0.039
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rodape-frente-1",
+      "asset": "forma",
+      "pos": [
+        1.78,
+        0.15,
+        1.455
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.54,
+          0.095,
+          0.034
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-marco-topo",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.205,
+        1.556
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.823,
+          0.06,
+          0.197
+        ],
+        "cor": "#64798e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-guarnicao-topo",
+      "asset": "forma",
+      "pos": [
+        0,
+        2.242,
+        1.447
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.916,
+          0.067,
+          0.036
+        ],
+        "cor": "#b1c1cc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-soleira",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.102,
+        1.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.722,
+          0.007,
+          0.185
+        ],
+        "cor": "#a0937d",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-tampo",
+      "asset": "forma",
+      "pos": [
+        -1.55,
+        0.808,
+        -0.65
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.12,
+          0.024,
+          0.74
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-saia-frente",
+      "asset": "forma",
+      "pos": [
+        -1.55,
+        0.751,
+        -0.321
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.02,
+          0.091,
+          0.039
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-saia-fundo",
+      "asset": "forma",
+      "pos": [
+        -1.55,
+        0.751,
+        -0.979
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.02,
+          0.091,
+          0.039
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-perna-0-0",
+      "asset": "forma",
+      "pos": [
+        -2.027,
+        0.424,
+        -0.963
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.07,
+          0.646,
+          0.071
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-perna-0-1",
+      "asset": "forma",
+      "pos": [
+        -2.027,
+        0.424,
+        -0.337
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.07,
+          0.646,
+          0.071
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-perna-1-0",
+      "asset": "forma",
+      "pos": [
+        -1.073,
+        0.424,
+        -0.963
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.07,
+          0.646,
+          0.071
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-perna-1-1",
+      "asset": "forma",
+      "pos": [
+        -1.073,
+        0.424,
+        -0.337
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.07,
+          0.646,
+          0.071
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-veio-0",
+      "asset": "forma",
+      "pos": [
+        -1.58,
+        0.8203,
+        -0.839
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.9,
+          0.0005,
+          0.003
+        ],
+        "cor": "#ae8465",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-veio-1",
+      "asset": "forma",
+      "pos": [
+        -1.555,
+        0.8203,
+        -0.652
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.84,
+          0.0005,
+          0.003
+        ],
+        "cor": "#a87d60",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "mesa-veio-2",
+      "asset": "forma",
+      "pos": [
+        -1.53,
+        0.8203,
+        -0.465
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.78,
+          0.0005,
+          0.003
+        ],
+        "cor": "#ae8465",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "tapete-entrada",
+      "asset": "forma",
+      "pos": [
+        0.02,
+        0.106,
+        -2.49
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.87,
+          0.012,
+          0.48
+        ],
+        "cor": "#806b59",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "tapete-listra--2.67",
+      "asset": "forma",
+      "pos": [
+        0.02,
+        0.113,
+        -2.67
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.83,
+          0.002,
+          0.025
+        ],
+        "cor": "#c3a47a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "tapete-listra--2.31",
+      "asset": "forma",
+      "pos": [
+        0.02,
+        0.113,
+        -2.31
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.83,
+          0.002,
+          0.025
+        ],
+        "cor": "#c3a47a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-rodape",
+      "asset": "forma",
+      "pos": [
+        2.102,
+        0.26,
+        0.29
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.938,
+          0.269,
+          1.876
+        ],
+        "cor": "#435468",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-braco-0",
+      "asset": "forma",
+      "pos": [
+        2.105,
+        0.588,
+        -0.61
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.938,
+          0.322,
+          0.158
+        ],
+        "cor": "#567287",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-pe-0-1.747",
+      "asset": "forma",
+      "pos": [
+        1.747,
+        0.147,
+        -0.61
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.047,
+          0.089,
+          0.05
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-pe-0-2.454",
+      "asset": "forma",
+      "pos": [
+        2.454,
+        0.147,
+        -0.61
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.047,
+          0.089,
+          0.05
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-braco-1",
+      "asset": "forma",
+      "pos": [
+        2.105,
+        0.588,
+        1.18
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.938,
+          0.322,
+          0.158
+        ],
+        "cor": "#567287",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-pe-1-1.747",
+      "asset": "forma",
+      "pos": [
+        1.747,
+        0.147,
+        1.18
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.047,
+          0.089,
+          0.05
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-pe-1-2.454",
+      "asset": "forma",
+      "pos": [
+        2.454,
+        0.147,
+        1.18
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.047,
+          0.089,
+          0.05
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-encosto",
+      "asset": "forma",
+      "pos": [
+        2.474,
+        0.774,
+        0.286
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.175,
+          0.574,
+          1.66
+        ],
+        "cor": "#4a6378",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-assento-0",
+      "asset": "forma",
+      "pos": [
+        2.06,
+        0.473,
+        -0.118
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.782,
+          0.167,
+          0.8
+        ],
+        "cor": "#638093",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-almofada-encosto-0",
+      "asset": "forma",
+      "pos": [
+        2.373,
+        0.756,
+        -0.118
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.154,
+          0.453,
+          0.785
+        ],
+        "cor": "#59778a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-assento-1",
+      "asset": "forma",
+      "pos": [
+        2.06,
+        0.473,
+        0.716
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.782,
+          0.167,
+          0.8
+        ],
+        "cor": "#638093",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-almofada-encosto-1",
+      "asset": "forma",
+      "pos": [
+        2.373,
+        0.756,
+        0.716
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.154,
+          0.453,
+          0.785
+        ],
+        "cor": "#59778a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sofa-almofada-terracota",
+      "asset": "forma",
+      "pos": [
+        2.28,
+        0.741,
+        0.946
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.147,
+          0.328,
+          0.354
+        ],
+        "cor": "#ac7866",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": 12
+    },
+    {
+      "id": "tapete-sala",
+      "asset": "forma",
+      "pos": [
+        0.763,
+        0.105,
+        0.411
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.724,
+          0.008,
+          1.719
+        ],
+        "cor": "#858b82",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-tapete-listra--0.03",
+      "asset": "forma",
+      "pos": [
+        -0.03,
+        0.109,
+        0.411
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.028,
+          0.001,
+          1.615
+        ],
+        "cor": "#b4b3a4",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-tapete-listra-1.556",
+      "asset": "forma",
+      "pos": [
+        1.556,
+        0.109,
+        0.411
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.028,
+          0.001,
+          1.615
+        ],
+        "cor": "#b4b3a4",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-tapete-trama--0.37",
+      "asset": "forma",
+      "pos": [
+        0.768,
+        0.109,
+        -0.37
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.585,
+          0.001,
+          0.023
+        ],
+        "cor": "#adb1a3",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-tapete-trama-1.19",
+      "asset": "forma",
+      "pos": [
+        0.768,
+        0.109,
+        1.19
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.585,
+          0.001,
+          0.023
+        ],
+        "cor": "#adb1a3",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro",
+      "asset": "forma",
+      "pos": [
+        2.547,
+        1.749,
+        0.31
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.037,
+          0.521,
+          0.687
+        ],
+        "cor": "#596777",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro-paspatur",
+      "asset": "forma",
+      "pos": [
+        2.523,
+        1.749,
+        0.31
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.014,
+          0.441,
+          0.592
+        ],
+        "cor": "#bbbaab",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro-paisagem",
+      "asset": "forma",
+      "pos": [
+        2.512,
+        1.751,
+        0.31
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.012,
+          0.338,
+          0.486
+        ],
+        "cor": "#8da6b8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro-colina",
+      "asset": "forma",
+      "pos": [
+        2.504,
+        1.698,
+        0.372
+      ],
+      "params": {
+        "tipo": "esfera",
+        "tamanho": [
+          0.008,
+          0.145,
+          0.328
+        ],
+        "cor": "#647b89",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro-relevo",
+      "asset": "forma",
+      "pos": [
+        2.497,
+        1.685,
+        0.218
+      ],
+      "params": {
+        "tipo": "esfera",
+        "tamanho": [
+          0.008,
+          0.117,
+          0.255
+        ],
+        "cor": "#758e83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "sala-quadro-lua",
+      "asset": "forma",
+      "pos": [
+        2.499,
+        1.837,
+        0.185
+      ],
+      "params": {
+        "tipo": "esfera",
+        "tamanho": [
+          0.009,
+          0.086,
+          0.086
+        ],
+        "cor": "#cfb794",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    }
+  ],
+  "objetosQuarto": [
+    {
+      "id": "quarto-piso",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.02,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.16,
+          2.8
+        ],
+        "cor": "#a2998c",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x--4",
+      "asset": "forma",
+      "pos": [
+        -2.248,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x--3",
+      "asset": "forma",
+      "pos": [
+        -1.686,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x--2",
+      "asset": "forma",
+      "pos": [
+        -1.124,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x--1",
+      "asset": "forma",
+      "pos": [
+        -0.562,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x-0",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x-1",
+      "asset": "forma",
+      "pos": [
+        0.562,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x-2",
+      "asset": "forma",
+      "pos": [
+        1.124,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x-3",
+      "asset": "forma",
+      "pos": [
+        1.686,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-x-4",
+      "asset": "forma",
+      "pos": [
+        2.248,
+        0.1004,
+        2.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.01,
+          0.001,
+          2.8
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-z-2.112",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        2.112
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-z-2.674",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        2.674
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-z-3.236",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        3.236
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rejunte-z-3.798",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.1004,
+        3.798
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.3,
+          0.001,
+          0.01
+        ],
+        "cor": "#8e8b83",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-parede-esq",
+      "asset": "forma",
+      "pos": [
+        -2.63,
+        1.46,
+        2.985
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          2.72,
+          2.87
+        ],
+        "cor": "#9daebd",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-parede-dir",
+      "asset": "forma",
+      "pos": [
+        2.63,
+        1.46,
+        2.985
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.14,
+          2.72,
+          2.87
+        ],
+        "cor": "#8095a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-parede-fundo",
+      "asset": "forma",
+      "pos": [
+        0,
+        1.46,
+        4.35
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.14,
+          2.72,
+          0.14
+        ],
+        "cor": "#9dabb7",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rodape-lado--1",
+      "asset": "forma",
+      "pos": [
+        -2.543,
+        0.148,
+        2.927
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.031,
+          0.096,
+          2.726
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rodape-lado-1",
+      "asset": "forma",
+      "pos": [
+        2.543,
+        0.148,
+        2.927
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.031,
+          0.096,
+          2.726
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-rodape-fundo",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.148,
+        4.257
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.2,
+          0.096,
+          0.031
+        ],
+        "cor": "#8c98a2",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-tapete",
+      "asset": "forma",
+      "pos": [
+        0.836,
+        0.104,
+        2.343
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.93,
+          0.007,
+          1.09
+        ],
+        "cor": "#7c929a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-tapete-filete-0.035",
+      "asset": "forma",
+      "pos": [
+        0.035,
+        0.109,
+        2.343
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.025,
+          0.001,
+          1.035
+        ],
+        "cor": "#b6b9a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-tapete-filete-1.642",
+      "asset": "forma",
+      "pos": [
+        1.642,
+        0.109,
+        2.343
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.025,
+          0.001,
+          1.035
+        ],
+        "cor": "#b6b9a8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-base",
+      "asset": "forma",
+      "pos": [
+        1.25,
+        0.334,
+        3.485
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.19,
+          0.384,
+          1.423
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-friso",
+      "asset": "forma",
+      "pos": [
+        1.24,
+        0.486,
+        3.481
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.22,
+          0.063,
+          1.438
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-pe-0.26-2.848",
+      "asset": "forma",
+      "pos": [
+        0.26,
+        0.135,
+        2.848
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.093,
+          0.069,
+          0.092
+        ],
+        "cor": "#664736",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-pe-0.26-4.126",
+      "asset": "forma",
+      "pos": [
+        0.26,
+        0.135,
+        4.126
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.093,
+          0.069,
+          0.092
+        ],
+        "cor": "#664736",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-pe-2.232-2.848",
+      "asset": "forma",
+      "pos": [
+        2.232,
+        0.135,
+        2.848
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.093,
+          0.069,
+          0.092
+        ],
+        "cor": "#664736",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-pe-2.232-4.126",
+      "asset": "forma",
+      "pos": [
+        2.232,
+        0.135,
+        4.126
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.093,
+          0.069,
+          0.092
+        ],
+        "cor": "#664736",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-colchao",
+      "asset": "forma",
+      "pos": [
+        1.25,
+        0.589,
+        3.485
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.14,
+          0.142,
+          1.39
+        ],
+        "cor": "#d2c7b3",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-lencol",
+      "asset": "forma",
+      "pos": [
+        1.25,
+        0.657,
+        3.485
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.134,
+          0.006,
+          1.375
+        ],
+        "cor": "#afbac0",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-lencol-frente",
+      "asset": "forma",
+      "pos": [
+        1.25,
+        0.615,
+        2.794
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.127,
+          0.081,
+          0.009
+        ],
+        "cor": "#a4b1b8",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-lencol-trama",
+      "asset": "forma",
+      "pos": [
+        1.25,
+        0.661,
+        2.841
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.1,
+          0.002,
+          0.018
+        ],
+        "cor": "#c1c5bc",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-cabeceira",
+      "asset": "forma",
+      "pos": [
+        2.369,
+        0.719,
+        3.492
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.109,
+          0.497,
+          1.518
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-cabeceira-friso",
+      "asset": "forma",
+      "pos": [
+        2.303,
+        0.868,
+        3.492
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.025,
+          0.045,
+          1.466
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "cama-travesseiro-0",
+      "asset": "forma",
+      "pos": [
+        2.024,
+        0.701,
+        3.121
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.462,
+          0.088,
+          0.559
+        ],
+        "cor": "#d2c5b3",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": -7
+    },
+    {
+      "id": "cama-travesseiro-costura-0",
+      "asset": "forma",
+      "pos": [
+        1.817,
+        0.704,
+        3.121
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.006,
+          0.049,
+          0.479
+        ],
+        "cor": "#b2a89a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": -7
+    },
+    {
+      "id": "cama-travesseiro-1",
+      "asset": "forma",
+      "pos": [
+        2.024,
+        0.701,
+        3.838
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.462,
+          0.088,
+          0.559
+        ],
+        "cor": "#c5bcaa",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": 4
+    },
+    {
+      "id": "cama-travesseiro-costura-1",
+      "asset": "forma",
+      "pos": [
+        1.817,
+        0.704,
+        3.838
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.006,
+          0.049,
+          0.479
+        ],
+        "cor": "#b2a89a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": 4
+    },
+    {
+      "id": "quarto-criado-base",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.323,
+        3.747
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.57,
+          0.423,
+          0.51
+        ],
+        "cor": "#855940",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-criado-tampo",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.561,
+        3.747
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.612,
+          0.048,
+          0.54
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-criado-gaveta-0",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.256,
+        3.476
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.512,
+          0.126,
+          0.034
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-criado-puxador-0",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.256,
+        3.451
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.105,
+          0.026,
+          0.028
+        ],
+        "cor": "#586577",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-criado-gaveta-1",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.438,
+        3.476
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.512,
+          0.126,
+          0.034
+        ],
+        "cor": "#9f6e4f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-criado-puxador-1",
+      "asset": "forma",
+      "pos": [
+        -0.403,
+        0.438,
+        3.451
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.105,
+          0.026,
+          0.028
+        ],
+        "cor": "#586577",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "abajur-base",
+      "asset": "forma",
+      "pos": [
+        -0.413,
+        0.591,
+        3.766
+      ],
+      "params": {
+        "tipo": "cilindro",
+        "tamanho": [
+          0.258,
+          0.021,
+          0.258
+        ],
+        "cor": "#626d73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "abajur-haste",
+      "asset": "forma",
+      "pos": [
+        -0.413,
+        0.738,
+        3.766
+      ],
+      "params": {
+        "tipo": "cilindro",
+        "tamanho": [
+          0.035,
+          0.284,
+          0.035
+        ],
+        "cor": "#586577",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "abajur-cupula",
+      "asset": "forma",
+      "pos": [
+        -0.413,
+        0.89,
+        3.766
+      ],
+      "params": {
+        "tipo": "cilindro",
+        "tamanho": [
+          0.303,
+          0.249,
+          0.303
+        ],
+        "cor": "#ab9a84",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "abajur-costura",
+      "asset": "forma",
+      "pos": [
+        -0.413,
+        0.768,
+        3.766
+      ],
+      "params": {
+        "tipo": "cilindro",
+        "tamanho": [
+          0.307,
+          0.012,
+          0.307
+        ],
+        "cor": "#888d8c",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-livro-baixo",
+      "asset": "forma",
+      "pos": [
+        -0.61,
+        0.599,
+        3.666
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.11,
+          0.025,
+          0.163
+        ],
+        "cor": "#566a7a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": 10
+    },
+    {
+      "id": "quarto-livro-cima",
+      "asset": "forma",
+      "pos": [
+        -0.605,
+        0.624,
+        3.661
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.105,
+          0.023,
+          0.147
+        ],
+        "cor": "#a88464",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      },
+      "giro": -5
+    },
+    {
+      "id": "quarto-armario",
+      "asset": "forma",
+      "pos": [
+        -1.78,
+        1.072,
+        3.974
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.222,
+          1.943,
+          0.533
+        ],
+        "cor": "#74695f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-soclo",
+      "asset": "forma",
+      "pos": [
+        -1.78,
+        0.146,
+        3.974
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          1.158,
+          0.089,
+          0.468
+        ],
+        "cor": "#5e5f5a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-porta-0",
+      "asset": "forma",
+      "pos": [
+        -2.085,
+        1.102,
+        3.689
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.59,
+          1.807,
+          0.043
+        ],
+        "cor": "#8a8072",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-moldura-0",
+      "asset": "forma",
+      "pos": [
+        -2.085,
+        1.168,
+        3.661
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.415,
+          1.376,
+          0.013
+        ],
+        "cor": "#817668",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-puxador-0",
+      "asset": "forma",
+      "pos": [
+        -1.869,
+        1.212,
+        3.645
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.035,
+          0.185,
+          0.032
+        ],
+        "cor": "#586577",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-porta-1",
+      "asset": "forma",
+      "pos": [
+        -1.475,
+        1.102,
+        3.689
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.59,
+          1.807,
+          0.043
+        ],
+        "cor": "#8a8072",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-moldura-1",
+      "asset": "forma",
+      "pos": [
+        -1.475,
+        1.168,
+        3.661
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.415,
+          1.376,
+          0.013
+        ],
+        "cor": "#817668",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-armario-puxador-1",
+      "asset": "forma",
+      "pos": [
+        -1.691,
+        1.212,
+        3.645
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.035,
+          0.185,
+          0.032
+        ],
+        "cor": "#586577",
+        "apoiada": false,
+        "brilho": true,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro",
+      "asset": "forma",
+      "pos": [
+        1.07,
+        1.76,
+        4.247
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.77,
+          0.476,
+          0.041
+        ],
+        "cor": "#627483",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-paspatur",
+      "asset": "forma",
+      "pos": [
+        1.07,
+        1.76,
+        4.219
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.687,
+          0.396,
+          0.017
+        ],
+        "cor": "#c1bcad",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-arte",
+      "asset": "forma",
+      "pos": [
+        1.07,
+        1.76,
+        4.207
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.557,
+          0.292,
+          0.01
+        ],
+        "cor": "#7f97a3",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-barra-0",
+      "asset": "forma",
+      "pos": [
+        0.872,
+        1.696,
+        4.199
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.087,
+          0.09,
+          0.007
+        ],
+        "cor": "#5f788e",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-barra-1",
+      "asset": "forma",
+      "pos": [
+        1.02,
+        1.725,
+        4.199
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.087,
+          0.118,
+          0.007
+        ],
+        "cor": "#8b9b91",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-barra-2",
+      "asset": "forma",
+      "pos": [
+        1.17,
+        1.754,
+        4.199
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.087,
+          0.146,
+          0.007
+        ],
+        "cor": "#59727f",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "quarto-quadro-barra-3",
+      "asset": "forma",
+      "pos": [
+        1.307,
+        1.783,
+        4.199
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.087,
+          0.174,
+          0.007
+        ],
+        "cor": "#b6a28c",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    }
+  ],
+  "objetosExterior": [
+    {
+      "id": "corredor-piso",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.0225,
+        -3.92
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.4,
+          0.155,
+          1.46
+        ],
+        "cor": "#858995",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-parede",
+      "asset": "forma",
+      "pos": [
+        0,
+        1.45,
+        -4.695
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.4,
+          2.7,
+          0.15
+        ],
+        "cor": "#697589",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-rodape",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.15,
+        -4.6
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.35,
+          0.1,
+          0.033
+        ],
+        "cor": "#565f70",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-linha",
+      "asset": "forma",
+      "pos": [
+        0,
+        0.104,
+        -3.95
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          5.32,
+          0.005,
+          0.01
+        ],
+        "cor": "#626c79",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-perfil--2.32",
+      "asset": "forma",
+      "pos": [
+        -2.32,
+        1.45,
+        -4.57
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.057,
+          2.695,
+          0.061
+        ],
+        "cor": "#586779",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-perfil-2.31",
+      "asset": "forma",
+      "pos": [
+        2.31,
+        1.45,
+        -4.57
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.057,
+          2.695,
+          0.061
+        ],
+        "cor": "#586779",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "corredor-tomada",
+      "asset": "forma",
+      "pos": [
+        0.28,
+        1.19,
+        -4.587
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.09,
+          0.11,
+          0.02
+        ],
+        "cor": "#969faa",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-0",
+      "asset": "forma",
+      "pos": [
+        -7.8,
+        1.65,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          3.15,
+          8.5,
+          3.1
+        ],
+        "cor": "#687c94",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-cornija-0",
+      "asset": "forma",
+      "pos": [
+        -7.8,
+        5.92,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          3.22,
+          0.098,
+          3.16
+        ],
+        "cor": "#95a1ad",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-0-0",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        0.55,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-0-0",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        0.29,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-0-1",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        1.53,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-0-1",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        1.27,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-0-2",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        2.51,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-0-2",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        2.25,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-0-3",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        3.49,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-0-3",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        3.23,
+        -0.6357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-1-0",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        0.55,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-1-0",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        0.29,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-1-1",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        1.53,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-1-1",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        1.27,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-1-2",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        2.51,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-1-2",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        2.25,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-1-3",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        3.49,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-1-3",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        3.23,
+        0.25
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-2-0",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        0.55,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-2-0",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        0.29,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-2-1",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        1.53,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-2-1",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        1.27,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-2-2",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        2.51,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-2-2",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        2.25,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-0-2-3",
+      "asset": "forma",
+      "pos": [
+        -6.214,
+        3.49,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-pingadeira-2-3",
+      "asset": "forma",
+      "pos": [
+        -6.184,
+        3.23,
+        1.1357
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.084,
+          0.034,
+          0.58
+        ],
+        "cor": "#8c99a9",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-1",
+      "asset": "forma",
+      "pos": [
+        -9.65,
+        2,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.1,
+          9.2,
+          3.5
+        ],
+        "cor": "#71859a",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-cornija-1",
+      "asset": "forma",
+      "pos": [
+        -9.65,
+        6.62,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.17,
+          0.098,
+          3.56
+        ],
+        "cor": "#95a1ad",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-0-0",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        0.55,
+        -4.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-0-1",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        1.53,
+        -4.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-0-2",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        2.51,
+        -4.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-0-3",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        3.49,
+        -4.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-1-0",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        0.55,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-1-1",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        1.53,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-1-2",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        2.51,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-1-3",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        3.49,
+        -3.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-2-0",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        0.55,
+        -2.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-2-1",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        1.53,
+        -2.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-2-2",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        2.51,
+        -2.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-1-2-3",
+      "asset": "forma",
+      "pos": [
+        -8.589,
+        3.49,
+        -2.58
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-2",
+      "asset": "forma",
+      "pos": [
+        -11.9,
+        2.3,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.8,
+          9.8,
+          4.1
+        ],
+        "cor": "#586e88",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-cornija-2",
+      "asset": "forma",
+      "pos": [
+        -11.9,
+        7.22,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          2.87,
+          0.098,
+          4.16
+        ],
+        "cor": "#95a1ad",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-0-0",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        0.55,
+        3.3786
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-0-1",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        1.53,
+        3.3786
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-0-2",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        2.51,
+        3.3786
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-0-3",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        3.49,
+        3.3786
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-1-0",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        0.55,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-1-1",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        1.53,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-1-2",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        2.51,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-1-3",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        3.49,
+        4.55
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-2-0",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        0.55,
+        5.7214
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-2-1",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        1.53,
+        5.7214
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-2-2",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        2.51,
+        5.7214
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#485b73",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    },
+    {
+      "id": "vizinho-janela-2-2-3",
+      "asset": "forma",
+      "pos": [
+        -10.489,
+        3.49,
+        5.7214
+      ],
+      "params": {
+        "tipo": "caixa",
+        "tamanho": [
+          0.024,
+          0.46,
+          0.5
+        ],
+        "cor": "#4e5f76",
+        "apoiada": false,
+        "brilho": false,
+        "emissivo": false
+      }
+    }
+  ],
+  "chuva": [
+    {
+      "material": "agua",
+      "origem": [
+        -2.93,
+        3.24,
+        0.32
+      ],
+      "destino": [
+        -3.15,
+        0.12,
+        0.28
+      ],
+      "taxa": 64,
+      "vida": 0.52,
+      "tamanho": 0.025,
+      "dispersao": 0.09,
+      "espalha": 0.47,
+      "de": -1.7,
+      "ate": 65,
+      "arco": 0,
+      "modo": "queda"
+    },
+    {
+      "material": "agua",
+      "origem": [
+        -3.46,
+        3.2,
+        0.83
+      ],
+      "destino": [
+        -3.71,
+        0.12,
+        0.92
+      ],
+      "taxa": 54,
+      "vida": 0.63,
+      "tamanho": 0.023,
+      "dispersao": 0.48,
+      "espalha": 0.65,
+      "de": -1.74,
+      "ate": 65,
+      "arco": 0,
+      "modo": "queda"
+    },
+    {
+      "material": "agua",
+      "origem": [
+        -4.29,
+        3.64,
+        -0.15
+      ],
+      "destino": [
+        -4.69,
+        0.1,
+        0.06
+      ],
+      "taxa": 46,
+      "vida": 0.57,
+      "tamanho": 0.024,
+      "dispersao": 0.72,
+      "espalha": 0.68,
+      "de": -1.77,
+      "ate": 65,
+      "arco": 0,
+      "modo": "queda"
+    }
+  ],
+  "moradorOverrides": {
+    "top": {
+      "color": "#a75c46",
+      "stripe": false,
+      "sleeves": "short"
+    },
+    "bottom": {
+      "color": "#304c56",
+      "type": "pants"
+    },
+    "shoes": "#414947",
+    "hair": {
+      "style": "curly",
+      "color": "#342b29"
+    }
+  },
+  "pontos": {
+    "piso": 0.1,
+    "sala": {
+      "x": [
+        -2.56,
+        2.56
+      ],
+      "z": [
+        -3.075,
+        1.477
+      ]
+    },
+    "porta": {
+      "vaoX": [
+        -0.53,
+        0.53
+      ],
+      "z": -3.15,
+      "dobradica": [
+        0.5,
+        0.1,
+        -3.15
+      ],
+      "abrePara": "+z"
+    },
+    "quarto": {
+      "vaoX": [
+        -0.86,
+        0.86
+      ],
+      "paredeZ": 1.55,
+      "yLivre": 2.17
+    },
+    "mesa": {
+      "topo": 0.82,
+      "centro": [
+        -1.55,
+        0.82,
+        -0.65
+      ],
+      "lata": [
+        -1.47,
+        0.82,
+        -0.64
+      ],
+      "x": [
+        -2.11,
+        -0.99
+      ],
+      "z": [
+        -1.02,
+        -0.28
+      ]
+    },
+    "cama": {
+      "topo": 0.66,
+      "dobra": [
+        1.06,
+        0.675,
+        3.03
+      ],
+      "morador": [
+        1.08,
+        0.1,
+        2.43
+      ],
+      "giro": 0,
+      "x": [
+        0.18,
+        2.32
+      ],
+      "z": [
+        2.79,
+        4.18
+      ]
+    },
+    "janela": {
+      "x": -2.62,
+      "z": [
+        -0.13,
+        1.225
+      ],
+      "y": [
+        0.94,
+        2.23
+      ]
+    }
+  }
+}

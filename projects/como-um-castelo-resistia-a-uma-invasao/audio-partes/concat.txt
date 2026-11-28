@@ -1,0 +1,7 @@
+file '01-gancho.wav'
+file '02-construcao.wav'
+file '03-invasao.wav'
+file '04-retorno.wav'
+file '05-reconstrucao.wav'
+file '06-novo-ataque.wav'
+file '07-conclusao.wav'

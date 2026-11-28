@@ -1,0 +1,42 @@
+[
+ {
+  "palavra": "Ouviu?",
+  "inicio": 0,
+  "fim": 0.476
+ },
+ {
+  "palavra": "A",
+  "inicio": 0.522,
+  "fim": 0.58
+ },
+ {
+  "palavra": "bandeira",
+  "inicio": 0.65,
+  "fim": 0.964
+ },
+ {
+  "palavra": "ainda",
+  "inicio": 0.998,
+  "fim": 1.161
+ },
+ {
+  "palavra": "tá",
+  "inicio": 1.207,
+  "fim": 1.277
+ },
+ {
+  "palavra": "do",
+  "inicio": 1.324,
+  "fim": 1.393
+ },
+ {
+  "palavra": "outro",
+  "inicio": 1.428,
+  "fim": 1.649
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 1.683,
+  "fim": 2.276
+ }
+]

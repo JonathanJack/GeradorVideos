@@ -1,0 +1,52 @@
+[
+ {
+  "palavra": "Esse",
+  "inicio": 0,
+  "fim": 0.151
+ },
+ {
+  "palavra": "castelo",
+  "inicio": 0.186,
+  "fim": 0.534
+ },
+ {
+  "palavra": "parece",
+  "inicio": 0.557,
+  "fim": 0.789
+ },
+ {
+  "palavra": "impossível",
+  "inicio": 0.813,
+  "fim": 1.393
+ },
+ {
+  "palavra": "de",
+  "inicio": 1.428,
+  "fim": 1.474
+ },
+ {
+  "palavra": "invadir.",
+  "inicio": 1.498,
+  "fim": 2.043
+ },
+ {
+  "palavra": "Até",
+  "inicio": 2.159,
+  "fim": 2.403
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.45,
+  "fim": 2.473
+ },
+ {
+  "palavra": "exército",
+  "inicio": 2.519,
+  "fim": 3.007
+ },
+ {
+  "palavra": "chegar.",
+  "inicio": 3.053,
+  "fim": 3.762
+ }
+]

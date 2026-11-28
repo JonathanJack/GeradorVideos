@@ -1,0 +1,3932 @@
+[
+ {
+  "palavra": "Imagine",
+  "inicio": 0,
+  "fim": 0.534
+ },
+ {
+  "palavra": "entrar",
+  "inicio": 0.557,
+  "fim": 0.917
+ },
+ {
+  "palavra": "em",
+  "inicio": 0.94,
+  "fim": 0.987
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.033,
+  "fim": 1.138
+ },
+ {
+  "palavra": "caverna",
+  "inicio": 1.184,
+  "fim": 1.637
+ },
+ {
+  "palavra": "por",
+  "inicio": 1.683,
+  "fim": 1.811
+ },
+ {
+  "palavra": "diversão",
+  "inicio": 1.846,
+  "fim": 2.473
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.624,
+  "fim": 2.74
+ },
+ {
+  "palavra": "descobrir",
+  "inicio": 2.81,
+  "fim": 3.332
+ },
+ {
+  "palavra": "que",
+  "inicio": 3.367,
+  "fim": 3.437
+ },
+ {
+  "palavra": "o",
+  "inicio": 3.471,
+  "fim": 3.506
+ },
+ {
+  "palavra": "caminho",
+  "inicio": 3.541,
+  "fim": 3.924
+ },
+ {
+  "palavra": "de",
+  "inicio": 3.982,
+  "fim": 4.063
+ },
+ {
+  "palavra": "volta",
+  "inicio": 4.122,
+  "fim": 4.423
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 4.47,
+  "fim": 4.818
+ },
+ {
+  "palavra": "impossível.",
+  "inicio": 4.969,
+  "fim": 6.095
+ },
+ {
+  "palavra": "Foi",
+  "inicio": 6.246,
+  "fim": 6.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.455,
+  "fim": 6.478
+ },
+ {
+  "palavra": "que",
+  "inicio": 6.525,
+  "fim": 6.594
+ },
+ {
+  "palavra": "aconteceu",
+  "inicio": 6.629,
+  "fim": 7.221
+ },
+ {
+  "palavra": "com",
+  "inicio": 7.268,
+  "fim": 7.396
+ },
+ {
+  "palavra": "John",
+  "inicio": 7.442,
+  "fim": 7.616
+ },
+ {
+  "palavra": "Jones,",
+  "inicio": 7.674,
+  "fim": 8.057
+ },
+ {
+  "palavra": "em",
+  "inicio": 8.081,
+  "fim": 8.15
+ },
+ {
+  "palavra": "Utah,",
+  "inicio": 8.266,
+  "fim": 8.8
+ },
+ {
+  "palavra": "nos",
+  "inicio": 8.916,
+  "fim": 9.079
+ },
+ {
+  "palavra": "Estados",
+  "inicio": 9.16,
+  "fim": 9.474
+ },
+ {
+  "palavra": "Unidos,",
+  "inicio": 9.532,
+  "fim": 9.95
+ },
+ {
+  "palavra": "numa",
+  "inicio": 10.066,
+  "fim": 10.228
+ },
+ {
+  "palavra": "tragédia",
+  "inicio": 10.275,
+  "fim": 10.774
+ },
+ {
+  "palavra": "que",
+  "inicio": 10.82,
+  "fim": 10.902
+ },
+ {
+  "palavra": "mobilizou",
+  "inicio": 10.96,
+  "fim": 11.564
+ },
+ {
+  "palavra": "uma",
+  "inicio": 11.738,
+  "fim": 11.958
+ },
+ {
+  "palavra": "enorme",
+  "inicio": 12.016,
+  "fim": 12.562
+ },
+ {
+  "palavra": "operação",
+  "inicio": 12.585,
+  "fim": 13.073
+ },
+ {
+  "palavra": "de",
+  "inicio": 13.096,
+  "fim": 13.154
+ },
+ {
+  "palavra": "resgate.",
+  "inicio": 13.201,
+  "fim": 13.769
+ },
+ {
+  "palavra": "Era",
+  "inicio": 13.886,
+  "fim": 14.071
+ },
+ {
+  "palavra": "novembro",
+  "inicio": 14.117,
+  "fim": 14.86
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.035,
+  "fim": 15.151
+ },
+ {
+  "palavra": "dois",
+  "inicio": 15.278,
+  "fim": 15.592
+ },
+ {
+  "palavra": "mil",
+  "inicio": 15.673,
+  "fim": 15.824
+ },
+ {
+  "palavra": "e",
+  "inicio": 15.882,
+  "fim": 15.905
+ },
+ {
+  "palavra": "nove,",
+  "inicio": 15.963,
+  "fim": 16.451
+ },
+ {
+  "palavra": "perto",
+  "inicio": 16.544,
+  "fim": 16.869
+ },
+ {
+  "palavra": "do",
+  "inicio": 16.915,
+  "fim": 16.985
+ },
+ {
+  "palavra": "feriado",
+  "inicio": 17.043,
+  "fim": 17.496
+ },
+ {
+  "palavra": "de",
+  "inicio": 17.542,
+  "fim": 17.6
+ },
+ {
+  "palavra": "Ação",
+  "inicio": 17.635,
+  "fim": 17.856
+ },
+ {
+  "palavra": "de",
+  "inicio": 17.891,
+  "fim": 17.949
+ },
+ {
+  "palavra": "Graças,",
+  "inicio": 17.995,
+  "fim": 18.494
+ },
+ {
+  "palavra": "uma",
+  "inicio": 18.611,
+  "fim": 18.761
+ },
+ {
+  "palavra": "época",
+  "inicio": 18.843,
+  "fim": 19.063
+ },
+ {
+  "palavra": "de",
+  "inicio": 19.098,
+  "fim": 19.156
+ },
+ {
+  "palavra": "encontros",
+  "inicio": 19.179,
+  "fim": 19.621
+ },
+ {
+  "palavra": "familiares",
+  "inicio": 19.667,
+  "fim": 20.201
+ },
+ {
+  "palavra": "nos",
+  "inicio": 20.248,
+  "fim": 20.375
+ },
+ {
+  "palavra": "Estados",
+  "inicio": 20.445,
+  "fim": 20.724
+ },
+ {
+  "palavra": "Unidos.",
+  "inicio": 20.782,
+  "fim": 21.292
+ },
+ {
+  "palavra": "John",
+  "inicio": 21.467,
+  "fim": 21.664
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 21.699,
+  "fim": 21.919
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 21.977,
+  "fim": 22.233
+ },
+ {
+  "palavra": "e",
+  "inicio": 22.256,
+  "fim": 22.279
+ },
+ {
+  "palavra": "seis",
+  "inicio": 22.326,
+  "fim": 22.569
+ },
+ {
+  "palavra": "anos,",
+  "inicio": 22.651,
+  "fim": 22.906
+ },
+ {
+  "palavra": "estudava",
+  "inicio": 22.929,
+  "fim": 23.324
+ },
+ {
+  "palavra": "medicina,",
+  "inicio": 23.371,
+  "fim": 24.067
+ },
+ {
+  "palavra": "era",
+  "inicio": 24.183,
+  "fim": 24.346
+ },
+ {
+  "palavra": "casado",
+  "inicio": 24.392,
+  "fim": 24.868
+ },
+ {
+  "palavra": "e",
+  "inicio": 24.903,
+  "fim": 24.926
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 24.95,
+  "fim": 25.089
+ },
+ {
+  "palavra": "uma",
+  "inicio": 25.124,
+  "fim": 25.263
+ },
+ {
+  "palavra": "filha",
+  "inicio": 25.309,
+  "fim": 25.495
+ },
+ {
+  "palavra": "pequena.",
+  "inicio": 25.542,
+  "fim": 26.052
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 26.18,
+  "fim": 26.354
+ },
+ {
+  "palavra": "decidiu",
+  "inicio": 26.401,
+  "fim": 26.772
+ },
+ {
+  "palavra": "visitar",
+  "inicio": 26.83,
+  "fim": 27.225
+ },
+ {
+  "palavra": "uma",
+  "inicio": 27.26,
+  "fim": 27.376
+ },
+ {
+  "palavra": "caverna",
+  "inicio": 27.434,
+  "fim": 27.921
+ },
+ {
+  "palavra": "com",
+  "inicio": 27.968,
+  "fim": 28.072
+ },
+ {
+  "palavra": "o",
+  "inicio": 28.107,
+  "fim": 28.13
+ },
+ {
+  "palavra": "irmão",
+  "inicio": 28.177,
+  "fim": 28.409
+ },
+ {
+  "palavra": "Josh",
+  "inicio": 28.467,
+  "fim": 28.862
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.943,
+  "fim": 29.071
+ },
+ {
+  "palavra": "outras",
+  "inicio": 29.14,
+  "fim": 29.373
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 29.419,
+  "fim": 29.709
+ },
+ {
+  "palavra": "do",
+  "inicio": 29.756,
+  "fim": 29.814
+ },
+ {
+  "palavra": "grupo.",
+  "inicio": 29.86,
+  "fim": 30.255
+ },
+ {
+  "palavra": "A",
+  "inicio": 30.371,
+  "fim": 30.429
+ },
+ {
+  "palavra": "Nutty",
+  "inicio": 30.51,
+  "fim": 30.696
+ },
+ {
+  "palavra": "Putty",
+  "inicio": 30.754,
+  "fim": 31.114
+ },
+ {
+  "palavra": "era",
+  "inicio": 31.23,
+  "fim": 31.416
+ },
+ {
+  "palavra": "conhecida",
+  "inicio": 31.462,
+  "fim": 32.066
+ },
+ {
+  "palavra": "entre",
+  "inicio": 32.136,
+  "fim": 32.391
+ },
+ {
+  "palavra": "exploradores",
+  "inicio": 32.426,
+  "fim": 33.065
+ },
+ {
+  "palavra": "da",
+  "inicio": 33.099,
+  "fim": 33.169
+ },
+ {
+  "palavra": "região,",
+  "inicio": 33.216,
+  "fim": 33.75
+ },
+ {
+  "palavra": "inclusive",
+  "inicio": 33.866,
+  "fim": 34.377
+ },
+ {
+  "palavra": "por",
+  "inicio": 34.423,
+  "fim": 34.539
+ },
+ {
+  "palavra": "suas",
+  "inicio": 34.574,
+  "fim": 34.725
+ },
+ {
+  "palavra": "passagens",
+  "inicio": 34.783,
+  "fim": 35.305
+ },
+ {
+  "palavra": "apertadas",
+  "inicio": 35.363,
+  "fim": 36.072
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.223,
+  "fim": 36.339
+ },
+ {
+  "palavra": "pela",
+  "inicio": 36.397,
+  "fim": 36.571
+ },
+ {
+  "palavra": "necessidade",
+  "inicio": 36.617,
+  "fim": 37.418
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.593,
+  "fim": 37.709
+ },
+ {
+  "palavra": "rastejar",
+  "inicio": 37.767,
+  "fim": 38.487
+ },
+ {
+  "palavra": "em",
+  "inicio": 38.533,
+  "fim": 38.579
+ },
+ {
+  "palavra": "determinados",
+  "inicio": 38.626,
+  "fim": 39.206
+ },
+ {
+  "palavra": "trechos.",
+  "inicio": 39.264,
+  "fim": 39.822
+ },
+ {
+  "palavra": "A",
+  "inicio": 39.996,
+  "fim": 40.054
+ },
+ {
+  "palavra": "entrada",
+  "inicio": 40.1,
+  "fim": 40.425
+ },
+ {
+  "palavra": "não",
+  "inicio": 40.472,
+  "fim": 40.576
+ },
+ {
+  "palavra": "revelava",
+  "inicio": 40.611,
+  "fim": 41.226
+ },
+ {
+  "palavra": "a",
+  "inicio": 41.249,
+  "fim": 41.272
+ },
+ {
+  "palavra": "complexidade",
+  "inicio": 41.319,
+  "fim": 41.992
+ },
+ {
+  "palavra": "do",
+  "inicio": 42.027,
+  "fim": 42.097
+ },
+ {
+  "palavra": "que",
+  "inicio": 42.143,
+  "fim": 42.213
+ },
+ {
+  "palavra": "havia",
+  "inicio": 42.248,
+  "fim": 42.596
+ },
+ {
+  "palavra": "sob",
+  "inicio": 42.654,
+  "fim": 42.863
+ },
+ {
+  "palavra": "a",
+  "inicio": 42.886,
+  "fim": 42.909
+ },
+ {
+  "palavra": "superfície.",
+  "inicio": 42.944,
+  "fim": 43.699
+ },
+ {
+  "palavra": "Lá",
+  "inicio": 43.908,
+  "fim": 44.047
+ },
+ {
+  "palavra": "embaixo,",
+  "inicio": 44.082,
+  "fim": 44.674
+ },
+ {
+  "palavra": "a",
+  "inicio": 44.825,
+  "fim": 44.883
+ },
+ {
+  "palavra": "luz",
+  "inicio": 44.953,
+  "fim": 45.115
+ },
+ {
+  "palavra": "natural",
+  "inicio": 45.162,
+  "fim": 45.533
+ },
+ {
+  "palavra": "desaparecia",
+  "inicio": 45.568,
+  "fim": 46.427
+ },
+ {
+  "palavra": "e",
+  "inicio": 46.543,
+  "fim": 46.659
+ },
+ {
+  "palavra": "as",
+  "inicio": 46.718,
+  "fim": 46.81
+ },
+ {
+  "palavra": "lanternas",
+  "inicio": 46.892,
+  "fim": 47.356
+ },
+ {
+  "palavra": "iluminavam",
+  "inicio": 47.414,
+  "fim": 47.925
+ },
+ {
+  "palavra": "apenas",
+  "inicio": 47.971,
+  "fim": 48.273
+ },
+ {
+  "palavra": "pequenas",
+  "inicio": 48.331,
+  "fim": 48.691
+ },
+ {
+  "palavra": "partes",
+  "inicio": 48.865,
+  "fim": 49.388
+ },
+ {
+  "palavra": "das",
+  "inicio": 49.434,
+  "fim": 49.574
+ },
+ {
+  "palavra": "paredes",
+  "inicio": 49.632,
+  "fim": 49.957
+ },
+ {
+  "palavra": "de",
+  "inicio": 50.015,
+  "fim": 50.084
+ },
+ {
+  "palavra": "pedra,",
+  "inicio": 50.166,
+  "fim": 50.677
+ },
+ {
+  "palavra": "deixando",
+  "inicio": 50.851,
+  "fim": 51.478
+ },
+ {
+  "palavra": "a",
+  "inicio": 51.501,
+  "fim": 51.524
+ },
+ {
+  "palavra": "orientação",
+  "inicio": 51.617,
+  "fim": 52.36
+ },
+ {
+  "palavra": "muito",
+  "inicio": 52.406,
+  "fim": 52.859
+ },
+ {
+  "palavra": "mais",
+  "inicio": 52.917,
+  "fim": 53.08
+ },
+ {
+  "palavra": "difícil.",
+  "inicio": 53.115,
+  "fim": 53.811
+ },
+ {
+  "palavra": "Em",
+  "inicio": 53.985,
+  "fim": 54.101
+ },
+ {
+  "palavra": "uma",
+  "inicio": 54.159,
+  "fim": 54.299
+ },
+ {
+  "palavra": "caverna",
+  "inicio": 54.345,
+  "fim": 54.752
+ },
+ {
+  "palavra": "estreita,",
+  "inicio": 54.775,
+  "fim": 55.46
+ },
+ {
+  "palavra": "avançar",
+  "inicio": 55.611,
+  "fim": 56.157
+ },
+ {
+  "palavra": "nem",
+  "inicio": 56.203,
+  "fim": 56.331
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 56.447,
+  "fim": 56.795
+ },
+ {
+  "palavra": "significa",
+  "inicio": 56.83,
+  "fim": 57.527
+ },
+ {
+  "palavra": "que",
+  "inicio": 57.678,
+  "fim": 57.794
+ },
+ {
+  "palavra": "será",
+  "inicio": 57.863,
+  "fim": 58.061
+ },
+ {
+  "palavra": "possível",
+  "inicio": 58.142,
+  "fim": 58.548
+ },
+ {
+  "palavra": "retornar",
+  "inicio": 58.583,
+  "fim": 59.187
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 59.233,
+  "fim": 59.442
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 59.489,
+  "fim": 59.826
+ },
+ {
+  "palavra": "percurso.",
+  "inicio": 59.872,
+  "fim": 60.627
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 60.743,
+  "fim": 60.929
+ },
+ {
+  "palavra": "curva,",
+  "inicio": 60.998,
+  "fim": 61.358
+ },
+ {
+  "palavra": "uma",
+  "inicio": 61.393,
+  "fim": 61.497
+ },
+ {
+  "palavra": "inclinação",
+  "inicio": 61.521,
+  "fim": 62.298
+ },
+ {
+  "palavra": "ou",
+  "inicio": 62.449,
+  "fim": 62.566
+ },
+ {
+  "palavra": "uma",
+  "inicio": 62.589,
+  "fim": 62.705
+ },
+ {
+  "palavra": "mudança",
+  "inicio": 62.74,
+  "fim": 63.204
+ },
+ {
+  "palavra": "na",
+  "inicio": 63.251,
+  "fim": 63.32
+ },
+ {
+  "palavra": "largura",
+  "inicio": 63.378,
+  "fim": 63.935
+ },
+ {
+  "palavra": "pode",
+  "inicio": 64.086,
+  "fim": 64.33
+ },
+ {
+  "palavra": "tornar",
+  "inicio": 64.377,
+  "fim": 64.713
+ },
+ {
+  "palavra": "uma",
+  "inicio": 64.748,
+  "fim": 64.853
+ },
+ {
+  "palavra": "passagem",
+  "inicio": 64.899,
+  "fim": 65.41
+ },
+ {
+  "palavra": "muito",
+  "inicio": 65.456,
+  "fim": 65.84
+ },
+ {
+  "palavra": "mais",
+  "inicio": 65.898,
+  "fim": 66.06
+ },
+ {
+  "palavra": "difícil",
+  "inicio": 66.083,
+  "fim": 66.675
+ },
+ {
+  "palavra": "do",
+  "inicio": 66.792,
+  "fim": 66.919
+ },
+ {
+  "palavra": "que",
+  "inicio": 66.977,
+  "fim": 67.047
+ },
+ {
+  "palavra": "parecia",
+  "inicio": 67.105,
+  "fim": 67.523
+ },
+ {
+  "palavra": "de",
+  "inicio": 67.569,
+  "fim": 67.627
+ },
+ {
+  "palavra": "início.",
+  "inicio": 67.651,
+  "fim": 68.266
+ },
+ {
+  "palavra": "John",
+  "inicio": 68.44,
+  "fim": 68.684
+ },
+ {
+  "palavra": "entrou",
+  "inicio": 68.707,
+  "fim": 69.102
+ },
+ {
+  "palavra": "em",
+  "inicio": 69.16,
+  "fim": 69.218
+ },
+ {
+  "palavra": "uma",
+  "inicio": 69.299,
+  "fim": 69.439
+ },
+ {
+  "palavra": "abertura",
+  "inicio": 69.462,
+  "fim": 70.205
+ },
+ {
+  "palavra": "que",
+  "inicio": 70.379,
+  "fim": 70.472
+ },
+ {
+  "palavra": "acreditava",
+  "inicio": 70.519,
+  "fim": 71.134
+ },
+ {
+  "palavra": "corresponder",
+  "inicio": 71.18,
+  "fim": 71.819
+ },
+ {
+  "palavra": "a",
+  "inicio": 71.877,
+  "fim": 71.9
+ },
+ {
+  "palavra": "uma",
+  "inicio": 71.97,
+  "fim": 72.202
+ },
+ {
+  "palavra": "rota",
+  "inicio": 72.318,
+  "fim": 72.759
+ },
+ {
+  "palavra": "conhecida",
+  "inicio": 72.817,
+  "fim": 73.363
+ },
+ {
+  "palavra": "pelos",
+  "inicio": 73.398,
+  "fim": 73.618
+ },
+ {
+  "palavra": "exploradores.",
+  "inicio": 73.688,
+  "fim": 74.478
+ },
+ {
+  "palavra": "Na",
+  "inicio": 74.628,
+  "fim": 74.756
+ },
+ {
+  "palavra": "realidade,",
+  "inicio": 74.803,
+  "fim": 75.441
+ },
+ {
+  "palavra": "estava",
+  "inicio": 75.534,
+  "fim": 75.859
+ },
+ {
+  "palavra": "em",
+  "inicio": 75.882,
+  "fim": 75.94
+ },
+ {
+  "palavra": "outro",
+  "inicio": 76.033,
+  "fim": 76.3
+ },
+ {
+  "palavra": "trecho",
+  "inicio": 76.358,
+  "fim": 76.637
+ },
+ {
+  "palavra": "da",
+  "inicio": 76.672,
+  "fim": 76.742
+ },
+ {
+  "palavra": "caverna,",
+  "inicio": 76.776,
+  "fim": 77.392
+ },
+ {
+  "palavra": "e",
+  "inicio": 77.461,
+  "fim": 77.577
+ },
+ {
+  "palavra": "o",
+  "inicio": 77.624,
+  "fim": 77.67
+ },
+ {
+  "palavra": "espaço",
+  "inicio": 77.694,
+  "fim": 78.135
+ },
+ {
+  "palavra": "disponível",
+  "inicio": 78.17,
+  "fim": 78.785
+ },
+ {
+  "palavra": "para",
+  "inicio": 78.82,
+  "fim": 78.971
+ },
+ {
+  "palavra": "movimentar",
+  "inicio": 79.017,
+  "fim": 79.54
+ },
+ {
+  "palavra": "o",
+  "inicio": 79.586,
+  "fim": 79.609
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 79.667,
+  "fim": 80.143
+ },
+ {
+  "palavra": "foi",
+  "inicio": 80.294,
+  "fim": 80.55
+ },
+ {
+  "palavra": "diminuindo",
+  "inicio": 80.573,
+  "fim": 81.211
+ },
+ {
+  "palavra": "conforme",
+  "inicio": 81.258,
+  "fim": 81.769
+ },
+ {
+  "palavra": "avançava.",
+  "inicio": 81.803,
+  "fim": 82.512
+ },
+ {
+  "palavra": "O",
+  "inicio": 82.628,
+  "fim": 82.697
+ },
+ {
+  "palavra": "problema",
+  "inicio": 82.767,
+  "fim": 83.081
+ },
+ {
+  "palavra": "ficou",
+  "inicio": 83.115,
+  "fim": 83.348
+ },
+ {
+  "palavra": "crítico",
+  "inicio": 83.429,
+  "fim": 83.975
+ },
+ {
+  "palavra": "quando",
+  "inicio": 84.126,
+  "fim": 84.358
+ },
+ {
+  "palavra": "ele",
+  "inicio": 84.404,
+  "fim": 84.52
+ },
+ {
+  "palavra": "se",
+  "inicio": 84.578,
+  "fim": 84.66
+ },
+ {
+  "palavra": "encontrou",
+  "inicio": 84.683,
+  "fim": 85.147
+ },
+ {
+  "palavra": "inclinado",
+  "inicio": 85.194,
+  "fim": 85.705
+ },
+ {
+  "palavra": "de",
+  "inicio": 85.751,
+  "fim": 85.798
+ },
+ {
+  "palavra": "cabeça",
+  "inicio": 85.832,
+  "fim": 86.169
+ },
+ {
+  "palavra": "para",
+  "inicio": 86.215,
+  "fim": 86.332
+ },
+ {
+  "palavra": "baixo,",
+  "inicio": 86.378,
+  "fim": 86.75
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 86.9,
+  "fim": 87.156
+ },
+ {
+  "palavra": "de",
+  "inicio": 87.191,
+  "fim": 87.237
+ },
+ {
+  "palavra": "uma",
+  "inicio": 87.26,
+  "fim": 87.365
+ },
+ {
+  "palavra": "passagem",
+  "inicio": 87.411,
+  "fim": 87.806
+ },
+ {
+  "palavra": "muito",
+  "inicio": 87.829,
+  "fim": 88.027
+ },
+ {
+  "palavra": "estreita.",
+  "inicio": 88.05,
+  "fim": 88.596
+ },
+ {
+  "palavra": "Não",
+  "inicio": 88.712,
+  "fim": 88.839
+ },
+ {
+  "palavra": "conseguia",
+  "inicio": 88.886,
+  "fim": 89.315
+ },
+ {
+  "palavra": "mudar",
+  "inicio": 89.362,
+  "fim": 89.617
+ },
+ {
+  "palavra": "de",
+  "inicio": 89.64,
+  "fim": 89.698
+ },
+ {
+  "palavra": "posição",
+  "inicio": 89.733,
+  "fim": 90.105
+ },
+ {
+  "palavra": "para",
+  "inicio": 90.128,
+  "fim": 90.233
+ },
+ {
+  "palavra": "sair",
+  "inicio": 90.291,
+  "fim": 90.662
+ },
+ {
+  "palavra": "e",
+  "inicio": 90.778,
+  "fim": 90.871
+ },
+ {
+  "palavra": "já",
+  "inicio": 90.929,
+  "fim": 90.999
+ },
+ {
+  "palavra": "não",
+  "inicio": 91.045,
+  "fim": 91.15
+ },
+ {
+  "palavra": "tinha",
+  "inicio": 91.185,
+  "fim": 91.347
+ },
+ {
+  "palavra": "espaço",
+  "inicio": 91.37,
+  "fim": 91.904
+ },
+ {
+  "palavra": "suficiente",
+  "inicio": 91.951,
+  "fim": 92.404
+ },
+ {
+  "palavra": "para",
+  "inicio": 92.438,
+  "fim": 92.543
+ },
+ {
+  "palavra": "retornar",
+  "inicio": 92.578,
+  "fim": 92.961
+ },
+ {
+  "palavra": "sozinho.",
+  "inicio": 92.996,
+  "fim": 93.518
+ },
+ {
+  "palavra": "Para",
+  "inicio": 93.634,
+  "fim": 93.785
+ },
+ {
+  "palavra": "entender",
+  "inicio": 93.808,
+  "fim": 94.133
+ },
+ {
+  "palavra": "a",
+  "inicio": 94.18,
+  "fim": 94.203
+ },
+ {
+  "palavra": "dificuldade,",
+  "inicio": 94.226,
+  "fim": 94.784
+ },
+ {
+  "palavra": "pense",
+  "inicio": 94.807,
+  "fim": 95.051
+ },
+ {
+  "palavra": "na",
+  "inicio": 95.086,
+  "fim": 95.156
+ },
+ {
+  "palavra": "diferença",
+  "inicio": 95.19,
+  "fim": 95.829
+ },
+ {
+  "palavra": "entre",
+  "inicio": 95.945,
+  "fim": 96.224
+ },
+ {
+  "palavra": "caminhar",
+  "inicio": 96.258,
+  "fim": 96.618
+ },
+ {
+  "palavra": "por",
+  "inicio": 96.676,
+  "fim": 96.816
+ },
+ {
+  "palavra": "um",
+  "inicio": 96.862,
+  "fim": 96.909
+ },
+ {
+  "palavra": "corredor",
+  "inicio": 96.967,
+  "fim": 97.478
+ },
+ {
+  "palavra": "e",
+  "inicio": 97.628,
+  "fim": 97.756
+ },
+ {
+  "palavra": "tentar",
+  "inicio": 97.826,
+  "fim": 98.116
+ },
+ {
+  "palavra": "virar",
+  "inicio": 98.151,
+  "fim": 98.453
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 98.522,
+  "fim": 98.836
+ },
+ {
+  "palavra": "de",
+  "inicio": 98.882,
+  "fim": 98.929
+ },
+ {
+  "palavra": "um",
+  "inicio": 98.975,
+  "fim": 99.033
+ },
+ {
+  "palavra": "tubo",
+  "inicio": 99.103,
+  "fim": 99.393
+ },
+ {
+  "palavra": "quase",
+  "inicio": 99.44,
+  "fim": 99.765
+ },
+ {
+  "palavra": "do",
+  "inicio": 99.8,
+  "fim": 99.881
+ },
+ {
+  "palavra": "tamanho",
+  "inicio": 99.927,
+  "fim": 100.264
+ },
+ {
+  "palavra": "do",
+  "inicio": 100.299,
+  "fim": 100.368
+ },
+ {
+  "palavra": "seu",
+  "inicio": 100.426,
+  "fim": 100.554
+ },
+ {
+  "palavra": "corpo.",
+  "inicio": 100.601,
+  "fim": 101.077
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 101.193,
+  "fim": 101.46
+ },
+ {
+  "palavra": "imagine",
+  "inicio": 101.483,
+  "fim": 101.959
+ },
+ {
+  "palavra": "esse",
+  "inicio": 101.982,
+  "fim": 102.133
+ },
+ {
+  "palavra": "tubo",
+  "inicio": 102.191,
+  "fim": 102.4
+ },
+ {
+  "palavra": "irregular,",
+  "inicio": 102.423,
+  "fim": 102.957
+ },
+ {
+  "palavra": "inclinado",
+  "inicio": 102.981,
+  "fim": 103.596
+ },
+ {
+  "palavra": "e",
+  "inicio": 103.631,
+  "fim": 103.654
+ },
+ {
+  "palavra": "cercado",
+  "inicio": 103.7,
+  "fim": 104.362
+ },
+ {
+  "palavra": "por",
+  "inicio": 104.42,
+  "fim": 104.548
+ },
+ {
+  "palavra": "rocha",
+  "inicio": 104.583,
+  "fim": 104.838
+ },
+ {
+  "palavra": "sólida.",
+  "inicio": 104.92,
+  "fim": 105.512
+ },
+ {
+  "palavra": "Josh",
+  "inicio": 105.686,
+  "fim": 106.034
+ },
+ {
+  "palavra": "tentou",
+  "inicio": 106.127,
+  "fim": 106.417
+ },
+ {
+  "palavra": "ajudar",
+  "inicio": 106.475,
+  "fim": 106.789
+ },
+ {
+  "palavra": "o",
+  "inicio": 106.824,
+  "fim": 106.847
+ },
+ {
+  "palavra": "irmão,",
+  "inicio": 106.893,
+  "fim": 107.288
+ },
+ {
+  "palavra": "mas",
+  "inicio": 107.404,
+  "fim": 107.555
+ },
+ {
+  "palavra": "não",
+  "inicio": 107.59,
+  "fim": 107.671
+ },
+ {
+  "palavra": "conseguiu",
+  "inicio": 107.718,
+  "fim": 108.136
+ },
+ {
+  "palavra": "libertá-lo",
+  "inicio": 108.194,
+  "fim": 108.913
+ },
+ {
+  "palavra": "com",
+  "inicio": 109.03,
+  "fim": 109.192
+ },
+ {
+  "palavra": "os",
+  "inicio": 109.239,
+  "fim": 109.285
+ },
+ {
+  "palavra": "recursos",
+  "inicio": 109.331,
+  "fim": 110.005
+ },
+ {
+  "palavra": "disponíveis",
+  "inicio": 110.156,
+  "fim": 111.015
+ },
+ {
+  "palavra": "naquele",
+  "inicio": 111.189,
+  "fim": 111.549
+ },
+ {
+  "palavra": "momento.",
+  "inicio": 111.584,
+  "fim": 112.095
+ },
+ {
+  "palavra": "A",
+  "inicio": 112.373,
+  "fim": 112.431
+ },
+ {
+  "palavra": "situação",
+  "inicio": 112.513,
+  "fim": 112.919
+ },
+ {
+  "palavra": "precisava",
+  "inicio": 112.954,
+  "fim": 113.383
+ },
+ {
+  "palavra": "de",
+  "inicio": 113.407,
+  "fim": 113.465
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 113.499,
+  "fim": 113.813
+ },
+ {
+  "palavra": "treinadas,",
+  "inicio": 113.859,
+  "fim": 114.533
+ },
+ {
+  "palavra": "equipamentos",
+  "inicio": 114.556,
+  "fim": 115.241
+ },
+ {
+  "palavra": "e",
+  "inicio": 115.392,
+  "fim": 115.508
+ },
+ {
+  "palavra": "um",
+  "inicio": 115.554,
+  "fim": 115.612
+ },
+ {
+  "palavra": "plano",
+  "inicio": 115.647,
+  "fim": 115.914
+ },
+ {
+  "palavra": "de",
+  "inicio": 115.949,
+  "fim": 116.019
+ },
+ {
+  "palavra": "resgate,",
+  "inicio": 116.065,
+  "fim": 116.785
+ },
+ {
+  "palavra": "porque",
+  "inicio": 116.901,
+  "fim": 117.133
+ },
+ {
+  "palavra": "simplesmente",
+  "inicio": 117.191,
+  "fim": 117.934
+ },
+ {
+  "palavra": "puxar",
+  "inicio": 118.062,
+  "fim": 118.503
+ },
+ {
+  "palavra": "John",
+  "inicio": 118.561,
+  "fim": 118.863
+ },
+ {
+  "palavra": "não",
+  "inicio": 119.072,
+  "fim": 119.258
+ },
+ {
+  "palavra": "resolvia",
+  "inicio": 119.293,
+  "fim": 119.734
+ },
+ {
+  "palavra": "o",
+  "inicio": 119.757,
+  "fim": 119.78
+ },
+ {
+  "palavra": "problema.",
+  "inicio": 119.827,
+  "fim": 120.396
+ },
+ {
+  "palavra": "A",
+  "inicio": 120.64,
+  "fim": 120.686
+ },
+ {
+  "palavra": "notícia",
+  "inicio": 120.756,
+  "fim": 121.116
+ },
+ {
+  "palavra": "chegou",
+  "inicio": 121.15,
+  "fim": 121.58
+ },
+ {
+  "palavra": "às",
+  "inicio": 121.754,
+  "fim": 121.928
+ },
+ {
+  "palavra": "equipes",
+  "inicio": 121.986,
+  "fim": 122.323
+ },
+ {
+  "palavra": "de",
+  "inicio": 122.346,
+  "fim": 122.393
+ },
+ {
+  "palavra": "emergência",
+  "inicio": 122.416,
+  "fim": 123.101
+ },
+ {
+  "palavra": "e",
+  "inicio": 123.182,
+  "fim": 123.298
+ },
+ {
+  "palavra": "uma",
+  "inicio": 123.333,
+  "fim": 123.449
+ },
+ {
+  "palavra": "operação",
+  "inicio": 123.472,
+  "fim": 123.937
+ },
+ {
+  "palavra": "começou",
+  "inicio": 123.96,
+  "fim": 124.355
+ },
+ {
+  "palavra": "a",
+  "inicio": 124.401,
+  "fim": 124.424
+ },
+ {
+  "palavra": "ser",
+  "inicio": 124.471,
+  "fim": 124.599
+ },
+ {
+  "palavra": "organizada.",
+  "inicio": 124.645,
+  "fim": 125.4
+ },
+ {
+  "palavra": "O",
+  "inicio": 125.551,
+  "fim": 125.62
+ },
+ {
+  "palavra": "desafio",
+  "inicio": 125.69,
+  "fim": 126.143
+ },
+ {
+  "palavra": "não",
+  "inicio": 126.189,
+  "fim": 126.317
+ },
+ {
+  "palavra": "era",
+  "inicio": 126.352,
+  "fim": 126.468
+ },
+ {
+  "palavra": "apenas",
+  "inicio": 126.491,
+  "fim": 126.804
+ },
+ {
+  "palavra": "encontrar",
+  "inicio": 126.863,
+  "fim": 127.362
+ },
+ {
+  "palavra": "John,",
+  "inicio": 127.431,
+  "fim": 127.873
+ },
+ {
+  "palavra": "mas",
+  "inicio": 127.989,
+  "fim": 128.151
+ },
+ {
+  "palavra": "alcançar",
+  "inicio": 128.221,
+  "fim": 128.65
+ },
+ {
+  "palavra": "a",
+  "inicio": 128.685,
+  "fim": 128.708
+ },
+ {
+  "palavra": "passagem,",
+  "inicio": 128.755,
+  "fim": 129.533
+ },
+ {
+  "palavra": "trabalhar",
+  "inicio": 129.649,
+  "fim": 130.183
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 130.299,
+  "fim": 130.682
+ },
+ {
+  "palavra": "dela",
+  "inicio": 130.729,
+  "fim": 131.089
+ },
+ {
+  "palavra": "e",
+  "inicio": 131.181,
+  "fim": 131.332
+ },
+ {
+  "palavra": "retirar",
+  "inicio": 131.39,
+  "fim": 131.797
+ },
+ {
+  "palavra": "uma",
+  "inicio": 131.832,
+  "fim": 131.936
+ },
+ {
+  "palavra": "pessoa",
+  "inicio": 131.982,
+  "fim": 132.447
+ },
+ {
+  "palavra": "sem",
+  "inicio": 132.656,
+  "fim": 132.888
+ },
+ {
+  "palavra": "agravar",
+  "inicio": 132.946,
+  "fim": 133.399
+ },
+ {
+  "palavra": "sua",
+  "inicio": 133.434,
+  "fim": 133.55
+ },
+ {
+  "palavra": "condição.",
+  "inicio": 133.596,
+  "fim": 134.281
+ },
+ {
+  "palavra": "Socorristas",
+  "inicio": 134.455,
+  "fim": 135.222
+ },
+ {
+  "palavra": "entraram",
+  "inicio": 135.28,
+  "fim": 135.686
+ },
+ {
+  "palavra": "na",
+  "inicio": 135.709,
+  "fim": 135.779
+ },
+ {
+  "palavra": "caverna",
+  "inicio": 135.825,
+  "fim": 136.36
+ },
+ {
+  "palavra": "enquanto",
+  "inicio": 136.488,
+  "fim": 136.964
+ },
+ {
+  "palavra": "outras",
+  "inicio": 137.045,
+  "fim": 137.347
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 137.393,
+  "fim": 137.73
+ },
+ {
+  "palavra": "apoiavam",
+  "inicio": 137.788,
+  "fim": 138.334
+ },
+ {
+  "palavra": "a",
+  "inicio": 138.38,
+  "fim": 138.403
+ },
+ {
+  "palavra": "operação",
+  "inicio": 138.473,
+  "fim": 139.193
+ },
+ {
+  "palavra": "do",
+  "inicio": 139.344,
+  "fim": 139.46
+ },
+ {
+  "palavra": "lado",
+  "inicio": 139.518,
+  "fim": 139.692
+ },
+ {
+  "palavra": "de",
+  "inicio": 139.738,
+  "fim": 139.796
+ },
+ {
+  "palavra": "fora.",
+  "inicio": 139.889,
+  "fim": 140.33
+ },
+ {
+  "palavra": "Em",
+  "inicio": 140.505,
+  "fim": 140.632
+ },
+ {
+  "palavra": "um",
+  "inicio": 140.702,
+  "fim": 140.748
+ },
+ {
+  "palavra": "ambiente",
+  "inicio": 140.783,
+  "fim": 141.143
+ },
+ {
+  "palavra": "tão",
+  "inicio": 141.19,
+  "fim": 141.306
+ },
+ {
+  "palavra": "apertado,",
+  "inicio": 141.329,
+  "fim": 142.049
+ },
+ {
+  "palavra": "cada",
+  "inicio": 142.2,
+  "fim": 142.49
+ },
+ {
+  "palavra": "equipamento",
+  "inicio": 142.513,
+  "fim": 143.047
+ },
+ {
+  "palavra": "precisava",
+  "inicio": 143.082,
+  "fim": 143.558
+ },
+ {
+  "palavra": "ser",
+  "inicio": 143.605,
+  "fim": 143.744
+ },
+ {
+  "palavra": "transportado",
+  "inicio": 143.802,
+  "fim": 144.498
+ },
+ {
+  "palavra": "por",
+  "inicio": 144.533,
+  "fim": 144.638
+ },
+ {
+  "palavra": "um",
+  "inicio": 144.684,
+  "fim": 144.731
+ },
+ {
+  "palavra": "percurso",
+  "inicio": 144.777,
+  "fim": 145.288
+ },
+ {
+  "palavra": "difícil",
+  "inicio": 145.334,
+  "fim": 145.926
+ },
+ {
+  "palavra": "antes",
+  "inicio": 146.101,
+  "fim": 146.461
+ },
+ {
+  "palavra": "de",
+  "inicio": 146.484,
+  "fim": 146.542
+ },
+ {
+  "palavra": "poder",
+  "inicio": 146.6,
+  "fim": 146.89
+ },
+ {
+  "palavra": "ser",
+  "inicio": 146.925,
+  "fim": 147.041
+ },
+ {
+  "palavra": "utilizado.",
+  "inicio": 147.087,
+  "fim": 147.796
+ },
+ {
+  "palavra": "John",
+  "inicio": 147.97,
+  "fim": 148.272
+ },
+ {
+  "palavra": "estava",
+  "inicio": 148.388,
+  "fim": 148.783
+ },
+ {
+  "palavra": "aproximadamente",
+  "inicio": 148.806,
+  "fim": 149.526
+ },
+ {
+  "palavra": "quarenta",
+  "inicio": 149.56,
+  "fim": 149.967
+ },
+ {
+  "palavra": "e",
+  "inicio": 150.002,
+  "fim": 150.037
+ },
+ {
+  "palavra": "seis",
+  "inicio": 150.072,
+  "fim": 150.281
+ },
+ {
+  "palavra": "metros",
+  "inicio": 150.35,
+  "fim": 150.675
+ },
+ {
+  "palavra": "abaixo",
+  "inicio": 150.745,
+  "fim": 151.175
+ },
+ {
+  "palavra": "da",
+  "inicio": 151.221,
+  "fim": 151.302
+ },
+ {
+  "palavra": "superfície",
+  "inicio": 151.349,
+  "fim": 152.034
+ },
+ {
+  "palavra": "e",
+  "inicio": 152.15,
+  "fim": 152.266
+ },
+ {
+  "palavra": "a",
+  "inicio": 152.324,
+  "fim": 152.37
+ },
+ {
+  "palavra": "mais",
+  "inicio": 152.487,
+  "fim": 152.8
+ },
+ {
+  "palavra": "de",
+  "inicio": 152.823,
+  "fim": 152.87
+ },
+ {
+  "palavra": "duzentos",
+  "inicio": 152.939,
+  "fim": 153.415
+ },
+ {
+  "palavra": "metros",
+  "inicio": 153.485,
+  "fim": 153.822
+ },
+ {
+  "palavra": "da",
+  "inicio": 153.857,
+  "fim": 153.926
+ },
+ {
+  "palavra": "entrada.",
+  "inicio": 153.973,
+  "fim": 154.495
+ },
+ {
+  "palavra": "Essas",
+  "inicio": 154.646,
+  "fim": 154.959
+ },
+ {
+  "palavra": "distâncias",
+  "inicio": 154.994,
+  "fim": 155.668
+ },
+ {
+  "palavra": "ajudam",
+  "inicio": 155.877,
+  "fim": 156.387
+ },
+ {
+  "palavra": "a",
+  "inicio": 156.434,
+  "fim": 156.469
+ },
+ {
+  "palavra": "entender",
+  "inicio": 156.504,
+  "fim": 156.945
+ },
+ {
+  "palavra": "por",
+  "inicio": 157.003,
+  "fim": 157.189
+ },
+ {
+  "palavra": "que",
+  "inicio": 157.27,
+  "fim": 157.409
+ },
+ {
+  "palavra": "uma",
+  "inicio": 157.444,
+  "fim": 157.572
+ },
+ {
+  "palavra": "emergência",
+  "inicio": 157.595,
+  "fim": 158.152
+ },
+ {
+  "palavra": "subterrânea",
+  "inicio": 158.21,
+  "fim": 158.907
+ },
+ {
+  "palavra": "pode",
+  "inicio": 159.035,
+  "fim": 159.336
+ },
+ {
+  "palavra": "exigir",
+  "inicio": 159.36,
+  "fim": 159.743
+ },
+ {
+  "palavra": "muito",
+  "inicio": 159.812,
+  "fim": 160.277
+ },
+ {
+  "palavra": "mais",
+  "inicio": 160.335,
+  "fim": 160.486
+ },
+ {
+  "palavra": "tempo",
+  "inicio": 160.555,
+  "fim": 160.904
+ },
+ {
+  "palavra": "que",
+  "inicio": 161.055,
+  "fim": 161.159
+ },
+ {
+  "palavra": "um",
+  "inicio": 161.206,
+  "fim": 161.264
+ },
+ {
+  "palavra": "resgate",
+  "inicio": 161.31,
+  "fim": 161.775
+ },
+ {
+  "palavra": "em",
+  "inicio": 161.798,
+  "fim": 161.844
+ },
+ {
+  "palavra": "local",
+  "inicio": 161.902,
+  "fim": 162.169
+ },
+ {
+  "palavra": "aberto.",
+  "inicio": 162.204,
+  "fim": 162.692
+ },
+ {
+  "palavra": "Permanecer",
+  "inicio": 162.866,
+  "fim": 163.435
+ },
+ {
+  "palavra": "muito",
+  "inicio": 163.47,
+  "fim": 163.702
+ },
+ {
+  "palavra": "tempo",
+  "inicio": 163.76,
+  "fim": 163.98
+ },
+ {
+  "palavra": "de",
+  "inicio": 164.015,
+  "fim": 164.061
+ },
+ {
+  "palavra": "cabeça",
+  "inicio": 164.096,
+  "fim": 164.433
+ },
+ {
+  "palavra": "para",
+  "inicio": 164.479,
+  "fim": 164.653
+ },
+ {
+  "palavra": "baixo",
+  "inicio": 164.7,
+  "fim": 165.083
+ },
+ {
+  "palavra": "impõe",
+  "inicio": 165.234,
+  "fim": 165.64
+ },
+ {
+  "palavra": "uma",
+  "inicio": 165.663,
+  "fim": 165.814
+ },
+ {
+  "palavra": "carga",
+  "inicio": 165.884,
+  "fim": 166.209
+ },
+ {
+  "palavra": "importante",
+  "inicio": 166.232,
+  "fim": 166.894
+ },
+ {
+  "palavra": "ao",
+  "inicio": 166.917,
+  "fim": 166.975
+ },
+ {
+  "palavra": "organismo.",
+  "inicio": 166.999,
+  "fim": 167.927
+ },
+ {
+  "palavra": "A",
+  "inicio": 168.102,
+  "fim": 168.183
+ },
+ {
+  "palavra": "respiração,",
+  "inicio": 168.276,
+  "fim": 169.204
+ },
+ {
+  "palavra": "a",
+  "inicio": 169.355,
+  "fim": 169.425
+ },
+ {
+  "palavra": "circulação",
+  "inicio": 169.483,
+  "fim": 170.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 170.551,
+  "fim": 170.667
+ },
+ {
+  "palavra": "o",
+  "inicio": 170.725,
+  "fim": 170.772
+ },
+ {
+  "palavra": "funcionamento",
+  "inicio": 170.83,
+  "fim": 171.399
+ },
+ {
+  "palavra": "do",
+  "inicio": 171.434,
+  "fim": 171.503
+ },
+ {
+  "palavra": "coração",
+  "inicio": 171.55,
+  "fim": 172.165
+ },
+ {
+  "palavra": "podem",
+  "inicio": 172.293,
+  "fim": 172.56
+ },
+ {
+  "palavra": "ser",
+  "inicio": 172.595,
+  "fim": 172.722
+ },
+ {
+  "palavra": "comprometidos,",
+  "inicio": 172.769,
+  "fim": 173.721
+ },
+ {
+  "palavra": "especialmente",
+  "inicio": 173.802,
+  "fim": 174.487
+ },
+ {
+  "palavra": "quando",
+  "inicio": 174.522,
+  "fim": 174.731
+ },
+ {
+  "palavra": "a",
+  "inicio": 174.766,
+  "fim": 174.789
+ },
+ {
+  "palavra": "pessoa",
+  "inicio": 174.835,
+  "fim": 175.149
+ },
+ {
+  "palavra": "também",
+  "inicio": 175.195,
+  "fim": 175.451
+ },
+ {
+  "palavra": "não",
+  "inicio": 175.474,
+  "fim": 175.567
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 175.613,
+  "fim": 176.008
+ },
+ {
+  "palavra": "alterar",
+  "inicio": 176.031,
+  "fim": 176.507
+ },
+ {
+  "palavra": "a",
+  "inicio": 176.554,
+  "fim": 176.577
+ },
+ {
+  "palavra": "posição",
+  "inicio": 176.623,
+  "fim": 177.041
+ },
+ {
+  "palavra": "do",
+  "inicio": 177.076,
+  "fim": 177.134
+ },
+ {
+  "palavra": "corpo.",
+  "inicio": 177.204,
+  "fim": 177.773
+ },
+ {
+  "palavra": "Os",
+  "inicio": 177.924,
+  "fim": 178.062
+ },
+ {
+  "palavra": "profissionais",
+  "inicio": 178.097,
+  "fim": 178.829
+ },
+ {
+  "palavra": "trabalharam",
+  "inicio": 179.003,
+  "fim": 179.549
+ },
+ {
+  "palavra": "com",
+  "inicio": 179.595,
+  "fim": 179.757
+ },
+ {
+  "palavra": "cordas",
+  "inicio": 179.85,
+  "fim": 180.292
+ },
+ {
+  "palavra": "e",
+  "inicio": 180.35,
+  "fim": 180.373
+ },
+ {
+  "palavra": "equipamentos",
+  "inicio": 180.408,
+  "fim": 181
+ },
+ {
+  "palavra": "de",
+  "inicio": 181.023,
+  "fim": 181.081
+ },
+ {
+  "palavra": "resgate",
+  "inicio": 181.151,
+  "fim": 181.812
+ },
+ {
+  "palavra": "para",
+  "inicio": 181.963,
+  "fim": 182.184
+ },
+ {
+  "palavra": "tentar",
+  "inicio": 182.242,
+  "fim": 182.567
+ },
+ {
+  "palavra": "deslocá-lo.",
+  "inicio": 182.614,
+  "fim": 183.345
+ },
+ {
+  "palavra": "Era",
+  "inicio": 183.368,
+  "fim": 183.508
+ },
+ {
+  "palavra": "uma",
+  "inicio": 183.531,
+  "fim": 183.612
+ },
+ {
+  "palavra": "operação",
+  "inicio": 183.635,
+  "fim": 184.076
+ },
+ {
+  "palavra": "delicada,",
+  "inicio": 184.111,
+  "fim": 184.703
+ },
+ {
+  "palavra": "pois",
+  "inicio": 184.727,
+  "fim": 184.877
+ },
+ {
+  "palavra": "as",
+  "inicio": 184.936,
+  "fim": 184.994
+ },
+ {
+  "palavra": "paredes",
+  "inicio": 185.052,
+  "fim": 185.504
+ },
+ {
+  "palavra": "limitavam",
+  "inicio": 185.679,
+  "fim": 186.445
+ },
+ {
+  "palavra": "o",
+  "inicio": 186.468,
+  "fim": 186.514
+ },
+ {
+  "palavra": "acesso",
+  "inicio": 186.584,
+  "fim": 187.153
+ },
+ {
+  "palavra": "e",
+  "inicio": 187.269,
+  "fim": 187.385
+ },
+ {
+  "palavra": "o",
+  "inicio": 187.42,
+  "fim": 187.467
+ },
+ {
+  "palavra": "espaço",
+  "inicio": 187.49,
+  "fim": 187.989
+ },
+ {
+  "palavra": "disponível",
+  "inicio": 188.024,
+  "fim": 188.616
+ },
+ {
+  "palavra": "para",
+  "inicio": 188.651,
+  "fim": 188.813
+ },
+ {
+  "palavra": "os",
+  "inicio": 188.836,
+  "fim": 188.883
+ },
+ {
+  "palavra": "socorristas",
+  "inicio": 188.906,
+  "fim": 189.649
+ },
+ {
+  "palavra": "também",
+  "inicio": 189.858,
+  "fim": 190.195
+ },
+ {
+  "palavra": "era",
+  "inicio": 190.218,
+  "fim": 190.323
+ },
+ {
+  "palavra": "extremamente",
+  "inicio": 190.346,
+  "fim": 190.857
+ },
+ {
+  "palavra": "reduzido.",
+  "inicio": 190.88,
+  "fim": 191.565
+ },
+ {
+  "palavra": "Em",
+  "inicio": 191.739,
+  "fim": 191.855
+ },
+ {
+  "palavra": "determinado",
+  "inicio": 191.89,
+  "fim": 192.436
+ },
+ {
+  "palavra": "momento,",
+  "inicio": 192.471,
+  "fim": 192.97
+ },
+ {
+  "palavra": "a",
+  "inicio": 193.098,
+  "fim": 193.167
+ },
+ {
+  "palavra": "equipe",
+  "inicio": 193.202,
+  "fim": 193.469
+ },
+ {
+  "palavra": "conseguiu",
+  "inicio": 193.492,
+  "fim": 193.876
+ },
+ {
+  "palavra": "algum",
+  "inicio": 193.945,
+  "fim": 194.166
+ },
+ {
+  "palavra": "progresso",
+  "inicio": 194.212,
+  "fim": 194.886
+ },
+ {
+  "palavra": "e",
+  "inicio": 194.955,
+  "fim": 195.071
+ },
+ {
+  "palavra": "a",
+  "inicio": 195.129,
+  "fim": 195.164
+ },
+ {
+  "palavra": "possibilidade",
+  "inicio": 195.234,
+  "fim": 195.884
+ },
+ {
+  "palavra": "de",
+  "inicio": 195.942,
+  "fim": 196.012
+ },
+ {
+  "palavra": "retirá-lo",
+  "inicio": 196.07,
+  "fim": 196.743
+ },
+ {
+  "palavra": "pareceu",
+  "inicio": 196.859,
+  "fim": 197.266
+ },
+ {
+  "palavra": "mais",
+  "inicio": 197.301,
+  "fim": 197.451
+ },
+ {
+  "palavra": "próxima.",
+  "inicio": 197.521,
+  "fim": 198.032
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 198.206,
+  "fim": 198.392
+ },
+ {
+  "palavra": "o",
+  "inicio": 198.473,
+  "fim": 198.496
+ },
+ {
+  "palavra": "sucesso",
+  "inicio": 198.554,
+  "fim": 199.181
+ },
+ {
+  "palavra": "dependia",
+  "inicio": 199.332,
+  "fim": 200.029
+ },
+ {
+  "palavra": "de",
+  "inicio": 200.075,
+  "fim": 200.145
+ },
+ {
+  "palavra": "manter",
+  "inicio": 200.191,
+  "fim": 200.458
+ },
+ {
+  "palavra": "o",
+  "inicio": 200.505,
+  "fim": 200.528
+ },
+ {
+  "palavra": "sistema",
+  "inicio": 200.575,
+  "fim": 200.946
+ },
+ {
+  "palavra": "funcionando",
+  "inicio": 200.992,
+  "fim": 201.724
+ },
+ {
+  "palavra": "e",
+  "inicio": 201.84,
+  "fim": 201.968
+ },
+ {
+  "palavra": "superar",
+  "inicio": 202.084,
+  "fim": 202.769
+ },
+ {
+  "palavra": "as",
+  "inicio": 202.827,
+  "fim": 202.908
+ },
+ {
+  "palavra": "restrições",
+  "inicio": 202.966,
+  "fim": 203.57
+ },
+ {
+  "palavra": "físicas",
+  "inicio": 203.64,
+  "fim": 204.116
+ },
+ {
+  "palavra": "daquela",
+  "inicio": 204.162,
+  "fim": 204.452
+ },
+ {
+  "palavra": "passagem.",
+  "inicio": 204.499,
+  "fim": 205.16
+ },
+ {
+  "palavra": "Uma",
+  "inicio": 205.335,
+  "fim": 205.497
+ },
+ {
+  "palavra": "falha",
+  "inicio": 205.613,
+  "fim": 206.089
+ },
+ {
+  "palavra": "no",
+  "inicio": 206.136,
+  "fim": 206.206
+ },
+ {
+  "palavra": "sistema",
+  "inicio": 206.264,
+  "fim": 206.589
+ },
+ {
+  "palavra": "de",
+  "inicio": 206.612,
+  "fim": 206.67
+ },
+ {
+  "palavra": "resgate",
+  "inicio": 206.717,
+  "fim": 207.204
+ },
+ {
+  "palavra": "comprometeu",
+  "inicio": 207.355,
+  "fim": 207.982
+ },
+ {
+  "palavra": "o",
+  "inicio": 208.005,
+  "fim": 208.029
+ },
+ {
+  "palavra": "avanço",
+  "inicio": 208.087,
+  "fim": 208.505
+ },
+ {
+  "palavra": "que",
+  "inicio": 208.551,
+  "fim": 208.621
+ },
+ {
+  "palavra": "havia",
+  "inicio": 208.644,
+  "fim": 208.841
+ },
+ {
+  "palavra": "sido",
+  "inicio": 208.899,
+  "fim": 209.062
+ },
+ {
+  "palavra": "conseguido.",
+  "inicio": 209.097,
+  "fim": 209.712
+ },
+ {
+  "palavra": "A",
+  "inicio": 209.921,
+  "fim": 210.002
+ },
+ {
+  "palavra": "equipe",
+  "inicio": 210.072,
+  "fim": 210.397
+ },
+ {
+  "palavra": "precisou",
+  "inicio": 210.432,
+  "fim": 210.85
+ },
+ {
+  "palavra": "lidar",
+  "inicio": 210.896,
+  "fim": 211.233
+ },
+ {
+  "palavra": "novamente",
+  "inicio": 211.303,
+  "fim": 211.755
+ },
+ {
+  "palavra": "com",
+  "inicio": 211.79,
+  "fim": 211.906
+ },
+ {
+  "palavra": "uma",
+  "inicio": 211.93,
+  "fim": 212.069
+ },
+ {
+  "palavra": "situação",
+  "inicio": 212.115,
+  "fim": 212.777
+ },
+ {
+  "palavra": "muito",
+  "inicio": 212.951,
+  "fim": 213.23
+ },
+ {
+  "palavra": "difícil,",
+  "inicio": 213.276,
+  "fim": 213.868
+ },
+ {
+  "palavra": "enquanto",
+  "inicio": 213.996,
+  "fim": 214.414
+ },
+ {
+  "palavra": "a",
+  "inicio": 214.437,
+  "fim": 214.461
+ },
+ {
+  "palavra": "condição",
+  "inicio": 214.507,
+  "fim": 214.89
+ },
+ {
+  "palavra": "de",
+  "inicio": 214.925,
+  "fim": 214.995
+ },
+ {
+  "palavra": "John",
+  "inicio": 215.064,
+  "fim": 215.331
+ },
+ {
+  "palavra": "se",
+  "inicio": 215.505,
+  "fim": 215.68
+ },
+ {
+  "palavra": "deteriorava",
+  "inicio": 215.761,
+  "fim": 216.585
+ },
+ {
+  "palavra": "e",
+  "inicio": 216.643,
+  "fim": 216.759
+ },
+ {
+  "palavra": "o",
+  "inicio": 216.806,
+  "fim": 216.864
+ },
+ {
+  "palavra": "tempo",
+  "inicio": 216.933,
+  "fim": 217.224
+ },
+ {
+  "palavra": "disponível",
+  "inicio": 217.259,
+  "fim": 217.816
+ },
+ {
+  "palavra": "continuava",
+  "inicio": 217.851,
+  "fim": 218.35
+ },
+ {
+  "palavra": "diminuindo.",
+  "inicio": 218.396,
+  "fim": 219.232
+ },
+ {
+  "palavra": "A",
+  "inicio": 219.406,
+  "fim": 219.452
+ },
+ {
+  "palavra": "operação",
+  "inicio": 219.51,
+  "fim": 219.952
+ },
+ {
+  "palavra": "atravessou",
+  "inicio": 219.975,
+  "fim": 220.463
+ },
+ {
+  "palavra": "muitas",
+  "inicio": 220.509,
+  "fim": 220.846
+ },
+ {
+  "palavra": "horas,",
+  "inicio": 220.915,
+  "fim": 221.368
+ },
+ {
+  "palavra": "com",
+  "inicio": 221.484,
+  "fim": 221.612
+ },
+ {
+  "palavra": "numerosas",
+  "inicio": 221.647,
+  "fim": 222.123
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 222.181,
+  "fim": 222.506
+ },
+ {
+  "palavra": "envolvidas",
+  "inicio": 222.576,
+  "fim": 223.11
+ },
+ {
+  "palavra": "na",
+  "inicio": 223.144,
+  "fim": 223.202
+ },
+ {
+  "palavra": "tentativa",
+  "inicio": 223.261,
+  "fim": 223.748
+ },
+ {
+  "palavra": "de",
+  "inicio": 223.771,
+  "fim": 223.818
+ },
+ {
+  "palavra": "salvá-lo.",
+  "inicio": 223.853,
+  "fim": 224.468
+ },
+ {
+  "palavra": "Do",
+  "inicio": 224.619,
+  "fim": 224.712
+ },
+ {
+  "palavra": "lado",
+  "inicio": 224.758,
+  "fim": 224.944
+ },
+ {
+  "palavra": "de",
+  "inicio": 224.99,
+  "fim": 225.048
+ },
+ {
+  "palavra": "fora,",
+  "inicio": 225.13,
+  "fim": 225.559
+ },
+ {
+  "palavra": "familiares",
+  "inicio": 225.675,
+  "fim": 226.337
+ },
+ {
+  "palavra": "e",
+  "inicio": 226.384,
+  "fim": 226.43
+ },
+ {
+  "palavra": "equipes",
+  "inicio": 226.453,
+  "fim": 227.045
+ },
+ {
+  "palavra": "aguardavam",
+  "inicio": 227.196,
+  "fim": 227.881
+ },
+ {
+  "palavra": "informações,",
+  "inicio": 227.928,
+  "fim": 228.891
+ },
+ {
+  "palavra": "enquanto",
+  "inicio": 229.007,
+  "fim": 229.507
+ },
+ {
+  "palavra": "os",
+  "inicio": 229.53,
+  "fim": 229.576
+ },
+ {
+  "palavra": "profissionais",
+  "inicio": 229.634,
+  "fim": 230.285
+ },
+ {
+  "palavra": "subterrâneos",
+  "inicio": 230.319,
+  "fim": 231.179
+ },
+ {
+  "palavra": "enfrentavam",
+  "inicio": 231.353,
+  "fim": 232.119
+ },
+ {
+  "palavra": "limitações",
+  "inicio": 232.165,
+  "fim": 232.955
+ },
+ {
+  "palavra": "que",
+  "inicio": 233.129,
+  "fim": 233.222
+ },
+ {
+  "palavra": "não",
+  "inicio": 233.28,
+  "fim": 233.385
+ },
+ {
+  "palavra": "podiam",
+  "inicio": 233.42,
+  "fim": 233.733
+ },
+ {
+  "palavra": "simplesmente",
+  "inicio": 233.803,
+  "fim": 234.36
+ },
+ {
+  "palavra": "remover.",
+  "inicio": 234.383,
+  "fim": 234.987
+ },
+ {
+  "palavra": "Apesar",
+  "inicio": 235.161,
+  "fim": 235.568
+ },
+ {
+  "palavra": "dos",
+  "inicio": 235.614,
+  "fim": 235.753
+ },
+ {
+  "palavra": "esforços,",
+  "inicio": 235.823,
+  "fim": 236.566
+ },
+ {
+  "palavra": "John",
+  "inicio": 236.74,
+  "fim": 236.996
+ },
+ {
+  "palavra": "morreu",
+  "inicio": 237.019,
+  "fim": 237.402
+ },
+ {
+  "palavra": "após",
+  "inicio": 237.46,
+  "fim": 237.739
+ },
+ {
+  "palavra": "permanecer",
+  "inicio": 237.797,
+  "fim": 238.296
+ },
+ {
+  "palavra": "preso",
+  "inicio": 238.354,
+  "fim": 238.749
+ },
+ {
+  "palavra": "por",
+  "inicio": 238.923,
+  "fim": 239.097
+ },
+ {
+  "palavra": "mais",
+  "inicio": 239.143,
+  "fim": 239.318
+ },
+ {
+  "palavra": "de",
+  "inicio": 239.352,
+  "fim": 239.41
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 239.527,
+  "fim": 239.921
+ },
+ {
+  "palavra": "e",
+  "inicio": 239.944,
+  "fim": 239.968
+ },
+ {
+  "palavra": "sete",
+  "inicio": 240.061,
+  "fim": 240.409
+ },
+ {
+  "palavra": "horas.",
+  "inicio": 240.444,
+  "fim": 240.931
+ },
+ {
+  "palavra": "O",
+  "inicio": 241.082,
+  "fim": 241.152
+ },
+ {
+  "palavra": "acidente",
+  "inicio": 241.268,
+  "fim": 241.883
+ },
+ {
+  "palavra": "transformou",
+  "inicio": 241.999,
+  "fim": 242.568
+ },
+ {
+  "palavra": "uma",
+  "inicio": 242.603,
+  "fim": 242.719
+ },
+ {
+  "palavra": "atividade",
+  "inicio": 242.742,
+  "fim": 243.218
+ },
+ {
+  "palavra": "recreativa",
+  "inicio": 243.253,
+  "fim": 244.066
+ },
+ {
+  "palavra": "numa",
+  "inicio": 244.217,
+  "fim": 244.461
+ },
+ {
+  "palavra": "perda",
+  "inicio": 244.53,
+  "fim": 244.867
+ },
+ {
+  "palavra": "irreparável",
+  "inicio": 244.925,
+  "fim": 245.622
+ },
+ {
+  "palavra": "para",
+  "inicio": 245.657,
+  "fim": 245.819
+ },
+ {
+  "palavra": "a",
+  "inicio": 245.842,
+  "fim": 245.877
+ },
+ {
+  "palavra": "família",
+  "inicio": 245.947,
+  "fim": 246.434
+ },
+ {
+  "palavra": "e",
+  "inicio": 246.551,
+  "fim": 246.667
+ },
+ {
+  "palavra": "marcou",
+  "inicio": 246.736,
+  "fim": 247.073
+ },
+ {
+  "palavra": "profundamente",
+  "inicio": 247.119,
+  "fim": 247.851
+ },
+ {
+  "palavra": "as",
+  "inicio": 247.874,
+  "fim": 247.944
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 248.002,
+  "fim": 248.501
+ },
+ {
+  "palavra": "que",
+  "inicio": 248.675,
+  "fim": 248.78
+ },
+ {
+  "palavra": "participaram",
+  "inicio": 248.838,
+  "fim": 249.511
+ },
+ {
+  "palavra": "do",
+  "inicio": 249.546,
+  "fim": 249.616
+ },
+ {
+  "palavra": "resgate.",
+  "inicio": 249.662,
+  "fim": 250.254
+ },
+ {
+  "palavra": "Mesmo",
+  "inicio": 250.498,
+  "fim": 250.823
+ },
+ {
+  "palavra": "depois",
+  "inicio": 250.87,
+  "fim": 251.148
+ },
+ {
+  "palavra": "da",
+  "inicio": 251.183,
+  "fim": 251.253
+ },
+ {
+  "palavra": "morte,",
+  "inicio": 251.311,
+  "fim": 251.648
+ },
+ {
+  "palavra": "retirar",
+  "inicio": 251.671,
+  "fim": 252.066
+ },
+ {
+  "palavra": "o",
+  "inicio": 252.124,
+  "fim": 252.147
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 252.205,
+  "fim": 252.681
+ },
+ {
+  "palavra": "continuava",
+  "inicio": 252.809,
+  "fim": 253.343
+ },
+ {
+  "palavra": "sendo",
+  "inicio": 253.389,
+  "fim": 253.586
+ },
+ {
+  "palavra": "uma",
+  "inicio": 253.61,
+  "fim": 253.703
+ },
+ {
+  "palavra": "operação",
+  "inicio": 253.726,
+  "fim": 254.213
+ },
+ {
+  "palavra": "perigosa",
+  "inicio": 254.237,
+  "fim": 254.898
+ },
+ {
+  "palavra": "para",
+  "inicio": 255.049,
+  "fim": 255.293
+ },
+ {
+  "palavra": "os",
+  "inicio": 255.316,
+  "fim": 255.374
+ },
+ {
+  "palavra": "profissionais.",
+  "inicio": 255.432,
+  "fim": 256.361
+ },
+ {
+  "palavra": "Autoridades,",
+  "inicio": 256.512,
+  "fim": 257.348
+ },
+ {
+  "palavra": "especialistas",
+  "inicio": 257.429,
+  "fim": 258.323
+ },
+ {
+  "palavra": "e",
+  "inicio": 258.37,
+  "fim": 258.393
+ },
+ {
+  "palavra": "familiares",
+  "inicio": 258.439,
+  "fim": 259.09
+ },
+ {
+  "palavra": "avaliaram",
+  "inicio": 259.264,
+  "fim": 259.821
+ },
+ {
+  "palavra": "a",
+  "inicio": 259.867,
+  "fim": 259.891
+ },
+ {
+  "palavra": "situação",
+  "inicio": 259.937,
+  "fim": 260.599
+ },
+ {
+  "palavra": "e",
+  "inicio": 260.715,
+  "fim": 260.831
+ },
+ {
+  "palavra": "concordaram",
+  "inicio": 260.901,
+  "fim": 261.516
+ },
+ {
+  "palavra": "que",
+  "inicio": 261.562,
+  "fim": 261.655
+ },
+ {
+  "palavra": "não",
+  "inicio": 261.771,
+  "fim": 261.969
+ },
+ {
+  "palavra": "seriam",
+  "inicio": 262.027,
+  "fim": 262.375
+ },
+ {
+  "palavra": "realizadas",
+  "inicio": 262.433,
+  "fim": 263.037
+ },
+ {
+  "palavra": "novas",
+  "inicio": 263.106,
+  "fim": 263.478
+ },
+ {
+  "palavra": "tentativas",
+  "inicio": 263.536,
+  "fim": 264.163
+ },
+ {
+  "palavra": "de",
+  "inicio": 264.198,
+  "fim": 264.256
+ },
+ {
+  "palavra": "recuperação.",
+  "inicio": 264.325,
+  "fim": 265.289
+ },
+ {
+  "palavra": "A",
+  "inicio": 265.533,
+  "fim": 265.649
+ },
+ {
+  "palavra": "entrada",
+  "inicio": 265.765,
+  "fim": 266.334
+ },
+ {
+  "palavra": "da",
+  "inicio": 266.392,
+  "fim": 266.508
+ },
+ {
+  "palavra": "Nutty",
+  "inicio": 266.624,
+  "fim": 266.984
+ },
+ {
+  "palavra": "Putty",
+  "inicio": 267.065,
+  "fim": 267.506
+ },
+ {
+  "palavra": "foi",
+  "inicio": 267.715,
+  "fim": 268.087
+ },
+ {
+  "palavra": "permanentemente",
+  "inicio": 268.261,
+  "fim": 269.445
+ },
+ {
+  "palavra": "selada",
+  "inicio": 269.48,
+  "fim": 270.107
+ },
+ {
+  "palavra": "após",
+  "inicio": 270.13,
+  "fim": 270.49
+ },
+ {
+  "palavra": "a",
+  "inicio": 270.56,
+  "fim": 270.583
+ },
+ {
+  "palavra": "tragédia,",
+  "inicio": 270.641,
+  "fim": 271.407
+ },
+ {
+  "palavra": "e",
+  "inicio": 271.477,
+  "fim": 271.593
+ },
+ {
+  "palavra": "o",
+  "inicio": 271.651,
+  "fim": 271.698
+ },
+ {
+  "palavra": "corpo",
+  "inicio": 271.756,
+  "fim": 272.058
+ },
+ {
+  "palavra": "de",
+  "inicio": 272.104,
+  "fim": 272.185
+ },
+ {
+  "palavra": "John",
+  "inicio": 272.243,
+  "fim": 272.534
+ },
+ {
+  "palavra": "permaneceu",
+  "inicio": 272.684,
+  "fim": 273.532
+ },
+ {
+  "palavra": "no",
+  "inicio": 273.578,
+  "fim": 273.66
+ },
+ {
+  "palavra": "interior.",
+  "inicio": 273.729,
+  "fim": 274.472
+ },
+ {
+  "palavra": "O",
+  "inicio": 274.716,
+  "fim": 274.786
+ },
+ {
+  "palavra": "lugar",
+  "inicio": 274.867,
+  "fim": 275.204
+ },
+ {
+  "palavra": "deixou",
+  "inicio": 275.25,
+  "fim": 275.529
+ },
+ {
+  "palavra": "de",
+  "inicio": 275.587,
+  "fim": 275.645
+ },
+ {
+  "palavra": "ser",
+  "inicio": 275.715,
+  "fim": 275.854
+ },
+ {
+  "palavra": "um",
+  "inicio": 275.924,
+  "fim": 275.97
+ },
+ {
+  "palavra": "destino",
+  "inicio": 276.028,
+  "fim": 276.551
+ },
+ {
+  "palavra": "de",
+  "inicio": 276.609,
+  "fim": 276.678
+ },
+ {
+  "palavra": "exploração",
+  "inicio": 276.713,
+  "fim": 277.584
+ },
+ {
+  "palavra": "e",
+  "inicio": 277.735,
+  "fim": 277.851
+ },
+ {
+  "palavra": "passou",
+  "inicio": 277.944,
+  "fim": 278.373
+ },
+ {
+  "palavra": "a",
+  "inicio": 278.431,
+  "fim": 278.455
+ },
+ {
+  "palavra": "representar",
+  "inicio": 278.513,
+  "fim": 279.093
+ },
+ {
+  "palavra": "a",
+  "inicio": 279.116,
+  "fim": 279.139
+ },
+ {
+  "palavra": "memória",
+  "inicio": 279.174,
+  "fim": 279.65
+ },
+ {
+  "palavra": "daquele",
+  "inicio": 279.685,
+  "fim": 279.975
+ },
+ {
+  "palavra": "acidente.",
+  "inicio": 279.999,
+  "fim": 280.626
+ },
+ {
+  "palavra": "A",
+  "inicio": 280.834,
+  "fim": 280.893
+ },
+ {
+  "palavra": "exploração",
+  "inicio": 280.962,
+  "fim": 281.531
+ },
+ {
+  "palavra": "de",
+  "inicio": 281.566,
+  "fim": 281.624
+ },
+ {
+  "palavra": "cavernas",
+  "inicio": 281.67,
+  "fim": 282.17
+ },
+ {
+  "palavra": "exige",
+  "inicio": 282.251,
+  "fim": 282.622
+ },
+ {
+  "palavra": "planejamento,",
+  "inicio": 282.669,
+  "fim": 283.447
+ },
+ {
+  "palavra": "treinamento,",
+  "inicio": 283.598,
+  "fim": 284.306
+ },
+ {
+  "palavra": "equipamentos",
+  "inicio": 284.422,
+  "fim": 285.002
+ },
+ {
+  "palavra": "adequados",
+  "inicio": 285.061,
+  "fim": 285.641
+ },
+ {
+  "palavra": "e",
+  "inicio": 285.815,
+  "fim": 285.931
+ },
+ {
+  "palavra": "conhecimento",
+  "inicio": 285.989,
+  "fim": 286.558
+ },
+ {
+  "palavra": "dos",
+  "inicio": 286.605,
+  "fim": 286.732
+ },
+ {
+  "palavra": "riscos",
+  "inicio": 286.779,
+  "fim": 287.104
+ },
+ {
+  "palavra": "de",
+  "inicio": 287.139,
+  "fim": 287.185
+ },
+ {
+  "palavra": "cada",
+  "inicio": 287.301,
+  "fim": 287.638
+ },
+ {
+  "palavra": "percurso.",
+  "inicio": 287.684,
+  "fim": 288.578
+ },
+ {
+  "palavra": "Mesmo",
+  "inicio": 288.6018820861678,
+  "fim": 288.9968820861678
+ },
+ {
+  "palavra": "pessoas",
+  "inicio": 289.04288208616777,
+  "fim": 289.4958820861678
+ },
+ {
+  "palavra": "com",
+  "inicio": 289.5768820861678,
+  "fim": 289.7168820861678
+ },
+ {
+  "palavra": "experiência",
+  "inicio": 289.7978820861678,
+  "fim": 290.5868820861678
+ },
+ {
+  "palavra": "podem",
+  "inicio": 290.7378820861678,
+  "fim": 291.0628820861678
+ },
+ {
+  "palavra": "enfrentar",
+  "inicio": 291.0868820861678,
+  "fim": 291.5508820861678
+ },
+ {
+  "palavra": "situações",
+  "inicio": 291.5968820861678,
+  "fim": 292.1308820861678
+ },
+ {
+  "palavra": "que",
+  "inicio": 292.1778820861678,
+  "fim": 292.2588820861678
+ },
+ {
+  "palavra": "superam",
+  "inicio": 292.3518820861678,
+  "fim": 293.0488820861678
+ },
+ {
+  "palavra": "sua",
+  "inicio": 293.1178820861678,
+  "fim": 293.2458820861678
+ },
+ {
+  "palavra": "capacidade",
+  "inicio": 293.2918820861678,
+  "fim": 293.8728820861678
+ },
+ {
+  "palavra": "de",
+  "inicio": 293.9188820861678,
+  "fim": 294.0008820861678
+ },
+ {
+  "palavra": "sair",
+  "inicio": 294.0698820861678,
+  "fim": 294.3608820861678
+ },
+ {
+  "palavra": "sem",
+  "inicio": 294.4068820861678,
+  "fim": 294.5458820861678
+ },
+ {
+  "palavra": "auxílio,",
+  "inicio": 294.5928820861678,
+  "fim": 295.2078820861678
+ },
+ {
+  "palavra": "e",
+  "inicio": 295.3008820861678,
+  "fim": 295.39388208616776
+ },
+ {
+  "palavra": "nem",
+  "inicio": 295.4628820861678,
+  "fim": 295.6138820861678
+ },
+ {
+  "palavra": "toda",
+  "inicio": 295.6958820861678,
+  "fim": 295.9278820861678
+ },
+ {
+  "palavra": "passagem",
+  "inicio": 295.9738820861678,
+  "fim": 296.4848820861678
+ },
+ {
+  "palavra": "deve",
+  "inicio": 296.5318820861678,
+  "fim": 296.7288820861678
+ },
+ {
+  "palavra": "ser",
+  "inicio": 296.76388208616777,
+  "fim": 296.9028820861678
+ },
+ {
+  "palavra": "explorada.",
+  "inicio": 296.9498820861678,
+  "fim": 297.5998820861678
+ },
+ {
+  "palavra": "A",
+  "inicio": 297.7268820861678,
+  "fim": 297.7968820861678
+ },
+ {
+  "palavra": "história",
+  "inicio": 297.8548820861678,
+  "fim": 298.19188208616777
+ },
+ {
+  "palavra": "de",
+  "inicio": 298.2268820861678,
+  "fim": 298.2958820861678
+ },
+ {
+  "palavra": "John",
+  "inicio": 298.3658820861678,
+  "fim": 298.5518820861678
+ },
+ {
+  "palavra": "Jones",
+  "inicio": 298.5978820861678,
+  "fim": 299.0968820861678
+ },
+ {
+  "palavra": "não",
+  "inicio": 299.2718820861678,
+  "fim": 299.4568820861678
+ },
+ {
+  "palavra": "é",
+  "inicio": 299.4918820861678,
+  "fim": 299.5148820861678
+ },
+ {
+  "palavra": "apenas",
+  "inicio": 299.5388820861678,
+  "fim": 299.9448820861678
+ },
+ {
+  "palavra": "a",
+  "inicio": 300.0148820861678,
+  "fim": 300.03788208616777
+ },
+ {
+  "palavra": "história",
+  "inicio": 300.0728820861678,
+  "fim": 300.5488820861678
+ },
+ {
+  "palavra": "de",
+  "inicio": 300.5948820861678,
+  "fim": 300.6418820861678
+ },
+ {
+  "palavra": "uma",
+  "inicio": 300.6648820861678,
+  "fim": 300.78088208616776
+ },
+ {
+  "palavra": "caverna",
+  "inicio": 300.8268820861678,
+  "fim": 301.4188820861678
+ },
+ {
+  "palavra": "assustadora,",
+  "inicio": 301.4428820861678,
+  "fim": 302.3248820861678
+ },
+ {
+  "palavra": "mas",
+  "inicio": 302.4528820861678,
+  "fim": 302.60288208616777
+ },
+ {
+  "palavra": "também",
+  "inicio": 302.6498820861678,
+  "fim": 303.0558820861678
+ },
+ {
+  "palavra": "de",
+  "inicio": 303.2068820861678,
+  "fim": 303.28788208616777
+ },
+ {
+  "palavra": "uma",
+  "inicio": 303.3228820861678,
+  "fim": 303.4508820861678
+ },
+ {
+  "palavra": "família",
+  "inicio": 303.5088820861678,
+  "fim": 303.9728820861678
+ },
+ {
+  "palavra": "que",
+  "inicio": 304.1238820861678,
+  "fim": 304.25188208616777
+ },
+ {
+  "palavra": "perdeu",
+  "inicio": 304.3208820861678,
+  "fim": 304.6698820861678
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 304.72788208616777,
+  "fim": 305.1338820861678
+ },
+ {
+  "palavra": "e",
+  "inicio": 305.2498820861678,
+  "fim": 305.40088208616777
+ },
+ {
+  "palavra": "de",
+  "inicio": 305.47088208616776,
+  "fim": 305.5408820861678
+ },
+ {
+  "palavra": "equipes",
+  "inicio": 305.5638820861678,
+  "fim": 305.9698820861678
+ },
+ {
+  "palavra": "que",
+  "inicio": 306.0168820861678,
+  "fim": 306.08588208616777
+ },
+ {
+  "palavra": "tentaram",
+  "inicio": 306.14388208616776,
+  "fim": 306.6778820861678
+ },
+ {
+  "palavra": "salvá-lo.",
+  "inicio": 306.7358820861678,
+  "fim": 307.52588208616777
+ },
+ {
+  "palavra": "É",
+  "inicio": 307.6768820861678,
+  "fim": 307.7458820861678
+ },
+ {
+  "palavra": "um",
+  "inicio": 307.8628820861678,
+  "fim": 307.9318820861678
+ },
+ {
+  "palavra": "lembrete",
+  "inicio": 307.98988208616777,
+  "fim": 308.4888820861678
+ },
+ {
+  "palavra": "de",
+  "inicio": 308.5478820861678,
+  "fim": 308.6168820861678
+ },
+ {
+  "palavra": "que",
+  "inicio": 308.67488208616777,
+  "fim": 308.9068820861678
+ },
+ {
+  "palavra": "reconhecer",
+  "inicio": 309.0578820861678,
+  "fim": 309.7198820861678
+ },
+ {
+  "palavra": "os",
+  "inicio": 309.7668820861678,
+  "fim": 309.89388208616776
+ },
+ {
+  "palavra": "próprios",
+  "inicio": 310.0448820861678,
+  "fim": 310.5098820861678
+ },
+ {
+  "palavra": "limites",
+  "inicio": 310.5678820861678,
+  "fim": 311.1368820861678
+ },
+ {
+  "palavra": "também",
+  "inicio": 311.3108820861678,
+  "fim": 311.6128820861678
+ },
+ {
+  "palavra": "faz",
+  "inicio": 311.6708820861678,
+  "fim": 311.8798820861678
+ },
+ {
+  "palavra": "parte",
+  "inicio": 312.0538820861678,
+  "fim": 312.5878820861678
+ },
+ {
+  "palavra": "de",
+  "inicio": 312.7968820861678,
+  "fim": 312.8778820861678
+ },
+ {
+  "palavra": "uma",
+  "inicio": 312.9238820861678,
+  "fim": 313.0988820861678
+ },
+ {
+  "palavra": "exploração",
+  "inicio": 313.19188208616777,
+  "fim": 314.1898820861678
+ },
+ {
+  "palavra": "responsável.",
+  "inicio": 314.2248820861678,
+  "fim": 315.3508820861678
+ }
+]

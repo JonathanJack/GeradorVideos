@@ -1,0 +1,592 @@
+[
+  {
+    "palavra": "Quando",
+    "inicio": 0.22,
+    "fim": 0.499
+  },
+  {
+    "palavra": "o",
+    "inicio": 0.522,
+    "fim": 0.545
+  },
+  {
+    "palavra": "sino",
+    "inicio": 0.615,
+    "fim": 0.882
+  },
+  {
+    "palavra": "desse",
+    "inicio": 0.928,
+    "fim": 1.102
+  },
+  {
+    "palavra": "castelo",
+    "inicio": 1.137,
+    "fim": 1.509
+  },
+  {
+    "palavra": "tocar,",
+    "inicio": 1.555,
+    "fim": 2.066
+  },
+  {
+    "palavra": "repara",
+    "inicio": 2.124,
+    "fim": 2.449
+  },
+  {
+    "palavra": "onde",
+    "inicio": 2.484,
+    "fim": 2.623
+  },
+  {
+    "palavra": "está",
+    "inicio": 2.646,
+    "fim": 2.774
+  },
+  {
+    "palavra": "a",
+    "inicio": 2.797,
+    "fim": 2.832
+  },
+  {
+    "palavra": "bandeira",
+    "inicio": 2.879,
+    "fim": 3.181
+  },
+  {
+    "palavra": "vermelha.",
+    "inicio": 3.215,
+    "fim": 4.075
+  },
+  {
+    "palavra": "Pedra",
+    "inicio": 6.52,
+    "fim": 6.857
+  },
+  {
+    "palavra": "por",
+    "inicio": 6.903,
+    "fim": 7.019
+  },
+  {
+    "palavra": "pedra,",
+    "inicio": 7.089,
+    "fim": 7.553
+  },
+  {
+    "palavra": "a",
+    "inicio": 7.646,
+    "fim": 7.693
+  },
+  {
+    "palavra": "muralha",
+    "inicio": 7.739,
+    "fim": 8.087
+  },
+  {
+    "palavra": "sobe.",
+    "inicio": 8.134,
+    "fim": 8.587
+  },
+  {
+    "palavra": "Lá",
+    "inicio": 8.97,
+    "fim": 9.109
+  },
+  {
+    "palavra": "na",
+    "inicio": 9.179,
+    "fim": 9.225
+  },
+  {
+    "palavra": "estrada,",
+    "inicio": 9.248,
+    "fim": 9.62
+  },
+  {
+    "palavra": "a",
+    "inicio": 9.666,
+    "fim": 9.701
+  },
+  {
+    "palavra": "tropa",
+    "inicio": 9.771,
+    "fim": 10.038
+  },
+  {
+    "palavra": "vem",
+    "inicio": 10.061,
+    "fim": 10.177
+  },
+  {
+    "palavra": "chegando.",
+    "inicio": 10.224,
+    "fim": 11.025
+  },
+  {
+    "palavra": "Ela",
+    "inicio": 12.27,
+    "fim": 12.421
+  },
+  {
+    "palavra": "ouve",
+    "inicio": 12.502,
+    "fim": 12.688
+  },
+  {
+    "palavra": "passos.",
+    "inicio": 12.734,
+    "fim": 13.199
+  },
+  {
+    "palavra": "Vira",
+    "inicio": 13.257,
+    "fim": 13.454
+  },
+  {
+    "palavra": "pra",
+    "inicio": 13.477,
+    "fim": 13.594
+  },
+  {
+    "palavra": "ver.",
+    "inicio": 13.64,
+    "fim": 14.174
+  },
+  {
+    "palavra": "A",
+    "inicio": 15.56,
+    "fim": 15.653
+  },
+  {
+    "palavra": "bandeira",
+    "inicio": 15.734,
+    "fim": 16.082
+  },
+  {
+    "palavra": "já",
+    "inicio": 16.117,
+    "fim": 16.199
+  },
+  {
+    "palavra": "passou",
+    "inicio": 16.233,
+    "fim": 16.5
+  },
+  {
+    "palavra": "pelo",
+    "inicio": 16.547,
+    "fim": 16.709
+  },
+  {
+    "palavra": "portão.",
+    "inicio": 16.756,
+    "fim": 17.557
+  },
+  {
+    "palavra": "Só",
+    "inicio": 17.98,
+    "fim": 18.143
+  },
+  {
+    "palavra": "aí",
+    "inicio": 18.189,
+    "fim": 18.282
+  },
+  {
+    "palavra": "o",
+    "inicio": 18.317,
+    "fim": 18.34
+  },
+  {
+    "palavra": "sino",
+    "inicio": 18.386,
+    "fim": 18.56
+  },
+  {
+    "palavra": "toca.",
+    "inicio": 18.607,
+    "fim": 19.28
+  },
+  {
+    "palavra": "Uma",
+    "inicio": 22.25,
+    "fim": 22.436
+  },
+  {
+    "palavra": "pá",
+    "inicio": 22.494,
+    "fim": 22.622
+  },
+  {
+    "palavra": "corta",
+    "inicio": 22.68,
+    "fim": 22.947
+  },
+  {
+    "palavra": "a",
+    "inicio": 22.97,
+    "fim": 22.993
+  },
+  {
+    "palavra": "terra.",
+    "inicio": 23.063,
+    "fim": 23.434
+  },
+  {
+    "palavra": "O",
+    "inicio": 23.678,
+    "fim": 23.748
+  },
+  {
+    "palavra": "torrão",
+    "inicio": 23.829,
+    "fim": 24.061
+  },
+  {
+    "palavra": "cai",
+    "inicio": 24.096,
+    "fim": 24.224
+  },
+  {
+    "palavra": "no",
+    "inicio": 24.259,
+    "fim": 24.317
+  },
+  {
+    "palavra": "carrinho.",
+    "inicio": 24.363,
+    "fim": 25.083
+  },
+  {
+    "palavra": "Cada",
+    "inicio": 26.45,
+    "fim": 26.717
+  },
+  {
+    "palavra": "carrinho",
+    "inicio": 26.752,
+    "fim": 27.042
+  },
+  {
+    "palavra": "leva",
+    "inicio": 27.065,
+    "fim": 27.251
+  },
+  {
+    "palavra": "um",
+    "inicio": 27.274,
+    "fim": 27.321
+  },
+  {
+    "palavra": "pouco.",
+    "inicio": 27.39,
+    "fim": 27.774
+  },
+  {
+    "palavra": "E",
+    "inicio": 28.099,
+    "fim": 28.215
+  },
+  {
+    "palavra": "a",
+    "inicio": 28.308,
+    "fim": 28.331
+  },
+  {
+    "palavra": "vala",
+    "inicio": 28.389,
+    "fim": 28.586
+  },
+  {
+    "palavra": "vai",
+    "inicio": 28.621,
+    "fim": 28.702
+  },
+  {
+    "palavra": "contornando",
+    "inicio": 28.749,
+    "fim": 29.294
+  },
+  {
+    "palavra": "o",
+    "inicio": 29.329,
+    "fim": 29.352
+  },
+  {
+    "palavra": "castelo.",
+    "inicio": 29.399,
+    "fim": 30.305
+  },
+  {
+    "palavra": "Neste",
+    "inicio": 33.05,
+    "fim": 33.305
+  },
+  {
+    "palavra": "castelo,",
+    "inicio": 33.352,
+    "fim": 33.898
+  },
+  {
+    "palavra": "a",
+    "inicio": 33.944,
+    "fim": 33.979
+  },
+  {
+    "palavra": "água",
+    "inicio": 34.025,
+    "fim": 34.281
+  },
+  {
+    "palavra": "ocupa",
+    "inicio": 34.315,
+    "fim": 34.71
+  },
+  {
+    "palavra": "o",
+    "inicio": 34.745,
+    "fim": 34.78
+  },
+  {
+    "palavra": "trecho",
+    "inicio": 34.826,
+    "fim": 35.163
+  },
+  {
+    "palavra": "já",
+    "inicio": 35.221,
+    "fim": 35.291
+  },
+  {
+    "palavra": "escavado.",
+    "inicio": 35.337,
+    "fim": 36.254
+  },
+  {
+    "palavra": "A",
+    "inicio": 37.03,
+    "fim": 37.111
+  },
+  {
+    "palavra": "prancha",
+    "inicio": 37.181,
+    "fim": 37.494
+  },
+  {
+    "palavra": "desce.",
+    "inicio": 37.541,
+    "fim": 37.994
+  },
+  {
+    "palavra": "Pronto,",
+    "inicio": 38.075,
+    "fim": 38.354
+  },
+  {
+    "palavra": "já",
+    "inicio": 38.377,
+    "fim": 38.446
+  },
+  {
+    "palavra": "dá",
+    "inicio": 38.493,
+    "fim": 38.551
+  },
+  {
+    "palavra": "pra",
+    "inicio": 38.586,
+    "fim": 38.679
+  },
+  {
+    "palavra": "passar.",
+    "inicio": 38.713,
+    "fim": 39.398
+  },
+  {
+    "palavra": "Agora",
+    "inicio": 42.3,
+    "fim": 42.613
+  },
+  {
+    "palavra": "olha",
+    "inicio": 42.648,
+    "fim": 42.788
+  },
+  {
+    "palavra": "a",
+    "inicio": 42.834,
+    "fim": 42.88
+  },
+  {
+    "palavra": "mesma",
+    "inicio": 42.915,
+    "fim": 43.113
+  },
+  {
+    "palavra": "estrada.",
+    "inicio": 43.136,
+    "fim": 43.925
+  },
+  {
+    "palavra": "Ouviu?",
+    "inicio": 44.99,
+    "fim": 45.466
+  },
+  {
+    "palavra": "A",
+    "inicio": 45.512,
+    "fim": 45.57
+  },
+  {
+    "palavra": "bandeira",
+    "inicio": 45.64,
+    "fim": 45.954
+  },
+  {
+    "palavra": "ainda",
+    "inicio": 45.988,
+    "fim": 46.151
+  },
+  {
+    "palavra": "tá",
+    "inicio": 46.197,
+    "fim": 46.267
+  },
+  {
+    "palavra": "do",
+    "inicio": 46.314,
+    "fim": 46.383
+  },
+  {
+    "palavra": "outro",
+    "inicio": 46.418,
+    "fim": 46.639
+  },
+  {
+    "palavra": "lado.",
+    "inicio": 46.673,
+    "fim": 47.266
+  },
+  {
+    "palavra": "Ela",
+    "inicio": 48.15,
+    "fim": 48.347
+  },
+  {
+    "palavra": "atravessa.",
+    "inicio": 48.371,
+    "fim": 49.021
+  },
+  {
+    "palavra": "A",
+    "inicio": 49.067,
+    "fim": 49.125
+  },
+  {
+    "palavra": "ponte",
+    "inicio": 49.195,
+    "fim": 49.404
+  },
+  {
+    "palavra": "sobe",
+    "inicio": 49.427,
+    "fim": 49.636
+  },
+  {
+    "palavra": "atrás",
+    "inicio": 49.659,
+    "fim": 49.857
+  },
+  {
+    "palavra": "dela.",
+    "inicio": 49.903,
+    "fim": 50.472
+  },
+  {
+    "palavra": "O",
+    "inicio": 52.55,
+    "fim": 52.631
+  },
+  {
+    "palavra": "fosso",
+    "inicio": 52.747,
+    "fim": 53.061
+  },
+  {
+    "palavra": "deu",
+    "inicio": 53.119,
+    "fim": 53.293
+  },
+  {
+    "palavra": "aos",
+    "inicio": 53.328,
+    "fim": 53.444
+  },
+  {
+    "palavra": "moradores",
+    "inicio": 53.514,
+    "fim": 54.013
+  },
+  {
+    "palavra": "tempo",
+    "inicio": 54.059,
+    "fim": 54.315
+  },
+  {
+    "palavra": "de",
+    "inicio": 54.338,
+    "fim": 54.384
+  },
+  {
+    "palavra": "chegar",
+    "inicio": 54.408,
+    "fim": 54.675
+  },
+  {
+    "palavra": "ao",
+    "inicio": 54.709,
+    "fim": 54.768
+  },
+  {
+    "palavra": "abrigo.",
+    "inicio": 54.814,
+    "fim": 55.267
+  },
+  {
+    "palavra": "Mas",
+    "inicio": 55.511,
+    "fim": 55.685
+  },
+  {
+    "palavra": "e",
+    "inicio": 55.754,
+    "fim": 55.778
+  },
+  {
+    "palavra": "se",
+    "inicio": 55.836,
+    "fim": 55.917
+  },
+  {
+    "palavra": "o",
+    "inicio": 55.975,
+    "fim": 56.021
+  },
+  {
+    "palavra": "cerco",
+    "inicio": 56.068,
+    "fim": 56.405
+  },
+  {
+    "palavra": "durasse",
+    "inicio": 56.439,
+    "fim": 56.788
+  },
+  {
+    "palavra": "semanas?",
+    "inicio": 56.834,
+    "fim": 57.658
+  }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "palavra": "Quando",
+  "inicio": 0,
+  "fim": 0.279
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.302,
+  "fim": 0.325
+ },
+ {
+  "palavra": "sino",
+  "inicio": 0.395,
+  "fim": 0.662
+ },
+ {
+  "palavra": "desse",
+  "inicio": 0.708,
+  "fim": 0.882
+ },
+ {
+  "palavra": "castelo",
+  "inicio": 0.917,
+  "fim": 1.289
+ },
+ {
+  "palavra": "tocar,",
+  "inicio": 1.335,
+  "fim": 1.846
+ },
+ {
+  "palavra": "repara",
+  "inicio": 1.904,
+  "fim": 2.229
+ },
+ {
+  "palavra": "onde",
+  "inicio": 2.264,
+  "fim": 2.403
+ },
+ {
+  "palavra": "está",
+  "inicio": 2.426,
+  "fim": 2.554
+ },
+ {
+  "palavra": "a",
+  "inicio": 2.577,
+  "fim": 2.612
+ },
+ {
+  "palavra": "bandeira",
+  "inicio": 2.659,
+  "fim": 2.961
+ },
+ {
+  "palavra": "vermelha.",
+  "inicio": 2.995,
+  "fim": 3.855
+ }
+]

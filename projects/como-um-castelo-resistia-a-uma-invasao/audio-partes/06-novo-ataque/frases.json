@@ -1,0 +1,20 @@
+[
+ {
+  "n": 1,
+  "texto": "O ataque se repete.",
+  "inicio": 0,
+  "fim": 1.126
+ },
+ {
+  "n": 2,
+  "texto": "A torre para no fosso.",
+  "inicio": 1.207,
+  "fim": 2.31
+ },
+ {
+  "n": 3,
+  "texto": "As escadas ficam curtas, e a ponte sobe.",
+  "inicio": 2.345,
+  "fim": 4.923
+ }
+]

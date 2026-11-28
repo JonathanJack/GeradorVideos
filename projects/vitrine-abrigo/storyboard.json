@@ -1,0 +1,99 @@
+{
+  "versao": 1,
+  "titulo": "Vitrine abrigo",
+  "formato": {
+    "largura": 480,
+    "altura": 856,
+    "fps": 12
+  },
+  "duracao": 4,
+  "qualidade": "basica",
+  "legendas": {
+    "ativo": false
+  },
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama"
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 4,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 1
+          },
+          "etapa": [
+            [
+              0,
+              0.85
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3.2,
+            0,
+            1
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 0,
+              "ate": 4
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -2,
+            0.2,
+            1
+          ],
+          "destino": [
+            -2,
+            0.8,
+            1
+          ],
+          "de": 0,
+          "ate": 4,
+          "taxa": 1,
+          "tamanho": 0.05
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          4,
+          4,
+          13
+        ],
+        "olha": [
+          0,
+          1.6,
+          0
+        ],
+        "fov": 42
+      }
+    }
+  ]
+}

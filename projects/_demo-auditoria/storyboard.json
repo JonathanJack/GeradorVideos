@@ -1,0 +1,60 @@
+{
+  "versao": 1,
+  "titulo": "O que sustenta a casa?",
+  "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+  "duracao": 9,
+  "qualidade": "basica",
+  "audio": "narracao.wav",
+  "palavras": "palavras.json",
+  "legendas": { "ativo": true, "palavrasPorBloco": 2, "corDestaque": "#ffcd56", "posicaoY": 0.78 },
+  "mixagem": {
+    "musica": { "arquivo": "trilha.flac", "db": -23 },
+    "efeitos": [
+      { "arquivo": "../quem-abriu-a-porta/som/madeira-toque.flac", "em": 1.17, "db": -17 },
+      { "arquivo": "../quem-abriu-a-porta/som/lata-toque.flac", "em": 5.77, "db": -18 }
+    ]
+  },
+  "ambiente": { "fundo": "campo", "chao": "terra", "horario": "dia", "decoracao": false },
+  "cenas": [
+    {
+      "inicio": 0, "fim": 4.65, "frases": [1],
+      "objetos": [
+        { "id": "casa", "asset": "casa_obra", "pos": [0, 0, 0], "etapa": [[0, 0.035], [1.62, 0.038], [4.3, 0.12]] },
+        { "id": "vizinha", "asset": "casa_simples", "variante": "verde", "pos": [2, 0, -11], "escala": 0.75 },
+        { "id": "arvore", "asset": "arvore_redonda", "pos": [-7.5, 0, -6] },
+        { "id": "cone", "asset": "cone", "pos": [3.3, 0, 4.6] },
+        { "id": "pilha", "asset": "pilha_tijolos", "pos": [-4.3, 0, 4.9], "giro": 30 }
+      ],
+      "personagens": [
+        { "id": "obra", "preset": "construtor", "pos": [-1.9, 0, 2.7], "giro": 148, "overrides": { "held": { "R": "shovel" } },
+          "acoes": [{ "clip": "dig", "de": 0, "ate": 3.25 }, { "clip": "point", "de": 3.25, "ate": 4.65, "params": { "dir": "down" } }] }
+      ],
+      "fluxos": [
+        { "material": "terra", "origem": [-1.5, 0.2, 2.3], "destino": [-2.9, 0.12, 2.5], "taxa": 19, "de": 0.82, "ate": 1.72 },
+        { "material": "concreto", "origem": [1.8, 1.4, 1.3], "destino": [1.8, 0.15, 1.3], "taxa": 24, "de": 1.64, "ate": 4.06 }
+      ],
+      "camera": { "tipo": "enquadrar", "alvo": "casa", "plano": "geral", "angulo": -18, "elevacao": 26, "fov": 45, "movimento": "revelar", "aproxima": 1.06, "olhaDesloca": [0.12, -0.62, 0], "janela": [0.36, 4.44] },
+      "textos": [{ "estilo": "titulo", "texto": "O que sustenta a casa?", "de": 0, "ate": 2.1 }]
+    },
+    {
+      "inicio": 4.65, "fim": 9, "frases": [2],
+      "transicao": { "tipo": "dissolver", "duracao": 0.34 },
+      "objetos": [
+        { "id": "casa", "asset": "casa_obra", "pos": [0, 0, 0], "etapa": [[4.65, 0.12], [5.02, 0.12], [7.1, 0.25], [9, 0.25]] },
+        { "id": "vizinha", "asset": "casa_simples", "variante": "verde", "pos": [2, 0, -11], "escala": 0.75 },
+        { "id": "arvore", "asset": "arvore_redonda", "pos": [-7.5, 0, -6] },
+        { "id": "cone", "asset": "cone", "pos": [3.3, 0, 4.6] },
+        { "id": "pilha", "asset": "pilha_tijolos", "pos": [-4.3, 0, 4.9], "giro": 30 }
+      ],
+      "personagens": [
+        { "id": "obra", "preset": "construtor", "pos": [-1.9, 0, 2.7], "giro": 148, "overrides": { "held": { "R": "shovel" } },
+          "acoes": [{ "clip": "point", "de": 4.65, "ate": 8.15, "params": { "dir": "up" } }, { "clip": "nod", "de": 8.15, "ate": 9 }] }
+      ],
+      "fluxos": [
+        { "material": "poeira", "origem": [2.0, 0.18, 2.15], "destino": [2.72, 0.51, 2.09], "taxa": 14, "tamanho": 0.22, "de": 5.12, "ate": 6.64, "dispersao": 0.3 }
+      ],
+      "camera": { "tipo": "enquadrar", "alvo": "casa", "plano": "geral", "angulo": 20, "elevacao": 14, "fov": 42, "movimento": "afastar", "aproxima": 1.1, "olhaDesloca": [-0.42, -0.35, 0], "janela": [4.75, 8.6] },
+      "textos": [{ "estilo": "pergunta", "texto": "Qual etapa você já viu de perto?", "de": 7.28, "ate": 9 }]
+    }
+  ]
+}

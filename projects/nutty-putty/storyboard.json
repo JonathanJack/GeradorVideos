@@ -1,0 +1,1095 @@
+{
+  "versao": 1,
+  "motor": "stickman",
+  "titulo": "Nutty Putty: a exploração sem volta",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "duracao": 315.3666666666667,
+  "legendas": {
+    "ativo": true,
+    "palavrasPorBloco": 4
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 13.9,
+      "cenario": "entrada",
+      "textos": [
+        {
+          "texto": "UMA EXPLORAÇÃO SEM VOLTA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        1,
+        2
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 0,
+              "ate": 13.9,
+              "destino": [
+                0.48,
+                0.65
+              ]
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 0,
+              "ate": 13.9
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 13.9,
+      "fim": 26.166666666666668,
+      "cenario": "casa",
+      "textos": [
+        {
+          "texto": "NOVEMBRO DE 2009",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        3,
+        4
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 13.9,
+              "ate": 26.166666666666668
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 13.9,
+              "ate": 26.166666666666668
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 26.166666666666668,
+      "fim": 40,
+      "cenario": "campo",
+      "textos": [
+        {
+          "texto": "O PASSEIO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        5,
+        6
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 26.166666666666668,
+              "ate": 40,
+              "destino": [
+                0.48,
+                0.65
+              ]
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 26.166666666666668,
+              "ate": 40
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 40,
+      "fim": 54,
+      "cenario": "entrada",
+      "textos": [
+        {
+          "texto": "NUTTY PUTTY",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        7,
+        8
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 40,
+              "ate": 54,
+              "destino": [
+                0.48,
+                0.65
+              ]
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 40,
+              "ate": 54
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 54,
+      "fim": 68.43333333333334,
+      "cenario": "tunel",
+      "textos": [
+        {
+          "texto": "LABIRINTO SUBTERRÂNEO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        9,
+        10
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.25,
+            0.53
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 54,
+              "ate": 68.43333333333334,
+              "destino": [
+                0.52,
+                0.56
+              ]
+            }
+          ],
+          "rotacao": 1.25
+        }
+      ]
+    },
+    {
+      "inicio": 68.43333333333334,
+      "fim": 82.63333333333334,
+      "cenario": "tunel",
+      "textos": [
+        {
+          "texto": "A PASSAGEM ERRADA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        11,
+        12
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.25,
+            0.53
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 68.43333333333334,
+              "ate": 82.63333333333334,
+              "destino": [
+                0.52,
+                0.56
+              ]
+            }
+          ],
+          "rotacao": 1.25
+        }
+      ]
+    },
+    {
+      "inicio": 82.63333333333334,
+      "fim": 93.63333333333334,
+      "cenario": "preso",
+      "textos": [
+        {
+          "texto": "PRESO DE CABEÇA PARA BAIXO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        13,
+        14
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.57,
+            0.45
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.52,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 82.63333333333334,
+              "ate": 93.63333333333334
+            }
+          ],
+          "rotacao": 2.7,
+          "expressao": "sad"
+        }
+      ]
+    },
+    {
+      "inicio": 93.63333333333334,
+      "fim": 105.7,
+      "cenario": "preso",
+      "textos": [
+        {
+          "texto": "SEM ESPAÇO PARA GIRAR",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        15,
+        16
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.57,
+            0.45
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.52,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 93.63333333333334,
+              "ate": 105.7
+            }
+          ],
+          "rotacao": 2.7,
+          "expressao": "sad"
+        }
+      ]
+    },
+    {
+      "inicio": 105.7,
+      "fim": 120.63333333333334,
+      "cenario": "tunel",
+      "textos": [
+        {
+          "texto": "O IRMÃO TENTA AJUDAR",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        17,
+        18
+      ],
+      "personagens": [
+        {
+          "id": "josh",
+          "pos": [
+            0.25,
+            0.53
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "walk",
+              "de": 105.7,
+              "ate": 120.63333333333334,
+              "destino": [
+                0.52,
+                0.56
+              ]
+            }
+          ],
+          "rotacao": 1.25
+        }
+      ]
+    },
+    {
+      "inicio": 120.63333333333334,
+      "fim": 134.46666666666667,
+      "cenario": "entrada",
+      "textos": [
+        {
+          "texto": "O PEDIDO DE SOCORRO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        19,
+        20
+      ],
+      "personagens": [
+        {
+          "id": "equipe",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 120.63333333333334,
+              "ate": 134.46666666666667
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 120.63333333333334,
+              "ate": 134.46666666666667
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 134.46666666666667,
+      "fim": 147.96666666666667,
+      "cenario": "resgate",
+      "textos": [
+        {
+          "texto": "O RESGATE COMEÇA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        21,
+        22
+      ],
+      "personagens": [
+        {
+          "id": "socorrista",
+          "pos": [
+            0.31,
+            0.6
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 134.46666666666667,
+              "ate": 147.96666666666667
+            }
+          ]
+        },
+        {
+          "id": "socorrista2",
+          "pos": [
+            0.49,
+            0.58
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.58,
+          "acoes": [
+            {
+              "clip": "sit",
+              "de": 134.46666666666667,
+              "ate": 147.96666666666667
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 147.96666666666667,
+      "fim": 162.86666666666667,
+      "cenario": "mapa",
+      "textos": [
+        {
+          "texto": "CERCA DE 46 METROS ABAIXO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        23,
+        24
+      ],
+      "personagens": []
+    },
+    {
+      "inicio": 162.86666666666667,
+      "fim": 177.93333333333334,
+      "cenario": "preso",
+      "textos": [
+        {
+          "texto": "O TEMPO ERA DECISIVO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        25,
+        26
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.57,
+            0.45
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.52,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 162.86666666666667,
+              "ate": 177.93333333333334
+            }
+          ],
+          "rotacao": 2.7,
+          "expressao": "sad"
+        }
+      ]
+    },
+    {
+      "inicio": 177.93333333333334,
+      "fim": 191.73333333333332,
+      "cenario": "resgate",
+      "textos": [
+        {
+          "texto": "UM SISTEMA DE CORDAS",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        27,
+        28
+      ],
+      "personagens": [
+        {
+          "id": "socorrista",
+          "pos": [
+            0.31,
+            0.6
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 177.93333333333334,
+              "ate": 191.73333333333332
+            }
+          ]
+        },
+        {
+          "id": "socorrista2",
+          "pos": [
+            0.49,
+            0.58
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.58,
+          "acoes": [
+            {
+              "clip": "sit",
+              "de": 177.93333333333334,
+              "ate": 191.73333333333332
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 191.73333333333332,
+      "fim": 205.33333333333334,
+      "cenario": "resgate",
+      "textos": [
+        {
+          "texto": "UM MOMENTO DE ESPERANÇA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        29,
+        30
+      ],
+      "personagens": [
+        {
+          "id": "socorrista",
+          "pos": [
+            0.31,
+            0.6
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 191.73333333333332,
+              "ate": 205.33333333333334
+            }
+          ]
+        },
+        {
+          "id": "socorrista2",
+          "pos": [
+            0.49,
+            0.58
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.58,
+          "acoes": [
+            {
+              "clip": "sit",
+              "de": 191.73333333333332,
+              "ate": 205.33333333333334
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 205.33333333333334,
+      "fim": 219.4,
+      "cenario": "preso",
+      "textos": [
+        {
+          "texto": "A TENTATIVA FALHA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.1
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        31,
+        32
+      ],
+      "personagens": [
+        {
+          "id": "john",
+          "pos": [
+            0.57,
+            0.45
+          ],
+          "roupa": "#d9a34b",
+          "cor": "#18232b",
+          "chapeu": "#d9a34b",
+          "escala": 0.52,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 205.33333333333334,
+              "ate": 219.4
+            }
+          ],
+          "rotacao": 2.7,
+          "expressao": "sad"
+        }
+      ]
+    },
+    {
+      "inicio": 219.4,
+      "fim": 235.16666666666666,
+      "cenario": "entrada",
+      "textos": [
+        {
+          "texto": "MAIS DE UM DIA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        33,
+        34
+      ],
+      "personagens": [
+        {
+          "id": "equipe",
+          "pos": [
+            0.2,
+            0.65
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 219.4,
+              "ate": 235.16666666666666
+            }
+          ]
+        },
+        {
+          "id": "josh",
+          "pos": [
+            0.67,
+            0.65
+          ],
+          "roupa": "#5a9db7",
+          "cor": "#18232b",
+          "chapeu": "#5a9db7",
+          "escala": 0.83,
+          "acoes": [
+            {
+              "clip": "idle",
+              "de": 219.4,
+              "ate": 235.16666666666666
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 235.16666666666666,
+      "fim": 250.5,
+      "cenario": "preso",
+      "textos": [
+        {
+          "texto": "O DESFECHO",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        35,
+        36
+      ],
+      "personagens": []
+    },
+    {
+      "inicio": 250.5,
+      "fim": 265.53333333333336,
+      "cenario": "resgate",
+      "textos": [
+        {
+          "texto": "RECUPERAR O CORPO?",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        37,
+        38
+      ],
+      "personagens": [
+        {
+          "id": "socorrista",
+          "pos": [
+            0.31,
+            0.6
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.64,
+          "acoes": [
+            {
+              "clip": "gesture",
+              "de": 250.5,
+              "ate": 265.53333333333336
+            }
+          ]
+        },
+        {
+          "id": "socorrista2",
+          "pos": [
+            0.49,
+            0.58
+          ],
+          "roupa": "#e46d47",
+          "cor": "#18232b",
+          "chapeu": "#e46d47",
+          "escala": 0.58,
+          "acoes": [
+            {
+              "clip": "sit",
+              "de": 250.5,
+              "ate": 265.53333333333336
+            }
+          ],
+          "direcao": -1
+        }
+      ]
+    },
+    {
+      "inicio": 265.53333333333336,
+      "fim": 280.8333333333333,
+      "cenario": "selada",
+      "textos": [
+        {
+          "texto": "A CAVERNA FOI FECHADA",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        39,
+        40
+      ],
+      "personagens": []
+    },
+    {
+      "inicio": 280.8333333333333,
+      "fim": 297.73333333333335,
+      "cenario": "mapa",
+      "textos": [
+        {
+          "texto": "O QUE APRENDEMOS",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        41,
+        42
+      ],
+      "personagens": []
+    },
+    {
+      "inicio": 297.73333333333335,
+      "fim": 315.3666666666667,
+      "cenario": "selada",
+      "textos": [
+        {
+          "texto": "EM MEMÓRIA DE JOHN JONES",
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "zoomFinal": 1.035
+      },
+      "transicao": {
+        "tipo": "fade",
+        "duracao": 0.23
+      },
+      "frases": [
+        43,
+        44
+      ],
+      "personagens": []
+    }
+  ],
+  "audio": "narracao.mp3",
+  "palavras": "palavras.json"
+}

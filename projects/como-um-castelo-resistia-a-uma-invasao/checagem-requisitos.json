@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "duracao60": true,
+    "formato": true,
+    "vozExata": true,
+    "legendasDesativadas": true,
+    "somenteTitulosSolicitados": true,
+    "semTextoEmElementos": true,
+    "cenasContinuas": true,
+    "semAnimPos": true,
+    "ganchoExato": true,
+    "finalExato": true,
+    "temposValidos": true
+  },
+  "cenas": 16,
+  "palavras": 153,
+  "fimDaFala": 59.601,
+  "verificadoEm": "2026-11-18T04:19:42.084Z"
+}

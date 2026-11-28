@@ -1,0 +1,612 @@
+[
+ {
+  "palavra": "Hoje",
+  "inicio": 0,
+  "fim": 0.453
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.534,
+  "fim": 0.592
+ },
+ {
+  "palavra": "gente",
+  "inicio": 0.65,
+  "fim": 0.859
+ },
+ {
+  "palavra": "vai",
+  "inicio": 0.906,
+  "fim": 0.998
+ },
+ {
+  "palavra": "construir",
+  "inicio": 1.045,
+  "fim": 1.393
+ },
+ {
+  "palavra": "um",
+  "inicio": 1.44,
+  "fim": 1.486
+ },
+ {
+  "palavra": "foguete!",
+  "inicio": 1.556,
+  "fim": 2.229
+ },
+ {
+  "palavra": "E",
+  "inicio": 2.508,
+  "fim": 2.624
+ },
+ {
+  "palavra": "eu",
+  "inicio": 2.659,
+  "fim": 2.74
+ },
+ {
+  "palavra": "juro...",
+  "inicio": 2.81,
+  "fim": 3.367
+ },
+ {
+  "palavra": "essa",
+  "inicio": 3.483,
+  "fim": 3.68
+ },
+ {
+  "palavra": "coisa",
+  "inicio": 3.727,
+  "fim": 3.924
+ },
+ {
+  "palavra": "vai",
+  "inicio": 3.959,
+  "fim": 4.04
+ },
+ {
+  "palavra": "voar!",
+  "inicio": 4.075,
+  "fim": 4.563
+ },
+ {
+  "palavra": "Primeiro",
+  "inicio": 5.074,
+  "fim": 5.457
+ },
+ {
+  "palavra": "problema:",
+  "inicio": 5.492,
+  "fim": 6.049
+ },
+ {
+  "palavra": "nosso",
+  "inicio": 6.165,
+  "fim": 6.478
+ },
+ {
+  "palavra": "foguete",
+  "inicio": 6.536,
+  "fim": 7.082
+ },
+ {
+  "palavra": "é",
+  "inicio": 7.152,
+  "fim": 7.198
+ },
+ {
+  "palavra": "mais",
+  "inicio": 7.291,
+  "fim": 7.581
+ },
+ {
+  "palavra": "mole",
+  "inicio": 7.651,
+  "fim": 7.964
+ },
+ {
+  "palavra": "que",
+  "inicio": 7.999,
+  "fim": 8.081
+ },
+ {
+  "palavra": "macarrão!",
+  "inicio": 8.127,
+  "fim": 8.87
+ },
+ {
+  "palavra": "Ha!",
+  "inicio": 9.021,
+  "fim": 9.404
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 9.729,
+  "fim": 10.019
+ },
+ {
+  "palavra": "isso",
+  "inicio": 10.17,
+  "fim": 10.368
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.403,
+  "fim": 10.426
+ },
+ {
+  "palavra": "gente",
+  "inicio": 10.461,
+  "fim": 10.693
+ },
+ {
+  "palavra": "resolve!",
+  "inicio": 10.751,
+  "fim": 11.366
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 11.575,
+  "fim": 12.156
+ },
+ {
+  "palavra": "o",
+  "inicio": 12.249,
+  "fim": 12.341
+ },
+ {
+  "palavra": "ar",
+  "inicio": 12.399,
+  "fim": 12.527
+ },
+ {
+  "palavra": "resolveu",
+  "inicio": 12.585,
+  "fim": 12.968
+ },
+ {
+  "palavra": "atrapalhar!",
+  "inicio": 12.992,
+  "fim": 13.735
+ },
+ {
+  "palavra": "Olha",
+  "inicio": 13.909,
+  "fim": 14.234
+ },
+ {
+  "palavra": "isso!",
+  "inicio": 14.303,
+  "fim": 14.791
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 15,
+  "fim": 15.302
+ },
+ {
+  "palavra": "que",
+  "inicio": 15.325,
+  "fim": 15.395
+ },
+ {
+  "palavra": "ele",
+  "inicio": 15.418,
+  "fim": 15.499
+ },
+ {
+  "palavra": "tá",
+  "inicio": 15.534,
+  "fim": 15.604
+ },
+ {
+  "palavra": "brigando",
+  "inicio": 15.65,
+  "fim": 15.987
+ },
+ {
+  "palavra": "com",
+  "inicio": 16.022,
+  "fim": 16.126
+ },
+ {
+  "palavra": "o",
+  "inicio": 16.161,
+  "fim": 16.184
+ },
+ {
+  "palavra": "vento!",
+  "inicio": 16.266,
+  "fim": 16.777
+ },
+ {
+  "palavra": "Opa!",
+  "inicio": 16.823,
+  "fim": 17.311
+ },
+ {
+  "palavra": "O",
+  "inicio": 17.345,
+  "fim": 17.415
+ },
+ {
+  "palavra": "foguete",
+  "inicio": 17.496,
+  "fim": 17.822
+ },
+ {
+  "palavra": "tá",
+  "inicio": 17.856,
+  "fim": 17.926
+ },
+ {
+  "palavra": "dançando!",
+  "inicio": 17.996,
+  "fim": 18.565
+ },
+ {
+  "palavra": "Hahaha!",
+  "inicio": 18.611,
+  "fim": 19.296
+ },
+ {
+  "palavra": "Calma,",
+  "inicio": 19.47,
+  "fim": 19.795
+ },
+ {
+  "palavra": "campeão!",
+  "inicio": 19.818,
+  "fim": 20.248
+ },
+ {
+  "palavra": "A",
+  "inicio": 20.283,
+  "fim": 20.329
+ },
+ {
+  "palavra": "gente",
+  "inicio": 20.399,
+  "fim": 20.596
+ },
+ {
+  "palavra": "quer",
+  "inicio": 20.631,
+  "fim": 20.736
+ },
+ {
+  "palavra": "voar,",
+  "inicio": 20.782,
+  "fim": 21.049
+ },
+ {
+  "palavra": "não",
+  "inicio": 21.072,
+  "fim": 21.165
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 21.212,
+  "fim": 21.444
+ },
+ {
+  "palavra": "pirueta!",
+  "inicio": 21.479,
+  "fim": 22.129
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 22.245,
+  "fim": 22.651
+ },
+ {
+  "palavra": "sim!",
+  "inicio": 22.709,
+  "fim": 23
+ },
+ {
+  "palavra": "Quer",
+  "inicio": 23.034,
+  "fim": 23.162
+ },
+ {
+  "palavra": "dizer...",
+  "inicio": 23.197,
+  "fim": 23.522
+ },
+ {
+  "palavra": "quase!",
+  "inicio": 23.766,
+  "fim": 24.277
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 24.323,
+  "fim": 24.474
+ },
+ {
+  "palavra": "finalmente",
+  "inicio": 24.509,
+  "fim": 24.857
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 24.892,
+  "fim": 25.171
+ },
+ {
+  "palavra": "manter",
+  "inicio": 25.217,
+  "fim": 25.461
+ },
+ {
+  "palavra": "a",
+  "inicio": 25.507,
+  "fim": 25.531
+ },
+ {
+  "palavra": "direção!",
+  "inicio": 25.565,
+  "fim": 26.018
+ },
+ {
+  "palavra": "Chegou",
+  "inicio": 26.041,
+  "fim": 26.285
+ },
+ {
+  "palavra": "a",
+  "inicio": 26.332,
+  "fim": 26.366
+ },
+ {
+  "palavra": "hora!",
+  "inicio": 26.413,
+  "fim": 26.819
+ },
+ {
+  "palavra": "Três,",
+  "inicio": 27.028,
+  "fim": 27.481
+ },
+ {
+  "palavra": "dois,",
+  "inicio": 27.527,
+  "fim": 28.027
+ },
+ {
+  "palavra": "um...",
+  "inicio": 28.143,
+  "fim": 28.596
+ },
+ {
+  "palavra": "o",
+  "inicio": 28.654,
+  "fim": 28.723
+ },
+ {
+  "palavra": "quê?!",
+  "inicio": 28.793,
+  "fim": 29.153
+ },
+ {
+  "palavra": "Só",
+  "inicio": 29.327,
+  "fim": 29.594
+ },
+ {
+  "palavra": "isso?!",
+  "inicio": 29.652,
+  "fim": 30.047
+ },
+ {
+  "palavra": "Hahaha!",
+  "inicio": 30.105,
+  "fim": 31.126
+ },
+ {
+  "palavra": "Não,",
+  "inicio": 31.568,
+  "fim": 31.765
+ },
+ {
+  "palavra": "não,",
+  "inicio": 31.788,
+  "fim": 31.927
+ },
+ {
+  "palavra": "não!",
+  "inicio": 31.951,
+  "fim": 32.125
+ },
+ {
+  "palavra": "A",
+  "inicio": 32.16,
+  "fim": 32.194
+ },
+ {
+  "palavra": "gente",
+  "inicio": 32.264,
+  "fim": 32.427
+ },
+ {
+  "palavra": "consegue",
+  "inicio": 32.462,
+  "fim": 32.775
+ },
+ {
+  "palavra": "mais!",
+  "inicio": 32.821,
+  "fim": 33.088
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 33.112,
+  "fim": 33.355
+ },
+ {
+  "palavra": "tá",
+  "inicio": 33.39,
+  "fim": 33.46
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 33.506,
+  "fim": 33.715
+ },
+ {
+  "palavra": "pronto!",
+  "inicio": 33.773,
+  "fim": 34.319
+ },
+ {
+  "palavra": "Eu",
+  "inicio": 34.354,
+  "fim": 34.458
+ },
+ {
+  "palavra": "tô",
+  "inicio": 34.505,
+  "fim": 34.575
+ },
+ {
+  "palavra": "até",
+  "inicio": 34.633,
+  "fim": 34.795
+ },
+ {
+  "palavra": "nervoso!",
+  "inicio": 34.853,
+  "fim": 35.631
+ },
+ {
+  "palavra": "Vamos!",
+  "inicio": 35.956,
+  "fim": 36.455
+ },
+ {
+  "palavra": "Três!",
+  "inicio": 36.513,
+  "fim": 37.245
+ },
+ {
+  "palavra": "Dois!",
+  "inicio": 37.57,
+  "fim": 38.29
+ },
+ {
+  "palavra": "Um!",
+  "inicio": 38.441,
+  "fim": 38.905
+ },
+ {
+  "palavra": "Vai!",
+  "inicio": 38.998,
+  "fim": 39.544
+ },
+ {
+  "palavra": "Olha",
+  "inicio": 39.787,
+  "fim": 40.066
+ },
+ {
+  "palavra": "isso!",
+  "inicio": 40.124,
+  "fim": 40.565
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 40.681,
+  "fim": 40.902
+ },
+ {
+  "palavra": "voou!",
+  "inicio": 40.948,
+  "fim": 41.517
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 41.691,
+  "fim": 41.9
+ },
+ {
+  "palavra": "voou",
+  "inicio": 41.935,
+  "fim": 42.167
+ },
+ {
+  "palavra": "de",
+  "inicio": 42.237,
+  "fim": 42.318
+ },
+ {
+  "palavra": "verdade!",
+  "inicio": 42.376,
+  "fim": 42.957
+ },
+ {
+  "palavra": "Conseguimos!",
+  "inicio": 43.027,
+  "fim": 43.979
+ },
+ {
+  "palavra": "Depois",
+  "inicio": 44.095,
+  "fim": 44.443
+ },
+ {
+  "palavra": "de",
+  "inicio": 44.466,
+  "fim": 44.524
+ },
+ {
+  "palavra": "tanto",
+  "inicio": 44.594,
+  "fim": 44.907
+ },
+ {
+  "palavra": "erro...",
+  "inicio": 45.023,
+  "fim": 45.604
+ },
+ {
+  "palavra": "nosso",
+  "inicio": 45.755,
+  "fim": 45.999
+ },
+ {
+  "palavra": "foguete",
+  "inicio": 46.057,
+  "fim": 46.602
+ },
+ {
+  "palavra": "finalmente",
+  "inicio": 46.684,
+  "fim": 47.218
+ },
+ {
+  "palavra": "voou!",
+  "inicio": 47.264,
+  "fim": 47.798
+ },
+ {
+  "palavra": "Hahaha!",
+  "inicio": 48.123,
+  "fim": 49.133
+ },
+ {
+  "palavra": "Isso",
+  "inicio": 49.412,
+  "fim": 49.656
+ },
+ {
+  "palavra": "foi",
+  "inicio": 49.714,
+  "fim": 49.83
+ },
+ {
+  "palavra": "incrível!",
+  "inicio": 49.853,
+  "fim": 50.759
+ }
+]

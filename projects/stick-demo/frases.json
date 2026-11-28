@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "texto": "Um viajante atravessava a floresta.",
+  "inicio": 0,
+  "fim": 2.392
+ },
+ {
+  "n": 2,
+  "texto": "No caminho encontrou um guia e uma caixa misteriosa.",
+  "inicio": 2.566,
+  "fim": 6.536
+ },
+ {
+  "n": 3,
+  "texto": "Ele correu até a cidade.",
+  "inicio": 6.687,
+  "fim": 8.139
+ },
+ {
+  "n": 4,
+  "texto": "O que havia na caixa?",
+  "inicio": 8.255,
+  "fim": 9.706
+ }
+]

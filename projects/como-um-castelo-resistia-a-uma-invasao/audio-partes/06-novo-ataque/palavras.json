@@ -1,0 +1,87 @@
+[
+ {
+  "palavra": "O",
+  "inicio": 0,
+  "fim": 0.104
+ },
+ {
+  "palavra": "ataque",
+  "inicio": 0.174,
+  "fim": 0.453
+ },
+ {
+  "palavra": "se",
+  "inicio": 0.476,
+  "fim": 0.569
+ },
+ {
+  "palavra": "repete.",
+  "inicio": 0.592,
+  "fim": 1.126
+ },
+ {
+  "palavra": "A",
+  "inicio": 1.207,
+  "fim": 1.277
+ },
+ {
+  "palavra": "torre",
+  "inicio": 1.37,
+  "fim": 1.567
+ },
+ {
+  "palavra": "para",
+  "inicio": 1.614,
+  "fim": 1.776
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.823,
+  "fim": 1.892
+ },
+ {
+  "palavra": "fosso.",
+  "inicio": 1.962,
+  "fim": 2.31
+ },
+ {
+  "palavra": "As",
+  "inicio": 2.345,
+  "fim": 2.461
+ },
+ {
+  "palavra": "escadas",
+  "inicio": 2.508,
+  "fim": 2.868
+ },
+ {
+  "palavra": "ficam",
+  "inicio": 2.914,
+  "fim": 3.123
+ },
+ {
+  "palavra": "curtas,",
+  "inicio": 3.181,
+  "fim": 3.599
+ },
+ {
+  "palavra": "e",
+  "inicio": 3.622,
+  "fim": 3.657
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.704,
+  "fim": 3.727
+ },
+ {
+  "palavra": "ponte",
+  "inicio": 3.796,
+  "fim": 4.11
+ },
+ {
+  "palavra": "sobe.",
+  "inicio": 4.18,
+  "fim": 4.923
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "texto": "Hoje a gente vai construir um foguete!",
+  "inicio": 0,
+  "fim": 2.229
+ },
+ {
+  "n": 2,
+  "texto": "E eu juro...",
+  "inicio": 2.508,
+  "fim": 3.367
+ },
+ {
+  "n": 3,
+  "texto": "essa coisa vai voar!",
+  "inicio": 3.483,
+  "fim": 4.563
+ },
+ {
+  "n": 4,
+  "texto": "Primeiro problema: nosso foguete é mais mole que macarrão!",
+  "inicio": 5.074,
+  "fim": 8.87
+ },
+ {
+  "n": 5,
+  "texto": "Ha!",
+  "inicio": 9.021,
+  "fim": 9.404
+ },
+ {
+  "n": 6,
+  "texto": "Mas isso a gente resolve!",
+  "inicio": 9.729,
+  "fim": 11.366
+ },
+ {
+  "n": 7,
+  "texto": "Agora o ar resolveu atrapalhar!",
+  "inicio": 11.575,
+  "fim": 13.735
+ },
+ {
+  "n": 8,
+  "texto": "Olha isso!",
+  "inicio": 13.909,
+  "fim": 14.791
+ },
+ {
+  "n": 9,
+  "texto": "Parece que ele tá brigando com o vento!",
+  "inicio": 15,
+  "fim": 16.777
+ },
+ {
+  "n": 10,
+  "texto": "Opa!",
+  "inicio": 16.823,
+  "fim": 17.311
+ },
+ {
+  "n": 11,
+  "texto": "O foguete tá dançando!",
+  "inicio": 17.345,
+  "fim": 18.565
+ },
+ {
+  "n": 12,
+  "texto": "Hahaha!",
+  "inicio": 18.611,
+  "fim": 19.296
+ },
+ {
+  "n": 13,
+  "texto": "Calma, campeão!",
+  "inicio": 19.47,
+  "fim": 20.248
+ },
+ {
+  "n": 14,
+  "texto": "A gente quer voar, não fazer pirueta!",
+  "inicio": 20.283,
+  "fim": 22.129
+ },
+ {
+  "n": 15,
+  "texto": "Agora sim!",
+  "inicio": 22.245,
+  "fim": 23
+ },
+ {
+  "n": 16,
+  "texto": "Quer dizer...",
+  "inicio": 23.034,
+  "fim": 23.522
+ },
+ {
+  "n": 17,
+  "texto": "quase!",
+  "inicio": 23.766,
+  "fim": 24.277
+ },
+ {
+  "n": 18,
+  "texto": "Ele finalmente consegue manter a direção!",
+  "inicio": 24.323,
+  "fim": 26.018
+ },
+ {
+  "n": 19,
+  "texto": "Chegou a hora!",
+  "inicio": 26.041,
+  "fim": 26.819
+ },
+ {
+  "n": 20,
+  "texto": "Três, dois, um...",
+  "inicio": 27.028,
+  "fim": 28.596
+ },
+ {
+  "n": 21,
+  "texto": "o quê?!",
+  "inicio": 28.654,
+  "fim": 29.153
+ },
+ {
+  "n": 22,
+  "texto": "Só isso?!",
+  "inicio": 29.327,
+  "fim": 30.047
+ },
+ {
+  "n": 23,
+  "texto": "Hahaha!",
+  "inicio": 30.105,
+  "fim": 31.126
+ },
+ {
+  "n": 24,
+  "texto": "Não, não, não!",
+  "inicio": 31.568,
+  "fim": 32.125
+ },
+ {
+  "n": 25,
+  "texto": "A gente consegue mais!",
+  "inicio": 32.16,
+  "fim": 33.088
+ },
+ {
+  "n": 26,
+  "texto": "Agora tá tudo pronto!",
+  "inicio": 33.112,
+  "fim": 34.319
+ },
+ {
+  "n": 27,
+  "texto": "Eu tô até nervoso!",
+  "inicio": 34.354,
+  "fim": 35.631
+ },
+ {
+  "n": 28,
+  "texto": "Vamos!",
+  "inicio": 35.956,
+  "fim": 36.455
+ },
+ {
+  "n": 29,
+  "texto": "Três!",
+  "inicio": 36.513,
+  "fim": 37.245
+ },
+ {
+  "n": 30,
+  "texto": "Dois!",
+  "inicio": 37.57,
+  "fim": 38.29
+ },
+ {
+  "n": 31,
+  "texto": "Um!",
+  "inicio": 38.441,
+  "fim": 38.905
+ },
+ {
+  "n": 32,
+  "texto": "Vai!",
+  "inicio": 38.998,
+  "fim": 39.544
+ },
+ {
+  "n": 33,
+  "texto": "Olha isso!",
+  "inicio": 39.787,
+  "fim": 40.565
+ },
+ {
+  "n": 34,
+  "texto": "Ele voou!",
+  "inicio": 40.681,
+  "fim": 41.517
+ },
+ {
+  "n": 35,
+  "texto": "Ele voou de verdade!",
+  "inicio": 41.691,
+  "fim": 42.957
+ },
+ {
+  "n": 36,
+  "texto": "Conseguimos!",
+  "inicio": 43.027,
+  "fim": 43.979
+ },
+ {
+  "n": 37,
+  "texto": "Depois de tanto erro...",
+  "inicio": 44.095,
+  "fim": 45.604
+ },
+ {
+  "n": 38,
+  "texto": "nosso foguete finalmente voou!",
+  "inicio": 45.755,
+  "fim": 47.798
+ },
+ {
+  "n": 39,
+  "texto": "Hahaha!",
+  "inicio": 48.123,
+  "fim": 49.133
+ },
+ {
+  "n": 40,
+  "texto": "Isso foi incrível!",
+  "inicio": 49.412,
+  "fim": 50.759
+ }
+]

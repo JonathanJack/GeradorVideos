@@ -1,0 +1,47 @@
+[
+ {
+  "palavra": "Neste",
+  "inicio": 0,
+  "fim": 0.255
+ },
+ {
+  "palavra": "castelo,",
+  "inicio": 0.302,
+  "fim": 0.848
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.894,
+  "fim": 0.929
+ },
+ {
+  "palavra": "água",
+  "inicio": 0.975,
+  "fim": 1.231
+ },
+ {
+  "palavra": "ocupa",
+  "inicio": 1.265,
+  "fim": 1.66
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.695,
+  "fim": 1.73
+ },
+ {
+  "palavra": "trecho",
+  "inicio": 1.776,
+  "fim": 2.113
+ },
+ {
+  "palavra": "já",
+  "inicio": 2.171,
+  "fim": 2.241
+ },
+ {
+  "palavra": "escavado.",
+  "inicio": 2.287,
+  "fim": 3.204
+ }
+]

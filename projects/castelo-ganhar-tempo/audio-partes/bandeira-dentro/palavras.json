@@ -1,0 +1,32 @@
+[
+ {
+  "palavra": "A",
+  "inicio": 0,
+  "fim": 0.093
+ },
+ {
+  "palavra": "bandeira",
+  "inicio": 0.174,
+  "fim": 0.522
+ },
+ {
+  "palavra": "já",
+  "inicio": 0.557,
+  "fim": 0.639
+ },
+ {
+  "palavra": "passou",
+  "inicio": 0.673,
+  "fim": 0.94
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 0.987,
+  "fim": 1.149
+ },
+ {
+  "palavra": "portão.",
+  "inicio": 1.196,
+  "fim": 1.997
+ }
+]

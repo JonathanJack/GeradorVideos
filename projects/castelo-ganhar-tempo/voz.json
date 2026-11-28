@@ -1,0 +1,105 @@
+{
+  "provedor": "elevenlabs",
+  "voz": "wTABSOIKENuRDeLiHYDF",
+  "idioma": "pt-BR",
+  "modelo": "eleven_multilingual_v2",
+  "audio": "narracao.wav",
+  "duracao": 60,
+  "fimDaFala": 57.658,
+  "palavras": 118,
+  "frases": 21,
+  "coberturaTempos": 1,
+  "blocos": [
+    {
+      "id": "gancho",
+      "inicio": 0.22,
+      "fimDaFala": 4.075,
+      "duracaoOriginal": 3.85,
+      "fator": 1
+    },
+    {
+      "id": "muralha",
+      "inicio": 6.52,
+      "fimDaFala": 11.025,
+      "duracaoOriginal": 4.5,
+      "fator": 1
+    },
+    {
+      "id": "olhar",
+      "inicio": 12.27,
+      "fimDaFala": 14.174,
+      "duracaoOriginal": 1.9,
+      "fator": 1
+    },
+    {
+      "id": "bandeira-dentro",
+      "inicio": 15.56,
+      "fimDaFala": 17.557,
+      "duracaoOriginal": 2,
+      "fator": 1
+    },
+    {
+      "id": "sino-tarde",
+      "inicio": 17.98,
+      "fimDaFala": 19.28,
+      "duracaoOriginal": 1.3,
+      "fator": 1
+    },
+    {
+      "id": "pa",
+      "inicio": 22.25,
+      "fimDaFala": 25.083,
+      "duracaoOriginal": 2.83,
+      "fator": 1
+    },
+    {
+      "id": "vala",
+      "inicio": 26.45,
+      "fimDaFala": 30.305,
+      "duracaoOriginal": 3.85,
+      "fator": 1
+    },
+    {
+      "id": "agua",
+      "inicio": 33.05,
+      "fimDaFala": 36.254,
+      "duracaoOriginal": 3.2,
+      "fator": 1
+    },
+    {
+      "id": "ponte",
+      "inicio": 37.03,
+      "fimDaFala": 39.398,
+      "duracaoOriginal": 2.37,
+      "fator": 1
+    },
+    {
+      "id": "mesma-estrada",
+      "inicio": 42.3,
+      "fimDaFala": 43.925,
+      "duracaoOriginal": 1.63,
+      "fator": 1
+    },
+    {
+      "id": "bandeira-fora",
+      "inicio": 44.99,
+      "fimDaFala": 47.266,
+      "duracaoOriginal": 2.28,
+      "fator": 1
+    },
+    {
+      "id": "travessia",
+      "inicio": 48.15,
+      "fimDaFala": 50.472,
+      "duracaoOriginal": 2.32,
+      "fator": 1
+    },
+    {
+      "id": "consequencia",
+      "inicio": 52.55,
+      "fimDaFala": 57.658,
+      "duracaoOriginal": 5.11,
+      "fator": 1
+    }
+  ]
+}

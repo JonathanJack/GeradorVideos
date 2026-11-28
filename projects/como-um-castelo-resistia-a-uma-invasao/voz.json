@@ -1,0 +1,78 @@
+{
+  "provedor": "elevenlabs",
+  "voz": "wTABSOIKENuRDeLiHYDF",
+  "nomeVoz": "Jonas - Dynamic, Lively, Friendly",
+  "idioma": "pt-BR",
+  "modelId": "eleven_multilingual_v2",
+  "audio": "narracao-final.wav",
+  "duracao": 60,
+  "palavras": 153,
+  "frases": 28,
+  "coberturaTempos": 1,
+  "fimDaFala": 59.601,
+  "blocos": [
+    {
+      "id": "01-gancho",
+      "inicio": 0,
+      "fim": 4,
+      "duracaoOriginal": 3.761633,
+      "fatorTempo": 0.969493,
+      "audioLocal": "audio-partes/01-gancho.wav"
+    },
+    {
+      "id": "02-construcao",
+      "inicio": 4,
+      "fim": 15,
+      "duracaoOriginal": 9.380862,
+      "fatorTempo": 0.862212,
+      "audioLocal": "audio-partes/02-construcao.wav"
+    },
+    {
+      "id": "03-invasao",
+      "inicio": 15,
+      "fim": 24,
+      "duracaoOriginal": 9.334422,
+      "fatorTempo": 1.051174,
+      "audioLocal": "audio-partes/03-invasao.wav"
+    },
+    {
+      "id": "04-retorno",
+      "inicio": 24,
+      "fim": 28,
+      "duracaoOriginal": 3.111474,
+      "fatorTempo": 0.801926,
+      "audioLocal": "audio-partes/04-retorno.wav"
+    },
+    {
+      "id": "05-reconstrucao",
+      "inicio": 28,
+      "fim": 47,
+      "duracaoOriginal": 20.851519,
+      "fatorTempo": 1.104424,
+      "audioLocal": "audio-partes/05-reconstrucao.wav"
+    },
+    {
+      "id": "06-novo-ataque",
+      "inicio": 47,
+      "fim": 52,
+      "duracaoOriginal": 4.92263,
+      "fatorTempo": 1.008736,
+      "audioLocal": "audio-partes/06-novo-ataque.wav"
+    },
+    {
+      "id": "07-conclusao",
+      "inicio": 52,
+      "fim": 60,
+      "duracaoOriginal": 7.337506,
+      "fatorTempo": 0.965461,
+      "audioLocal": "audio-partes/07-conclusao.wav"
+    }
+  ],
+  "envPreservado": true,
+  "geradoEm": "2026-11-18T04:01:43.725Z",
+  "normalizacao": {
+    "metodo": "FFmpeg loudnorm em duas passagens",
+    "alvoLufs": -16,
+    "picoMaximoDbtp": -1.5
+  }
+}

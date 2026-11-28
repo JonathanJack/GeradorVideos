@@ -1,0 +1,10 @@
+﻿const fs=require('fs');
+const home=(progress)=>({id:'abrigo',asset:'abrigo_montavel',pos:[0,0,0],params:{progress}});
+const caixote=(pos)=>({id:'equipamento',asset:'caixa_madeira',pos,params:{size:.8}});
+const ca=(inicio,fim)=>({id:'obra',preset:'construtor',pos:[-2.8,0,1.5],giro:90,acoes:[{clip:'hammer',de:inicio,ate:fim}]});
+const rain=(de,ate,origem,destino)=>({material:'agua',origem,destino,de,ate,taxa:18,tamanho:.09,dispersao:.12});
+const a={inicio:0,fim:4,objetos:[caixote([2,0,1])],personagens:[{id:'obra',preset:'construtor',pos:[-2.8,0,1.5],acoes:[{clip:'surprised',de:0,ate:4}]}],camera:{tipo:'fixa',pos:[6,4,11],olha:[1,0.8,0],fov:42},fluxos:[rain(0,4,[2,3.8,1],[2,.8,1])],textos:[{texto:'SEM COBERTURA',estilo:'titulo',de:0,ate:3.8}]};
+const b={inicio:4,fim:8,objetos:[{...home(0),etapa:[[4,0],[8,.55]]},caixote([2,0,1])],personagens:[ca(4,8)],camera:{tipo:'travelling',de:{pos:[6,4,11],olha:[0,1,0]},para:{pos:[4,3.5,8],olha:[0,1,0]},janela:[4.5,7.5],fov:42},fluxos:[rain(4,8,[2,3.8,1],[2,.8,1])]};
+const c={inicio:8,fim:12,objetos:[{...home(.55),etapa:[[8,.55],[12,1]]},caixote([2,0,1])],personagens:[ca(8,12)],camera:{tipo:'fixa',pos:[4,3.5,8],olha:[0,1.25,0],fov:42},fluxos:[rain(8,12,[2,3.8,1],[2,.8,1])]};
+const d={inicio:12,fim:16,objetos:[home(1),{...caixote([2,0,1]),anim:{pos:[[12,[2,0,1]],[14,[0,.73,0]]]}}],personagens:[{id:'obra',preset:'construtor',pos:[-2.8,0,1.5],acoes:[{clip:'point',de:12,ate:16}]}],camera:{tipo:'travelling',de:{pos:[4,3.5,8],olha:[0,1.25,0]},para:{pos:[6,4,11],olha:[1,.8,0]},janela:[12,14],fov:42},fluxos:[rain(12,16,[0,5,0],[0,3.05,0])],textos:[{texto:'AGORA SOB COBERTURA',estilo:'destaque',de:14,ate:16}]};
+const s={versao:1,titulo:'Ensaio de abrigo e chuva',formato:{largura:480,altura:854,fps:12},duracao:16,ambiente:{fundo:'campo',chao:'grama',horario:'nublado'},qualidade:'basica',legendas:{ativo:false},cenas:[a,b,c,d]};fs.writeFileSync('projects/demo-abrigo-progressivo/storyboard.json',JSON.stringify(s,null,2));

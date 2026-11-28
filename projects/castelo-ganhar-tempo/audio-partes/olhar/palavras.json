@@ -1,0 +1,32 @@
+[
+ {
+  "palavra": "Ela",
+  "inicio": 0,
+  "fim": 0.151
+ },
+ {
+  "palavra": "ouve",
+  "inicio": 0.232,
+  "fim": 0.418
+ },
+ {
+  "palavra": "passos.",
+  "inicio": 0.464,
+  "fim": 0.929
+ },
+ {
+  "palavra": "Vira",
+  "inicio": 0.987,
+  "fim": 1.184
+ },
+ {
+  "palavra": "pra",
+  "inicio": 1.207,
+  "fim": 1.324
+ },
+ {
+  "palavra": "ver.",
+  "inicio": 1.37,
+  "fim": 1.904
+ }
+]

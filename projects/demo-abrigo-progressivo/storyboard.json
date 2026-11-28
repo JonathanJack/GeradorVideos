@@ -1,0 +1,541 @@
+{
+  "versao": 1,
+  "titulo": "Ensaio de abrigo e chuva",
+  "formato": {
+    "largura": 480,
+    "altura": 856,
+    "fps": 12
+  },
+  "duracao": 16,
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "nublado"
+  },
+  "qualidade": "basica",
+  "legendas": {
+    "ativo": false
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 4,
+      "objetos": [
+        {
+          "id": "equipamento",
+          "asset": "caixa_madeira",
+          "pos": [
+            3,
+            0,
+            2
+          ],
+          "params": {
+            "size": 0.8
+          }
+        },
+        {
+          "id": "poca",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.01,
+            2
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.7,
+              0.025,
+              1.4
+            ],
+            "cor": "#4b9fc2"
+          },
+          "anim": {
+            "escala": [
+              [
+                0,
+                0.05
+              ],
+              [
+                3.6,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "obra",
+          "preset": "construtor",
+          "pos": [
+            -2.8,
+            0,
+            1.5
+          ],
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 0,
+              "ate": 4
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          3,
+          3.1,
+          9
+        ],
+        "olha": [
+          3,
+          1.2,
+          2
+        ],
+        "fov": 40
+      },
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            3,
+            3.8,
+            2
+          ],
+          "destino": [
+            3,
+            0.8,
+            2
+          ],
+          "de": 0,
+          "ate": 4,
+          "taxa": 22,
+          "tamanho": 0.075,
+          "dispersao": 0.35
+        }
+      ],
+      "textos": [
+        {
+          "texto": "SEM COBERTURA",
+          "estilo": "titulo",
+          "de": 0,
+          "ate": 3.8
+        }
+      ]
+    },
+    {
+      "inicio": 4,
+      "fim": 8,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 0,
+            "corte": true
+          },
+          "etapa": [
+            [
+              4,
+              0
+            ],
+            [
+              8,
+              0.55
+            ]
+          ]
+        },
+        {
+          "id": "equipamento",
+          "asset": "caixa_madeira",
+          "pos": [
+            3,
+            0,
+            2
+          ],
+          "params": {
+            "size": 0.8
+          }
+        },
+        {
+          "id": "poca",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.01,
+            2
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.7,
+              0.025,
+              1.4
+            ],
+            "cor": "#4b9fc2"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "obra",
+          "preset": "construtor",
+          "pos": [
+            -2.8,
+            0,
+            1.5
+          ],
+          "giro": 90,
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 4,
+              "ate": 8
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            0,
+            5,
+            18
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            0,
+            4,
+            14
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "janela": [
+          4.5,
+          7.5
+        ],
+        "fov": 42
+      },
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            3,
+            3.8,
+            2
+          ],
+          "destino": [
+            3,
+            0.8,
+            2
+          ],
+          "de": 4,
+          "ate": 8,
+          "taxa": 22,
+          "tamanho": 0.075,
+          "dispersao": 0.35
+        }
+      ]
+    },
+    {
+      "inicio": 8,
+      "fim": 12,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 0.55,
+            "corte": true
+          },
+          "etapa": [
+            [
+              8,
+              0.55
+            ],
+            [
+              12,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "equipamento",
+          "asset": "caixa_madeira",
+          "pos": [
+            3,
+            0,
+            2
+          ],
+          "params": {
+            "size": 0.8
+          }
+        },
+        {
+          "id": "poca",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.01,
+            2
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.7,
+              0.025,
+              1.4
+            ],
+            "cor": "#4b9fc2"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "obra",
+          "preset": "construtor",
+          "pos": [
+            -2.8,
+            0,
+            1.5
+          ],
+          "giro": 90,
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 8,
+              "ate": 12
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          0,
+          4,
+          14
+        ],
+        "olha": [
+          0,
+          1.3,
+          0
+        ],
+        "fov": 42
+      },
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            3,
+            3.8,
+            2
+          ],
+          "destino": [
+            3,
+            0.8,
+            2
+          ],
+          "de": 8,
+          "ate": 12,
+          "taxa": 22,
+          "tamanho": 0.075,
+          "dispersao": 0.35
+        }
+      ]
+    },
+    {
+      "inicio": 12,
+      "fim": 16,
+      "objetos": [
+        {
+          "id": "abrigo",
+          "asset": "abrigo_montavel",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "progress": 1,
+            "corte": true
+          }
+        },
+        {
+          "id": "equipamento",
+          "asset": "caixa_madeira",
+          "pos": [
+            3,
+            0,
+            2
+          ],
+          "params": {
+            "size": 0.8
+          },
+          "anim": {
+            "pos": [
+              [
+                12,
+                [
+                  3,
+                  0,
+                  2
+                ]
+              ],
+              [
+                13,
+                [
+                  3,
+                  0,
+                  2.9
+                ]
+              ],
+              [
+                14.2,
+                [
+                  0,
+                  0.73,
+                  2.9
+                ]
+              ],
+              [
+                15.2,
+                [
+                  0,
+                  0.73,
+                  0.5
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "poca",
+          "asset": "forma",
+          "pos": [
+            3,
+            0.01,
+            2
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              1.7,
+              0.025,
+              1.4
+            ],
+            "cor": "#4b9fc2"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "obra",
+          "preset": "construtor",
+          "pos": [
+            -2.8,
+            0,
+            1.5
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 12,
+              "ate": 16
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            0,
+            4,
+            14
+          ],
+          "olha": [
+            0,
+            1.3,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            0,
+            5,
+            18
+          ],
+          "olha": [
+            0,
+            1,
+            0
+          ]
+        },
+        "janela": [
+          12,
+          14
+        ],
+        "fov": 42
+      },
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            0,
+            5,
+            0
+          ],
+          "destino": [
+            0,
+            3.05,
+            0
+          ],
+          "de": 12,
+          "ate": 16,
+          "taxa": 22,
+          "tamanho": 0.075,
+          "dispersao": 0.35
+        }
+      ],
+      "textos": [
+        {
+          "texto": "AGORA SOB COBERTURA",
+          "estilo": "destaque",
+          "de": 14,
+          "ate": 16
+        }
+      ]
+    }
+  ],
+  "continuidade": [
+    {
+      "id": "abrigo",
+      "deCena": 2,
+      "ateCena": 4
+    }
+  ]
+}

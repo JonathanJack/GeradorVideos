@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "texto": "Primeiro, cave um fosso.",
+  "inicio": 0,
+  "fim": 1.614
+ },
+ {
+  "n": 2,
+  "texto": "A terra sai, e a água ocupa o espaço.",
+  "inicio": 1.683,
+  "fim": 4.145
+ },
+ {
+  "n": 3,
+  "texto": "Agora, o inimigo não chega direto à muralha.",
+  "inicio": 4.423,
+  "fim": 6.931
+ },
+ {
+  "n": 4,
+  "texto": "Uma ponte levadiça controla a passagem.",
+  "inicio": 7.21,
+  "fim": 10.228
+ },
+ {
+  "n": 5,
+  "texto": "Muralhas mais altas dificultam as escadas.",
+  "inicio": 10.472,
+  "fim": 13.433
+ },
+ {
+  "n": 6,
+  "texto": "Torres protegem os cantos.",
+  "inicio": 13.758,
+  "fim": 15.604
+ },
+ {
+  "n": 7,
+  "texto": "O portão ganha reforço.",
+  "inicio": 15.778,
+  "fim": 17.519
+ },
+ {
+  "n": 8,
+  "texto": "Lá em cima, arqueiros vigiam a aproximação.",
+  "inicio": 17.845,
+  "fim": 20.852
+ }
+]

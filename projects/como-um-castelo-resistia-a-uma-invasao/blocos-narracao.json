@@ -1,0 +1,30 @@
+[
+  {
+    "id": "01-gancho", "inicio": 0, "fim": 4,
+    "texto": "Esse castelo parece impossível de invadir. Até o exército chegar."
+  },
+  {
+    "id": "02-construcao", "inicio": 4, "fim": 15,
+    "texto": "Você ergue muralhas baixas e deixa o portão exposto. Parece pronto. Mas o terreno plano ajuda quem vem atacar. Escadas e uma torre de cerco se aproximam."
+  },
+  {
+    "id": "03-invasao", "inicio": 15, "fim": 24,
+    "texto": "A torre encosta. As escadas alcançam o topo. O aríete rompe o portão. Pedras caem. Os defensores recuam. O caminho ficou aberto."
+  },
+  {
+    "id": "04-retorno", "inicio": 24, "fim": 28,
+    "texto": "Mas você pode voltar no tempo. E construir direito."
+  },
+  {
+    "id": "05-reconstrucao", "inicio": 28, "fim": 47,
+    "texto": "Primeiro, cave um fosso. A terra sai, e a água ocupa o espaço. Agora, o inimigo não chega direto à muralha. Uma ponte levadiça controla a passagem. Muralhas mais altas dificultam as escadas. Torres protegem os cantos. O portão ganha reforço. Lá em cima, arqueiros vigiam a aproximação."
+  },
+  {
+    "id": "06-novo-ataque", "inicio": 47, "fim": 52,
+    "texto": "O ataque se repete. A torre para no fosso. As escadas ficam curtas, e a ponte sobe."
+  },
+  {
+    "id": "07-conclusao", "inicio": 52, "fim": 60,
+    "texto": "Um castelo não precisava ser impossível de atacar. Só precisava fazer cada ataque custar caro. Qual defesa você colocaria primeiro?"
+  }
+]

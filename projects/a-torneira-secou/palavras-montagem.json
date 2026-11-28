@@ -1,0 +1,452 @@
+[
+  {
+    "palavra": "A",
+    "inicio": 0.35,
+    "fim": 0.431
+  },
+  {
+    "palavra": "torneira",
+    "inicio": 0.524,
+    "fim": 0.896
+  },
+  {
+    "palavra": "secou.",
+    "inicio": 0.942,
+    "fim": 1.441
+  },
+  {
+    "palavra": "E",
+    "inicio": 2.2,
+    "fim": 2.316
+  },
+  {
+    "palavra": "olha",
+    "inicio": 2.433,
+    "fim": 2.618
+  },
+  {
+    "palavra": "quanta",
+    "inicio": 2.653,
+    "fim": 2.909
+  },
+  {
+    "palavra": "água",
+    "inicio": 2.943,
+    "fim": 3.129
+  },
+  {
+    "palavra": "tá",
+    "inicio": 3.164,
+    "fim": 3.245
+  },
+  {
+    "palavra": "caindo",
+    "inicio": 3.292,
+    "fim": 3.547
+  },
+  {
+    "palavra": "lá",
+    "inicio": 3.594,
+    "fim": 3.652
+  },
+  {
+    "palavra": "fora.",
+    "inicio": 3.71,
+    "fim": 4.128
+  },
+  {
+    "palavra": "Com",
+    "inicio": 6.0,
+    "fim": 6.162
+  },
+  {
+    "palavra": "o",
+    "inicio": 6.185,
+    "fim": 6.208
+  },
+  {
+    "palavra": "balde",
+    "inicio": 6.255,
+    "fim": 6.534
+  },
+  {
+    "palavra": "sozinho,",
+    "inicio": 6.592,
+    "fim": 7.253
+  },
+  {
+    "palavra": "só",
+    "inicio": 7.335,
+    "fim": 7.474
+  },
+  {
+    "palavra": "entra",
+    "inicio": 7.509,
+    "fim": 7.706
+  },
+  {
+    "palavra": "a",
+    "inicio": 7.729,
+    "fim": 7.753
+  },
+  {
+    "palavra": "chuva",
+    "inicio": 7.799,
+    "fim": 8.205
+  },
+  {
+    "palavra": "que",
+    "inicio": 8.263,
+    "fim": 8.356
+  },
+  {
+    "palavra": "cai",
+    "inicio": 8.414,
+    "fim": 8.623
+  },
+  {
+    "palavra": "bem",
+    "inicio": 8.693,
+    "fim": 8.879
+  },
+  {
+    "palavra": "aqui.",
+    "inicio": 8.937,
+    "fim": 9.436
+  },
+  {
+    "palavra": "O",
+    "inicio": 11.3,
+    "fim": 11.416
+  },
+  {
+    "palavra": "resto",
+    "inicio": 11.532,
+    "fim": 11.846
+  },
+  {
+    "palavra": "vai",
+    "inicio": 11.892,
+    "fim": 12.008
+  },
+  {
+    "palavra": "direto",
+    "inicio": 12.043,
+    "fim": 12.45
+  },
+  {
+    "palavra": "pro",
+    "inicio": 12.496,
+    "fim": 12.635
+  },
+  {
+    "palavra": "ralo.",
+    "inicio": 12.67,
+    "fim": 13.1
+  },
+  {
+    "palavra": "E",
+    "inicio": 14.2,
+    "fim": 14.281
+  },
+  {
+    "palavra": "se",
+    "inicio": 14.362,
+    "fim": 14.432
+  },
+  {
+    "palavra": "a",
+    "inicio": 14.455,
+    "fim": 14.478
+  },
+  {
+    "palavra": "gente",
+    "inicio": 14.513,
+    "fim": 14.734
+  },
+  {
+    "palavra": "abrisse",
+    "inicio": 14.768,
+    "fim": 15.047
+  },
+  {
+    "palavra": "uma",
+    "inicio": 15.07,
+    "fim": 15.186
+  },
+  {
+    "palavra": "lona?",
+    "inicio": 15.245,
+    "fim": 15.709
+  },
+  {
+    "palavra": "Agora",
+    "inicio": 18.35,
+    "fim": 18.779
+  },
+  {
+    "palavra": "ela",
+    "inicio": 18.803,
+    "fim": 18.919
+  },
+  {
+    "palavra": "pega",
+    "inicio": 18.965,
+    "fim": 19.139
+  },
+  {
+    "palavra": "muito",
+    "inicio": 19.163,
+    "fim": 19.337
+  },
+  {
+    "palavra": "mais",
+    "inicio": 19.372,
+    "fim": 19.511
+  },
+  {
+    "palavra": "chuva.",
+    "inicio": 19.534,
+    "fim": 20.068
+  },
+  {
+    "palavra": "Só",
+    "inicio": 21.8,
+    "fim": 21.928
+  },
+  {
+    "palavra": "que",
+    "inicio": 21.974,
+    "fim": 22.044
+  },
+  {
+    "palavra": "tem",
+    "inicio": 22.079,
+    "fim": 22.183
+  },
+  {
+    "palavra": "um",
+    "inicio": 22.229,
+    "fim": 22.276
+  },
+  {
+    "palavra": "problema…",
+    "inicio": 22.311,
+    "fim": 22.926
+  },
+  {
+    "palavra": "olha",
+    "inicio": 23.7,
+    "fim": 23.921
+  },
+  {
+    "palavra": "onde",
+    "inicio": 23.955,
+    "fim": 24.13
+  },
+  {
+    "palavra": "a",
+    "inicio": 24.176,
+    "fim": 24.199
+  },
+  {
+    "palavra": "água",
+    "inicio": 24.222,
+    "fim": 24.408
+  },
+  {
+    "palavra": "foi",
+    "inicio": 24.455,
+    "fim": 24.571
+  },
+  {
+    "palavra": "parar.",
+    "inicio": 24.617,
+    "fim": 25.0
+  },
+  {
+    "palavra": "O",
+    "inicio": 27.35,
+    "fim": 27.419
+  },
+  {
+    "palavra": "meio",
+    "inicio": 27.512,
+    "fim": 27.721
+  },
+  {
+    "palavra": "ficou",
+    "inicio": 27.756,
+    "fim": 27.93
+  },
+  {
+    "palavra": "mais",
+    "inicio": 27.976,
+    "fim": 28.185
+  },
+  {
+    "palavra": "baixo",
+    "inicio": 28.255,
+    "fim": 28.569
+  },
+  {
+    "palavra": "que",
+    "inicio": 28.615,
+    "fim": 28.685
+  },
+  {
+    "palavra": "a",
+    "inicio": 28.708,
+    "fim": 28.731
+  },
+  {
+    "palavra": "saída.",
+    "inicio": 28.778,
+    "fim": 29.265
+  },
+  {
+    "palavra": "E",
+    "inicio": 31.0,
+    "fim": 31.07
+  },
+  {
+    "palavra": "se",
+    "inicio": 31.139,
+    "fim": 31.198
+  },
+  {
+    "palavra": "a",
+    "inicio": 31.221,
+    "fim": 31.244
+  },
+  {
+    "palavra": "gente",
+    "inicio": 31.279,
+    "fim": 31.465
+  },
+  {
+    "palavra": "baixar",
+    "inicio": 31.511,
+    "fim": 31.917
+  },
+  {
+    "palavra": "essa",
+    "inicio": 31.964,
+    "fim": 32.103
+  },
+  {
+    "palavra": "ponta",
+    "inicio": 32.173,
+    "fim": 32.475
+  },
+  {
+    "palavra": "e",
+    "inicio": 32.498,
+    "fim": 32.521
+  },
+  {
+    "palavra": "esticar",
+    "inicio": 32.544,
+    "fim": 32.974
+  },
+  {
+    "palavra": "a",
+    "inicio": 33.02,
+    "fim": 33.043
+  },
+  {
+    "palavra": "lona?",
+    "inicio": 33.09,
+    "fim": 33.415
+  },
+  {
+    "palavra": "É",
+    "inicio": 40.3,
+    "fim": 40.346
+  },
+  {
+    "palavra": "a",
+    "inicio": 40.405,
+    "fim": 40.428
+  },
+  {
+    "palavra": "mesma",
+    "inicio": 40.486,
+    "fim": 40.764
+  },
+  {
+    "palavra": "chuva",
+    "inicio": 40.799,
+    "fim": 41.066
+  },
+  {
+    "palavra": "e",
+    "inicio": 41.09,
+    "fim": 41.124
+  },
+  {
+    "palavra": "o",
+    "inicio": 41.148,
+    "fim": 41.171
+  },
+  {
+    "palavra": "mesmo",
+    "inicio": 41.206,
+    "fim": 41.449
+  },
+  {
+    "palavra": "balde.",
+    "inicio": 41.496,
+    "fim": 41.879
+  },
+  {
+    "palavra": "Só",
+    "inicio": 44.1,
+    "fim": 44.228
+  },
+  {
+    "palavra": "que",
+    "inicio": 44.274,
+    "fim": 44.344
+  },
+  {
+    "palavra": "agora",
+    "inicio": 44.367,
+    "fim": 44.669
+  },
+  {
+    "palavra": "a",
+    "inicio": 44.704,
+    "fim": 44.727
+  },
+  {
+    "palavra": "lona",
+    "inicio": 44.773,
+    "fim": 44.959
+  },
+  {
+    "palavra": "inteira",
+    "inicio": 44.982,
+    "fim": 45.284
+  },
+  {
+    "palavra": "manda",
+    "inicio": 45.319,
+    "fim": 45.54
+  },
+  {
+    "palavra": "água",
+    "inicio": 45.574,
+    "fim": 45.772
+  },
+  {
+    "palavra": "pra",
+    "inicio": 45.807,
+    "fim": 45.946
+  },
+  {
+    "palavra": "ele.",
+    "inicio": 45.969,
+    "fim": 46.457
+  }
+]

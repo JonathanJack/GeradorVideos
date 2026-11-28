@@ -1,0 +1,177 @@
+{
+  "versao": 1,
+  "titulo": "Vitrine packs",
+  "formato": {
+    "largura": 540,
+    "altura": 960,
+    "fps": 1
+  },
+  "duracao": 5,
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama"
+  },
+  "qualidade": "basica",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 5,
+      "objetos": [
+        {
+          "id": "barraca_campo",
+          "asset": "barraca_campo",
+          "pos": [
+            -6,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "cancela_entrada",
+          "asset": "cancela_entrada",
+          "pos": [
+            -3,
+            0,
+            0
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.03,
+              "freq": 0.2
+            }
+          }
+        },
+        {
+          "id": "barricada_madeira",
+          "asset": "barricada_madeira",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.03,
+              "freq": 0.2
+            }
+          }
+        },
+        {
+          "id": "sacos_areia",
+          "asset": "sacos_areia",
+          "pos": [
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "bloco_concreto",
+          "asset": "bloco_concreto",
+          "pos": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "entulho_obra",
+          "asset": "entulho_obra",
+          "pos": [
+            -6,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "tambor_descarte",
+          "asset": "tambor_descarte",
+          "pos": [
+            -3,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "maca_medica",
+          "asset": "maca_medica",
+          "pos": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "kit_medico",
+          "asset": "kit_medico",
+          "pos": [
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "galao_agua",
+          "asset": "galao_agua",
+          "pos": [
+            6,
+            0,
+            3
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          10,
+          18,
+          24
+        ],
+        "olha": [
+          0,
+          0,
+          1
+        ],
+        "fov": 52
+      },
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            0,
+            0,
+            5
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 0,
+              "ate": 5
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 0,
+          "ate": 5,
+          "taxa": 2
+        }
+      ]
+    }
+  ]
+}

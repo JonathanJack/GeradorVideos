@@ -1,0 +1,137 @@
+[
+ {
+  "palavra": "Você",
+  "inicio": 0,
+  "fim": 0.267
+ },
+ {
+  "palavra": "ergue",
+  "inicio": 0.313,
+  "fim": 0.511
+ },
+ {
+  "palavra": "muralhas",
+  "inicio": 0.557,
+  "fim": 0.987
+ },
+ {
+  "palavra": "baixas",
+  "inicio": 1.057,
+  "fim": 1.579
+ },
+ {
+  "palavra": "e",
+  "inicio": 1.637,
+  "fim": 1.66
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 1.718,
+  "fim": 1.904
+ },
+ {
+  "palavra": "o",
+  "inicio": 1.927,
+  "fim": 1.95
+ },
+ {
+  "palavra": "portão",
+  "inicio": 1.997,
+  "fim": 2.403
+ },
+ {
+  "palavra": "exposto.",
+  "inicio": 2.438,
+  "fim": 2.937
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 2.961,
+  "fim": 3.274
+ },
+ {
+  "palavra": "pronto.",
+  "inicio": 3.32,
+  "fim": 3.866
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 4.075,
+  "fim": 4.226
+ },
+ {
+  "palavra": "o",
+  "inicio": 4.284,
+  "fim": 4.307
+ },
+ {
+  "palavra": "terreno",
+  "inicio": 4.354,
+  "fim": 4.621
+ },
+ {
+  "palavra": "plano",
+  "inicio": 4.679,
+  "fim": 5.027
+ },
+ {
+  "palavra": "ajuda",
+  "inicio": 5.074,
+  "fim": 5.387
+ },
+ {
+  "palavra": "quem",
+  "inicio": 5.422,
+  "fim": 5.526
+ },
+ {
+  "palavra": "vem",
+  "inicio": 5.573,
+  "fim": 5.666
+ },
+ {
+  "palavra": "atacar.",
+  "inicio": 5.712,
+  "fim": 6.246
+ },
+ {
+  "palavra": "Escadas",
+  "inicio": 6.42,
+  "fim": 7.163
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.21,
+  "fim": 7.233
+ },
+ {
+  "palavra": "uma",
+  "inicio": 7.268,
+  "fim": 7.442
+ },
+ {
+  "palavra": "torre",
+  "inicio": 7.523,
+  "fim": 7.802
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.848,
+  "fim": 7.93
+ },
+ {
+  "palavra": "cerco",
+  "inicio": 7.976,
+  "fim": 8.348
+ },
+ {
+  "palavra": "se",
+  "inicio": 8.382,
+  "fim": 8.44
+ },
+ {
+  "palavra": "aproximam.",
+  "inicio": 8.464,
+  "fim": 9.381
+ }
+]

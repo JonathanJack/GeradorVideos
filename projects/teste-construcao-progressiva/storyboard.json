@@ -1,0 +1,1459 @@
+{
+  "versao": 1,
+  "titulo": "Teste de construcao progressiva",
+  "formato": {
+    "largura": 360,
+    "altura": 640,
+    "fps": 1
+  },
+  "duracao": 45,
+  "legendas": {
+    "ativo": false
+  },
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama",
+    "horario": "dia"
+  },
+  "qualidade": "basica",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 5,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "problema",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#e34838"
+          },
+          "anim": {
+            "pos": [
+              [
+                0,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                5,
+                [
+                  0,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 0,
+              "ate": 5
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ACESSO SEM CONTROLE",
+          "de": 0,
+          "ate": 5,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 0,
+          "ate": 5,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 5,
+      "fim": 10,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          },
+          "anim": {
+            "pos": [
+              [
+                5,
+                [
+                  2,
+                  3,
+                  1.5
+                ]
+              ],
+              [
+                10,
+                [
+                  2,
+                  1,
+                  1.5
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 5,
+              "ate": 10
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          6,
+          6,
+          10
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "INSTALAR CANCELA",
+          "de": 5,
+          "ate": 10,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 5,
+          "ate": 10,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 10,
+      "fim": 15,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "teste",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#49a871"
+          },
+          "anim": {
+            "pos": [
+              [
+                10,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                15,
+                [
+                  2.3,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 10,
+              "ate": 15
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ACESSO DELIMITADO",
+          "de": 10,
+          "ate": 15,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 10,
+          "ate": 15,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 15,
+      "fim": 20,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "problema",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#e34838"
+          },
+          "anim": {
+            "pos": [
+              [
+                15,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                20,
+                [
+                  0,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 15,
+              "ate": 20
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "PERÍMETRO ABERTO",
+          "de": 15,
+          "ate": 20,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 15,
+          "ate": 20,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 20,
+      "fim": 25,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "muro",
+          "asset": "muro",
+          "pos": [
+            0,
+            0,
+            -2
+          ],
+          "params": {
+            "length": 4,
+            "height": 2,
+            "color": "#d1bd9c"
+          },
+          "anim": {
+            "pos": [
+              [
+                20,
+                [
+                  0,
+                  2,
+                  -2
+                ]
+              ],
+              [
+                25,
+                [
+                  0,
+                  0,
+                  -2
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 20,
+              "ate": 25
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          6,
+          6,
+          10
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ERGUE O MURO",
+          "de": 20,
+          "ate": 25,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 20,
+          "ate": 25,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 25,
+      "fim": 30,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "muro",
+          "asset": "muro",
+          "pos": [
+            0,
+            0,
+            -2
+          ],
+          "params": {
+            "length": 4,
+            "height": 2,
+            "color": "#d1bd9c"
+          }
+        },
+        {
+          "id": "teste",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#49a871"
+          },
+          "anim": {
+            "pos": [
+              [
+                25,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                30,
+                [
+                  2.3,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 25,
+              "ate": 30
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "PERÍMETRO FECHADO",
+          "de": 25,
+          "ate": 30,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 25,
+          "ate": 30,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 30,
+      "fim": 35,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "muro",
+          "asset": "muro",
+          "pos": [
+            0,
+            0,
+            -2
+          ],
+          "params": {
+            "length": 4,
+            "height": 2,
+            "color": "#d1bd9c"
+          }
+        },
+        {
+          "id": "problema",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#e34838"
+          },
+          "anim": {
+            "pos": [
+              [
+                30,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                35,
+                [
+                  0,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 30,
+              "ate": 35
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ABRIGO DESCOBERTO",
+          "de": 30,
+          "ate": 35,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 30,
+          "ate": 35,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 35,
+      "fim": 40,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "muro",
+          "asset": "muro",
+          "pos": [
+            0,
+            0,
+            -2
+          ],
+          "params": {
+            "length": 4,
+            "height": 2,
+            "color": "#d1bd9c"
+          }
+        },
+        {
+          "id": "telhado",
+          "asset": "forma",
+          "pos": [
+            -1,
+            1.35,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.4,
+              0.18,
+              1.9
+            ],
+            "cor": "#c74c38"
+          },
+          "anim": {
+            "pos": [
+              [
+                35,
+                [
+                  -1,
+                  3.35,
+                  0
+                ]
+              ],
+              [
+                40,
+                [
+                  -1,
+                  1.35,
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 35,
+              "ate": 40
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          6,
+          6,
+          10
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "COLOCA COBERTURA",
+          "de": 35,
+          "ate": 40,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 35,
+          "ate": 40,
+          "taxa": 5
+        }
+      ]
+    },
+    {
+      "inicio": 40,
+      "fim": 45,
+      "objetos": [
+        {
+          "id": "terreno",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              8,
+              0.15,
+              6
+            ],
+            "cor": "#c6ac78"
+          }
+        },
+        {
+          "id": "abrigo",
+          "asset": "forma",
+          "pos": [
+            -1,
+            0,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              1.3,
+              1.5
+            ],
+            "cor": "#e5b85c"
+          }
+        },
+        {
+          "id": "cancela",
+          "asset": "forma",
+          "pos": [
+            2,
+            1,
+            1.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2,
+              0.16,
+              0.16
+            ],
+            "cor": "#e84b43"
+          }
+        },
+        {
+          "id": "muro",
+          "asset": "muro",
+          "pos": [
+            0,
+            0,
+            -2
+          ],
+          "params": {
+            "length": 4,
+            "height": 2,
+            "color": "#d1bd9c"
+          }
+        },
+        {
+          "id": "telhado",
+          "asset": "forma",
+          "pos": [
+            -1,
+            1.35,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.4,
+              0.18,
+              1.9
+            ],
+            "cor": "#c74c38"
+          }
+        },
+        {
+          "id": "teste",
+          "asset": "forma",
+          "pos": [
+            3,
+            0,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.6,
+              0.6,
+              0.6
+            ],
+            "cor": "#49a871"
+          },
+          "anim": {
+            "pos": [
+              [
+                40,
+                [
+                  3,
+                  0,
+                  1.8
+                ]
+              ],
+              [
+                45,
+                [
+                  2.3,
+                  0,
+                  1.8
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 40,
+              "ate": 45
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          7,
+          12
+        ],
+        "olha": [
+          0,
+          0.8,
+          0
+        ],
+        "fov": 42
+      },
+      "textos": [
+        {
+          "texto": "ABRIGO COBERTO",
+          "de": 40,
+          "ate": 45,
+          "estilo": "titulo"
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            0,
+            0.2,
+            0
+          ],
+          "destino": [
+            0,
+            1,
+            0
+          ],
+          "de": 40,
+          "ate": 45,
+          "taxa": 5
+        }
+      ]
+    }
+  ]
+}

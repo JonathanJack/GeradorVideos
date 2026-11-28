@@ -1,0 +1,5489 @@
+{
+  "versao": 1,
+  "titulo": "Como nasce um prédio",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30
+  },
+  "duracao": 60,
+  "audio": "narracao-60s.wav",
+  "palavras": "palavras.json",
+  "legendas": {
+    "ativo": true,
+    "palavrasPorBloco": 1,
+    "posicaoY": 0.69,
+    "tamanho": 0.9
+  },
+  "ambiente": {
+    "fundo": "cidade",
+    "chao": "terra",
+    "horario": "dia",
+    "nuvens": true,
+    "decoracao": false
+  },
+  "qualidade": "alta",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "grua",
+          "asset": "guindaste",
+          "pos": [
+            -11,
+            0,
+            -2
+          ],
+          "params": {
+            "height": 18,
+            "jib": 13
+          },
+          "etapa": [
+            [
+              0,
+              0.05
+            ],
+            [
+              3,
+              0.22
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            3,
+            0,
+            8
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 0,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 0,
+              "ate": 3,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 0,
+              "ate": 3,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -4,
+            0,
+            7
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "carry",
+              "de": 0,
+              "ate": 3
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 0,
+              "ate": 3,
+              "para": [
+                -2,
+                7
+              ],
+              "clip": "carry"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "luz",
+          "caminho": [
+            [
+              7.4,
+              12.8,
+              5
+            ],
+            [
+              7.4,
+              3.2,
+              5
+            ],
+            [
+              7.4,
+              0.25,
+              5
+            ]
+          ],
+          "taxa": 14,
+          "tamanho": 0.15,
+          "velocidade": 7,
+          "de": 0,
+          "ate": 3
+        }
+      ],
+      "textos": [
+        {
+          "texto": "COMO UM PRÉDIO NASCE?",
+          "de": 0,
+          "ate": 3,
+          "estilo": "titulo"
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          27,
+          18,
+          40
+        ],
+        "olha": [
+          0,
+          6,
+          0
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 3,
+      "fim": 5.946,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 0.12,
+            "concrete": "#c6cccd"
+          },
+          "etapa": [
+            [
+              3,
+              0.12
+            ],
+            [
+              5.946,
+              0.25
+            ]
+          ]
+        },
+        {
+          "id": "grua",
+          "asset": "guindaste",
+          "pos": [
+            -11,
+            0,
+            -2
+          ],
+          "params": {
+            "height": 18,
+            "jib": 13
+          },
+          "etapa": [
+            [
+              3,
+              0.05
+            ],
+            [
+              5.946,
+              0.22
+            ]
+          ]
+        },
+        {
+          "id": "tijolos",
+          "asset": "pilha_tijolos",
+          "pos": [
+            -3,
+            0,
+            7
+          ],
+          "params": {}
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            1,
+            0,
+            8
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 3,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 3,
+              "ate": 5.946,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 3,
+              "ate": 5.946,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -2,
+            0,
+            6
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "carry",
+              "de": 3,
+              "ate": 5.946
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 3,
+              "ate": 5.946,
+              "para": [
+                0,
+                6
+              ],
+              "clip": "carry"
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "concreto",
+          "origem": [
+            2.4,
+            3.3,
+            4.7
+          ],
+          "destino": [
+            2.4,
+            0.55,
+            4.7
+          ],
+          "de": 3,
+          "ate": 5.946,
+          "taxa": 35,
+          "tamanho": 0.09
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "enquadrar",
+        "alvo": "guia",
+        "plano": "medio",
+        "angulo": 0,
+        "elevacao": 8,
+        "deriva": 4
+      }
+    },
+    {
+      "inicio": 5.946,
+      "fim": 9.443,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "solo",
+          "asset": "corte_terreno",
+          "pos": [
+            0,
+            0,
+            9
+          ],
+          "params": {
+            "progress": 1
+          },
+          "escala": 0.5
+        },
+        {
+          "id": "tripe1",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.8,
+                0,
+                9
+              ],
+              [
+                0,
+                3.5,
+                9
+              ]
+            ],
+            "cor": "#eebc3f",
+            "raio": 0.08
+          }
+        },
+        {
+          "id": "tripe2",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                0.8,
+                0,
+                9
+              ],
+              [
+                0,
+                3.5,
+                9
+              ]
+            ],
+            "cor": "#eebc3f",
+            "raio": 0.08
+          }
+        },
+        {
+          "id": "haste",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.7,
+            9
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.12,
+              2.3,
+              0.12
+            ],
+            "cor": "#506a7e",
+            "brilho": true
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.65,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "amostra",
+          "asset": "forma",
+          "pos": [
+            0.4,
+            1.2,
+            9
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.25,
+              0.65,
+              0.25
+            ],
+            "cor": "#a9754c"
+          },
+          "aparece": 7.6945,
+          "anim": {
+            "escala": [
+              [
+                7.6945,
+                0.1
+              ],
+              [
+                9.443,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "engenheira",
+          "preset": "engenheira",
+          "pos": [
+            2.8,
+            0,
+            10.8
+          ],
+          "giro": -20,
+          "acoes": [
+            {
+              "clip": "read_clipboard",
+              "de": 5.946,
+              "ate": 9.443
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -2.6,
+            0,
+            11.3
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 5.946,
+              "ate": 9.443
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "terra",
+          "origem": [
+            0,
+            1.5,
+            9
+          ],
+          "destino": [
+            0.5,
+            1.2,
+            9
+          ],
+          "de": 5.946,
+          "ate": 9.443,
+          "taxa": 12,
+          "tamanho": 0.07
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          9,
+          7,
+          24
+        ],
+        "olha": [
+          0.4,
+          1.5,
+          9.5
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 9.443,
+      "fim": 13.176,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "escavadeira",
+          "asset": "escavadeira",
+          "pos": [
+            1,
+            0,
+            0
+          ],
+          "params": {
+            "cor": "#f4bf3f",
+            "ciclo": 3.8,
+            "fase": -9.443
+          }
+        },
+        {
+          "id": "terra",
+          "asset": "monte",
+          "pos": [
+            -4,
+            0,
+            -0.2
+          ],
+          "params": {
+            "material": "terra",
+            "raio": 1.8
+          },
+          "etapa": [
+            [
+              9.443,
+              0.12
+            ],
+            [
+              13.176,
+              0.95
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -5,
+            0,
+            4
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "shovel"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "dig",
+              "de": 9.443,
+              "ate": 13.176
+            }
+          ]
+        },
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            6,
+            0,
+            6
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 9.443,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 9.443,
+              "ate": 13.176,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 9.443,
+              "ate": 13.176,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "terra",
+          "origem": [
+            -1,
+            2.5,
+            0.4
+          ],
+          "destino": [
+            -4,
+            0.7,
+            -0.2
+          ],
+          "de": 9.443,
+          "ate": 13.176,
+          "taxa": 38,
+          "tamanho": 0.1,
+          "espalha": 0.5
+        },
+        {
+          "material": "poeira",
+          "origem": [
+            2,
+            0.3,
+            4
+          ],
+          "de": 9.443,
+          "ate": 13.176,
+          "taxa": 9,
+          "tamanho": 0.14
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          13,
+          9,
+          20
+        ],
+        "olha": [
+          0,
+          1.7,
+          1
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 13.176,
+      "fim": 16.929,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "solo-corte",
+          "asset": "corte_terreno",
+          "pos": [
+            0,
+            0,
+            4
+          ],
+          "params": {
+            "progress": 1
+          },
+          "escala": 0.75,
+          "opacidade": 0.27
+        },
+        {
+          "id": "sapata0",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.18,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          },
+          "anim": {
+            "escala": [
+              [
+                13.176,
+                0.08
+              ],
+              [
+                16.929,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "pilar-base0",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.73,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata1",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.18,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          },
+          "anim": {
+            "escala": [
+              [
+                13.176,
+                0.08
+              ],
+              [
+                16.929,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "pilar-base1",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.73,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata2",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.18,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          },
+          "anim": {
+            "escala": [
+              [
+                13.176,
+                0.08
+              ],
+              [
+                16.929,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "pilar-base2",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.73,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata3",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.18,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          },
+          "anim": {
+            "escala": [
+              [
+                13.176,
+                0.08
+              ],
+              [
+                16.929,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "pilar-base3",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.73,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            4,
+            0,
+            7
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 13.176,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 13.176,
+              "ate": 16.929,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 13.176,
+              "ate": 16.929,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -4,
+            0,
+            5
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 13.176,
+              "ate": 16.929
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "concreto",
+          "origem": [
+            1.8,
+            2.5,
+            5.4
+          ],
+          "destino": [
+            1.8,
+            0.5,
+            5.4
+          ],
+          "de": 13.176,
+          "ate": 15.052499999999998,
+          "taxa": 40,
+          "tamanho": 0.1
+        },
+        {
+          "material": "luz",
+          "caminho": [
+            [
+              -1.8,
+              3.8,
+              5.4
+            ],
+            [
+              -1.8,
+              0.6,
+              5.4
+            ],
+            [
+              -3,
+              0.2,
+              5.4
+            ]
+          ],
+          "taxa": 14,
+          "tamanho": 0.15,
+          "velocidade": 3,
+          "de": 13.176,
+          "ate": 16.929
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          11,
+          8,
+          19
+        ],
+        "olha": [
+          0,
+          1.5,
+          4
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 16.929,
+      "fim": 19.875,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "forma0",
+          "asset": "forma",
+          "pos": [
+            -1.1,
+            0,
+            7
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.16,
+              1.8,
+              2.3
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 1,
+          "anim": {
+            "escala": [
+              [
+                16.929,
+                0.1
+              ],
+              [
+                18.843899999999998,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "forma1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0,
+            7
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.16,
+              1.8,
+              2.3
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 1,
+          "anim": {
+            "escala": [
+              [
+                16.929,
+                0.1
+              ],
+              [
+                18.843899999999998,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "forma2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            5.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.3,
+              1.8,
+              0.16
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 1,
+          "anim": {
+            "escala": [
+              [
+                16.929,
+                0.1
+              ],
+              [
+                18.843899999999998,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "forma3",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            8.1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.3,
+              1.8,
+              0.16
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 1,
+          "anim": {
+            "escala": [
+              [
+                16.929,
+                0.1
+              ],
+              [
+                18.843899999999998,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "aco0",
+          "asset": "forma",
+          "pos": [
+            -0.72,
+            0.65,
+            6.3
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.45,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "aco1",
+          "asset": "forma",
+          "pos": [
+            0.72,
+            0.65,
+            6.3
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.45,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "aco2",
+          "asset": "forma",
+          "pos": [
+            -0.72,
+            0.65,
+            7.7
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.45,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "aco3",
+          "asset": "forma",
+          "pos": [
+            0.72,
+            0.65,
+            7.7
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.45,
+              "freq": 0.5
+            }
+          }
+        },
+        {
+          "id": "estribo0",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                0.45,
+                6.3
+              ],
+              [
+                0.72,
+                0.45,
+                6.3
+              ],
+              [
+                0.72,
+                0.45,
+                7.7
+              ],
+              [
+                -0.72,
+                0.45,
+                7.7
+              ],
+              [
+                -0.72,
+                0.45,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        },
+        {
+          "id": "estribo1",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                1,
+                6.3
+              ],
+              [
+                0.72,
+                1,
+                6.3
+              ],
+              [
+                0.72,
+                1,
+                7.7
+              ],
+              [
+                -0.72,
+                1,
+                7.7
+              ],
+              [
+                -0.72,
+                1,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        },
+        {
+          "id": "estribo2",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                1.55,
+                6.3
+              ],
+              [
+                0.72,
+                1.55,
+                6.3
+              ],
+              [
+                0.72,
+                1.55,
+                7.7
+              ],
+              [
+                -0.72,
+                1.55,
+                7.7
+              ],
+              [
+                -0.72,
+                1.55,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            2.6,
+            0,
+            8.5
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 16.929,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 16.929,
+              "ate": 19.875,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 16.929,
+              "ate": 19.875,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -2.4,
+            0,
+            7
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "hammer"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 16.929,
+              "ate": 19.875
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -1,
+            0.2,
+            7
+          ],
+          "de": 16.929,
+          "ate": 19.875,
+          "taxa": 5,
+          "tamanho": 0.07
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          7,
+          5,
+          19
+        ],
+        "olha": [
+          0,
+          1.5,
+          7
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 19.875,
+      "fim": 22.875,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "forma0",
+          "asset": "forma",
+          "pos": [
+            -1.1,
+            0,
+            7
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.16,
+              1.8,
+              2.3
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 0.32
+        },
+        {
+          "id": "forma1",
+          "asset": "forma",
+          "pos": [
+            1.1,
+            0,
+            7
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.16,
+              1.8,
+              2.3
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 0.32
+        },
+        {
+          "id": "forma2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            5.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.3,
+              1.8,
+              0.16
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 0.32
+        },
+        {
+          "id": "forma3",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            8.1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.3,
+              1.8,
+              0.16
+            ],
+            "cor": "#bc874c"
+          },
+          "opacidade": 0.32
+        },
+        {
+          "id": "aco0",
+          "asset": "forma",
+          "pos": [
+            -0.72,
+            0.16,
+            6.3
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          }
+        },
+        {
+          "id": "aco1",
+          "asset": "forma",
+          "pos": [
+            0.72,
+            0.16,
+            6.3
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          }
+        },
+        {
+          "id": "aco2",
+          "asset": "forma",
+          "pos": [
+            -0.72,
+            0.16,
+            7.7
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          }
+        },
+        {
+          "id": "aco3",
+          "asset": "forma",
+          "pos": [
+            0.72,
+            0.16,
+            7.7
+          ],
+          "params": {
+            "tipo": "cilindro",
+            "tamanho": [
+              0.1,
+              2.5,
+              0.1
+            ],
+            "cor": "#4d6170",
+            "brilho": true
+          }
+        },
+        {
+          "id": "estribo0",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                0.45,
+                6.3
+              ],
+              [
+                0.72,
+                0.45,
+                6.3
+              ],
+              [
+                0.72,
+                0.45,
+                7.7
+              ],
+              [
+                -0.72,
+                0.45,
+                7.7
+              ],
+              [
+                -0.72,
+                0.45,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        },
+        {
+          "id": "estribo1",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                1,
+                6.3
+              ],
+              [
+                0.72,
+                1,
+                6.3
+              ],
+              [
+                0.72,
+                1,
+                7.7
+              ],
+              [
+                -0.72,
+                1,
+                7.7
+              ],
+              [
+                -0.72,
+                1,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        },
+        {
+          "id": "estribo2",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -0.72,
+                1.55,
+                6.3
+              ],
+              [
+                0.72,
+                1.55,
+                6.3
+              ],
+              [
+                0.72,
+                1.55,
+                7.7
+              ],
+              [
+                -0.72,
+                1.55,
+                7.7
+              ],
+              [
+                -0.72,
+                1.55,
+                6.3
+              ]
+            ],
+            "cor": "#536774",
+            "raio": 0.045
+          }
+        },
+        {
+          "id": "betoneira",
+          "asset": "betoneira",
+          "pos": [
+            -4,
+            0,
+            1
+          ],
+          "params": {
+            "cab": "#39a7c3",
+            "drum": "#ffc746"
+          },
+          "giro": 180,
+          "escala": 0.7
+        },
+        {
+          "id": "mangueira",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -4,
+                1.1,
+                4
+              ],
+              [
+                0,
+                3.3,
+                7
+              ],
+              [
+                0,
+                1.8,
+                7
+              ]
+            ],
+            "cor": "#384b58",
+            "raio": 0.14
+          }
+        },
+        {
+          "id": "concreto",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.05,
+            7
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.9,
+              1.65,
+              1.9
+            ],
+            "cor": "#a8b8c2"
+          },
+          "anim": {
+            "escala": [
+              [
+                19.875,
+                0.02
+              ],
+              [
+                22.875,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            2.3,
+            0,
+            7
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 19.875,
+              "ate": 22.875
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "concreto",
+          "origem": [
+            0,
+            2.8,
+            7
+          ],
+          "destino": [
+            0,
+            0.55,
+            7
+          ],
+          "de": 19.875,
+          "ate": 22.875,
+          "taxa": 65,
+          "tamanho": 0.12,
+          "dispersao": 0.15,
+          "espalha": 0.6
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          11,
+          7,
+          23
+        ],
+        "olha": [
+          -1.5,
+          1.6,
+          5
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 22.875,
+      "fim": 26.708,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 0.12,
+            "concrete": "#c6cccd"
+          },
+          "etapa": [
+            [
+              22.875,
+              0.12
+            ],
+            [
+              26.708,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "grua",
+          "asset": "guindaste",
+          "pos": [
+            -11,
+            0,
+            -2
+          ],
+          "params": {
+            "height": 18,
+            "jib": 13
+          },
+          "etapa": [
+            [
+              22.875,
+              0.05
+            ],
+            [
+              26.708,
+              0.22
+            ]
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -4,
+            0,
+            7
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "carry",
+              "de": 22.875,
+              "ate": 26.708
+            }
+          ],
+          "movimentos": [
+            {
+              "de": 22.875,
+              "ate": 26.708,
+              "para": [
+                -1,
+                7
+              ],
+              "clip": "carry"
+            }
+          ]
+        },
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            5,
+            0,
+            8
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 22.875,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 22.875,
+              "ate": 26.708,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 22.875,
+              "ate": 26.708,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        }
+      ],
+      "fluxos": [],
+      "textos": [],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            -28,
+            19,
+            42
+          ],
+          "olha": [
+            0,
+            6,
+            0
+          ]
+        },
+        "para": {
+          "pos": [
+            -26,
+            18,
+            40
+          ],
+          "olha": [
+            0,
+            6,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "inicio": 26.708,
+      "fim": 32.2,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 0.25,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "mangueira-agua",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                3,
+                4.08,
+                2
+              ],
+              [
+                3,
+                5,
+                2
+              ],
+              [
+                1,
+                5,
+                2
+              ]
+            ],
+            "cor": "#318cc0",
+            "raio": 0.09
+          }
+        },
+        {
+          "id": "umidade",
+          "asset": "forma",
+          "pos": [
+            0,
+            4.025,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4,
+              0.025,
+              3
+            ],
+            "cor": "#8fc9de"
+          },
+          "opacidade": 0.28,
+          "anim": {
+            "escala": [
+              [
+                26.708,
+                0.05
+              ],
+              [
+                32.2,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            2.7,
+            4.02,
+            2.8
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 26.708,
+              "ate": 32.2
+            }
+          ]
+        },
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            4.2,
+            4.02,
+            3.8
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 26.708,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 26.708,
+              "ate": 32.2,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 26.708,
+              "ate": 32.2,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            1,
+            5,
+            2
+          ],
+          "destino": [
+            -1,
+            4.06,
+            2
+          ],
+          "de": 26.708,
+          "ate": 32.2,
+          "taxa": 70,
+          "tamanho": 0.06,
+          "dispersao": 0.3,
+          "espalha": 1.2
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          9,
+          10,
+          18
+        ],
+        "olha": [
+          1.8,
+          4.4,
+          2.8
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 32.2,
+      "fim": 35.36,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 0.25,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "mangueira-agua",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                3,
+                4.08,
+                2
+              ],
+              [
+                3,
+                5,
+                2
+              ],
+              [
+                1,
+                5,
+                2
+              ]
+            ],
+            "cor": "#318cc0",
+            "raio": 0.09
+          }
+        },
+        {
+          "id": "umidade",
+          "asset": "forma",
+          "pos": [
+            0,
+            4.025,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4,
+              0.025,
+              3
+            ],
+            "cor": "#8fc9de"
+          },
+          "opacidade": 0.28
+        },
+        {
+          "id": "protecao",
+          "asset": "forma",
+          "pos": [
+            0,
+            4.06,
+            1.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4.5,
+              0.035,
+              3.2
+            ],
+            "cor": "#b7e1e7"
+          },
+          "opacidade": 0.48,
+          "anim": {
+            "escala": [
+              [
+                32.2,
+                0.05
+              ],
+              [
+                35.36,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            2.7,
+            4.02,
+            2.8
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 32.2,
+              "ate": 35.36
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "origem": [
+            1,
+            5,
+            2
+          ],
+          "destino": [
+            -1,
+            4.06,
+            2
+          ],
+          "de": 32.2,
+          "ate": 35.36,
+          "taxa": 55,
+          "tamanho": 0.06,
+          "dispersao": 0.3,
+          "espalha": 1.2
+        }
+      ],
+      "textos": [
+        {
+          "texto": "CURA DO CONCRETO",
+          "de": 32.2,
+          "ate": 35.36,
+          "estilo": "destaque"
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          -4,
+          11,
+          15
+        ],
+        "olha": [
+          1.2,
+          4.3,
+          2.5
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 35.36,
+      "fim": 39.607,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "divisoria",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.55,
+            3.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4.5,
+              3,
+              0.24
+            ],
+            "cor": "#d67a4c"
+          },
+          "anim": {
+            "escala": [
+              [
+                35.36,
+                0.04
+              ],
+              [
+                39.607,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "agua",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -2,
+                0.5,
+                4.1
+              ],
+              [
+                -2,
+                2.5,
+                4.1
+              ],
+              [
+                1,
+                2.5,
+                4.1
+              ]
+            ],
+            "cor": "#278ec9",
+            "raio": 0.1
+          },
+          "opacidade": 0.5,
+          "aparece": 35.61
+        },
+        {
+          "id": "fio",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                2,
+                0.5,
+                4.1
+              ],
+              [
+                2,
+                2.7,
+                4.1
+              ],
+              [
+                0.3,
+                2.7,
+                4.1
+              ]
+            ],
+            "cor": "#f9bd3b",
+            "raio": 0.055
+          },
+          "aparece": 36.01
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -3,
+            0,
+            4.7
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "hammer"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 35.36,
+              "ate": 39.607
+            }
+          ]
+        },
+        {
+          "id": "engenheira",
+          "preset": "engenheira",
+          "pos": [
+            3.6,
+            0,
+            6.1
+          ],
+          "giro": -20,
+          "acoes": [
+            {
+              "clip": "read_clipboard",
+              "de": 35.36,
+              "ate": 39.607
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -2,
+              0.5,
+              4.1
+            ],
+            [
+              -2,
+              2.5,
+              4.1
+            ],
+            [
+              1,
+              2.5,
+              4.1
+            ]
+          ],
+          "taxa": 22,
+          "tamanho": 0.07,
+          "velocidade": 2,
+          "de": 35.36,
+          "ate": 39.607
+        },
+        {
+          "material": "eletricidade",
+          "caminho": [
+            [
+              2,
+              0.5,
+              4.1
+            ],
+            [
+              2,
+              2.7,
+              4.1
+            ],
+            [
+              0.3,
+              2.7,
+              4.1
+            ]
+          ],
+          "taxa": 14,
+          "tamanho": 0.065,
+          "velocidade": 3,
+          "de": 35.36,
+          "ate": 39.607
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          8,
+          5,
+          16
+        ],
+        "olha": [
+          0,
+          1.8,
+          3.7
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 39.607,
+      "fim": 45.455,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "vedacao",
+          "asset": "forma",
+          "pos": [
+            3.5,
+            0.55,
+            4.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              4.5,
+              3,
+              0.26
+            ],
+            "cor": "#d77e50"
+          },
+          "anim": {
+            "escala": [
+              [
+                39.607,
+                0.08
+              ],
+              [
+                43.1158,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "tijolos",
+          "asset": "pilha_tijolos",
+          "pos": [
+            1,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "bloco",
+          "asset": "forma",
+          "pos": [
+            2.8,
+            3.55,
+            4.8
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.7,
+              0.3,
+              0.26
+            ],
+            "cor": "#c46940"
+          },
+          "aparece": 43.1158
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            6,
+            0,
+            7
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 39.607,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 39.607,
+              "ate": 45.455,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 39.607,
+              "ate": 45.455,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            1.2,
+            0,
+            5.8
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "hammer"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "hammer",
+              "de": 39.607,
+              "ate": 45.455
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "luz",
+          "caminho": [
+            [
+              2.6,
+              3.4,
+              4.7
+            ],
+            [
+              7.45,
+              3.4,
+              4.7
+            ],
+            [
+              7.45,
+              0.3,
+              4.7
+            ]
+          ],
+          "taxa": 16,
+          "tamanho": 0.13,
+          "velocidade": 4,
+          "de": 39.607,
+          "ate": 45.455
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          13,
+          5.5,
+          19
+        ],
+        "olha": [
+          4.5,
+          1.9,
+          4.7
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 45.455,
+      "fim": 48.536,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "parede0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.55,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          },
+          "aparece": 45.455,
+          "anim": {
+            "escala": [
+              [
+                45.455,
+                0.03
+              ],
+              [
+                46.754999999999995,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela0-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 45.805,
+          "anim": {
+            "escala": [
+              [
+                45.805,
+                0.1
+              ],
+              [
+                46.955,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela0-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 45.805,
+          "anim": {
+            "escala": [
+              [
+                45.805,
+                0.1
+              ],
+              [
+                46.955,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "parede1",
+          "asset": "forma",
+          "pos": [
+            0,
+            3.75,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          },
+          "aparece": 45.94796,
+          "anim": {
+            "escala": [
+              [
+                45.94796,
+                0.03
+              ],
+              [
+                47.24796,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela1-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 46.29796,
+          "anim": {
+            "escala": [
+              [
+                46.29796,
+                0.1
+              ],
+              [
+                47.44796,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela1-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 46.29796,
+          "anim": {
+            "escala": [
+              [
+                46.29796,
+                0.1
+              ],
+              [
+                47.44796,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "parede2",
+          "asset": "forma",
+          "pos": [
+            0,
+            6.95,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          },
+          "aparece": 46.44092,
+          "anim": {
+            "escala": [
+              [
+                46.44092,
+                0.03
+              ],
+              [
+                47.740919999999996,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela2-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 46.79092,
+          "anim": {
+            "escala": [
+              [
+                46.79092,
+                0.1
+              ],
+              [
+                47.94092,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela2-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 46.79092,
+          "anim": {
+            "escala": [
+              [
+                46.79092,
+                0.1
+              ],
+              [
+                47.94092,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "parede3",
+          "asset": "forma",
+          "pos": [
+            0,
+            10.150000000000002,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          },
+          "aparece": 46.93388,
+          "anim": {
+            "escala": [
+              [
+                46.93388,
+                0.03
+              ],
+              [
+                48.23388,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela3-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 47.28388,
+          "anim": {
+            "escala": [
+              [
+                47.28388,
+                0.1
+              ],
+              [
+                48.43388,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "janela3-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          },
+          "aparece": 47.28388,
+          "anim": {
+            "escala": [
+              [
+                47.28388,
+                0.1
+              ],
+              [
+                48.43388,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "parede-lateral",
+          "asset": "forma",
+          "pos": [
+            -7.55,
+            0.5,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.3,
+              12.8,
+              10
+            ],
+            "cor": "#e6b885"
+          },
+          "aparece": 45.855
+        },
+        {
+          "id": "porta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.5,
+            5.3
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.8,
+              2.2,
+              0.18
+            ],
+            "cor": "#26758c"
+          },
+          "aparece": 46.455
+        },
+        {
+          "id": "degrau1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            6.1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.4,
+              0.25,
+              1.4
+            ],
+            "cor": "#c7ced0"
+          }
+        },
+        {
+          "id": "degrau2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.25,
+            5.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.2,
+              0.25,
+              0.8
+            ],
+            "cor": "#c7ced0"
+          }
+        },
+        {
+          "id": "rolo-pintura",
+          "asset": "forma",
+          "pos": [
+            4,
+            1.2,
+            5.5
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.7,
+              0.15,
+              0.2
+            ],
+            "cor": "#eaf1e4"
+          },
+          "anim": {
+            "oscila": {
+              "eixo": "y",
+              "amp": 0.65,
+              "freq": 0.8
+            }
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            4,
+            0,
+            6.4
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 45.455,
+              "ate": 48.536
+            }
+          ]
+        },
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            -4,
+            0,
+            8
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 45.455,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 45.455,
+              "ate": 48.536,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 45.455,
+              "ate": 48.536,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        }
+      ],
+      "fluxos": [],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          21,
+          16,
+          40
+        ],
+        "olha": [
+          0,
+          6.2,
+          0
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 48.536,
+      "fim": 51.482,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "parede0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.55,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela0-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela0-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede1",
+          "asset": "forma",
+          "pos": [
+            0,
+            3.75,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela1-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela1-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede2",
+          "asset": "forma",
+          "pos": [
+            0,
+            6.95,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela2-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela2-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede3",
+          "asset": "forma",
+          "pos": [
+            0,
+            10.150000000000002,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela3-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela3-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede-lateral",
+          "asset": "forma",
+          "pos": [
+            -7.55,
+            0.5,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.3,
+              12.8,
+              10
+            ],
+            "cor": "#e6b885"
+          }
+        },
+        {
+          "id": "porta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.5,
+            5.3
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.8,
+              2.2,
+              0.18
+            ],
+            "cor": "#26758c"
+          }
+        },
+        {
+          "id": "degrau1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            6.1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.4,
+              0.25,
+              1.4
+            ],
+            "cor": "#c7ced0"
+          }
+        },
+        {
+          "id": "degrau2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.25,
+            5.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.2,
+              0.25,
+              0.8
+            ],
+            "cor": "#c7ced0"
+          }
+        },
+        {
+          "id": "teste-agua",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                -1,
+                0,
+                8.2
+              ],
+              [
+                -1,
+                1.6,
+                8.2
+              ],
+              [
+                0.5,
+                1.6,
+                8.2
+              ],
+              [
+                0.5,
+                1.2,
+                8.2
+              ]
+            ],
+            "cor": "#2698ce",
+            "raio": 0.1
+          },
+          "opacidade": 0.5
+        },
+        {
+          "id": "teste-fio",
+          "asset": "tubo",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "pontos": [
+              [
+                1,
+                0,
+                8.2
+              ],
+              [
+                1,
+                2.5,
+                8.2
+              ],
+              [
+                0,
+                2.5,
+                8.2
+              ]
+            ],
+            "cor": "#eab73c",
+            "raio": 0.055
+          }
+        },
+        {
+          "id": "lampada",
+          "asset": "forma",
+          "pos": [
+            0,
+            2.35,
+            8.2
+          ],
+          "params": {
+            "tipo": "esfera",
+            "tamanho": [
+              0.35,
+              0.35,
+              0.35
+            ],
+            "cor": "#fff1a8",
+            "emissivo": true
+          },
+          "aparece": 49.5671
+        }
+      ],
+      "personagens": [
+        {
+          "id": "engenheira",
+          "preset": "engenheira",
+          "pos": [
+            2,
+            0,
+            9
+          ],
+          "giro": -20,
+          "acoes": [
+            {
+              "clip": "read_clipboard",
+              "de": 48.536,
+              "ate": 51.482
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -2,
+            0,
+            9
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "crouch",
+              "de": 48.536,
+              "ate": 51.482
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "agua",
+          "caminho": [
+            [
+              -1,
+              0.1,
+              8.2
+            ],
+            [
+              -1,
+              1.6,
+              8.2
+            ],
+            [
+              0.5,
+              1.6,
+              8.2
+            ],
+            [
+              0.5,
+              1.2,
+              8.2
+            ]
+          ],
+          "taxa": 24,
+          "tamanho": 0.065,
+          "velocidade": 2,
+          "de": 48.536,
+          "ate": 51.482
+        },
+        {
+          "material": "eletricidade",
+          "caminho": [
+            [
+              1,
+              0.1,
+              8.2
+            ],
+            [
+              1,
+              2.5,
+              8.2
+            ],
+            [
+              0,
+              2.5,
+              8.2
+            ]
+          ],
+          "taxa": 14,
+          "tamanho": 0.07,
+          "velocidade": 3,
+          "de": 48.536,
+          "ate": 51.482
+        }
+      ],
+      "textos": [],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          5.5,
+          4.5,
+          19
+        ],
+        "olha": [
+          0,
+          1.6,
+          8.2
+        ],
+        "fov": 44
+      }
+    },
+    {
+      "inicio": 51.482,
+      "fim": 54.482,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "solo-corte",
+          "asset": "corte_terreno",
+          "pos": [
+            0,
+            0,
+            4
+          ],
+          "params": {
+            "progress": 1
+          },
+          "escala": 0.75,
+          "opacidade": 0.27
+        },
+        {
+          "id": "sapata0",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.18,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          }
+        },
+        {
+          "id": "pilar-base0",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.73,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata1",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.18,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          }
+        },
+        {
+          "id": "pilar-base1",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.73,
+            2.6
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata2",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.18,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          }
+        },
+        {
+          "id": "pilar-base2",
+          "asset": "forma",
+          "pos": [
+            -1.8,
+            0.73,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        },
+        {
+          "id": "sapata3",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.18,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.7,
+              0.55,
+              1.6
+            ],
+            "cor": "#bbc6cd"
+          }
+        },
+        {
+          "id": "pilar-base3",
+          "asset": "forma",
+          "pos": [
+            1.8,
+            0.73,
+            5.4
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.45,
+              2.3,
+              0.45
+            ],
+            "cor": "#b8c3ca"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            4,
+            0,
+            7
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 51.482,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 51.482,
+              "ate": 54.482,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 51.482,
+              "ate": 54.482,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -3.8,
+            0,
+            6
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "point",
+              "de": 51.482,
+              "ate": 54.482
+            }
+          ]
+        }
+      ],
+      "fluxos": [
+        {
+          "material": "luz",
+          "caminho": [
+            [
+              1.8,
+              4,
+              5.4
+            ],
+            [
+              1.8,
+              0.7,
+              5.4
+            ],
+            [
+              3,
+              0.3,
+              5.4
+            ]
+          ],
+          "taxa": 22,
+          "tamanho": 0.18,
+          "velocidade": 3,
+          "de": 51.482,
+          "ate": 54.482
+        }
+      ],
+      "textos": [
+        {
+          "texto": "DA LAJE AO SOLO",
+          "de": 51.482,
+          "ate": 54.482,
+          "estilo": "destaque"
+        }
+      ],
+      "camera": {
+        "tipo": "travelling",
+        "de": {
+          "pos": [
+            10,
+            7,
+            18
+          ],
+          "olha": [
+            0,
+            1.5,
+            4
+          ]
+        },
+        "para": {
+          "pos": [
+            8,
+            6,
+            16
+          ],
+          "olha": [
+            0,
+            1.3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "inicio": 54.482,
+      "fim": 60,
+      "objetos": [
+        {
+          "id": "rua",
+          "asset": "rua_reta",
+          "pos": [
+            0,
+            0,
+            -17
+          ],
+          "params": {
+            "length": 42,
+            "lanes": 2
+          },
+          "giro": 90
+        },
+        {
+          "id": "casa-vizinha",
+          "asset": "casa_simples",
+          "pos": [
+            -14,
+            0,
+            -11
+          ],
+          "params": {},
+          "variante": "azul"
+        },
+        {
+          "id": "arvore",
+          "asset": "arvore_redonda",
+          "pos": [
+            12,
+            0,
+            -11
+          ],
+          "params": {
+            "height": 6,
+            "seed": 4
+          }
+        },
+        {
+          "id": "barreira",
+          "asset": "barreira",
+          "pos": [
+            -8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "cone",
+          "asset": "cone",
+          "pos": [
+            8,
+            0,
+            7
+          ],
+          "params": {}
+        },
+        {
+          "id": "predio",
+          "asset": "predio_estrutura",
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "floors": 4,
+            "progress": 1,
+            "concrete": "#c6cccd"
+          }
+        },
+        {
+          "id": "parede0",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.55,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela0-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela0-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            1.25,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede1",
+          "asset": "forma",
+          "pos": [
+            0,
+            3.75,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela1-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela1-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            4.45,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede2",
+          "asset": "forma",
+          "pos": [
+            0,
+            6.95,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela2-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela2-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            7.65,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede3",
+          "asset": "forma",
+          "pos": [
+            0,
+            10.150000000000002,
+            5.05
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              15,
+              3.05,
+              0.27
+            ],
+            "cor": "#f3d5a7"
+          }
+        },
+        {
+          "id": "janela3-0",
+          "asset": "forma",
+          "pos": [
+            -4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "janela3-1",
+          "asset": "forma",
+          "pos": [
+            4.4,
+            10.850000000000001,
+            5.26
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.9,
+              1.55,
+              0.14
+            ],
+            "cor": "#56b9d8"
+          }
+        },
+        {
+          "id": "parede-lateral",
+          "asset": "forma",
+          "pos": [
+            -7.55,
+            0.5,
+            0
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              0.3,
+              12.8,
+              10
+            ],
+            "cor": "#e6b885"
+          }
+        },
+        {
+          "id": "porta",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.5,
+            5.3
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              1.8,
+              2.2,
+              0.18
+            ],
+            "cor": "#26758c"
+          }
+        },
+        {
+          "id": "degrau1",
+          "asset": "forma",
+          "pos": [
+            0,
+            0,
+            6.1
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.4,
+              0.25,
+              1.4
+            ],
+            "cor": "#c7ced0"
+          }
+        },
+        {
+          "id": "degrau2",
+          "asset": "forma",
+          "pos": [
+            0,
+            0.25,
+            5.9
+          ],
+          "params": {
+            "tipo": "caixa",
+            "tamanho": [
+              2.2,
+              0.25,
+              0.8
+            ],
+            "cor": "#c7ced0"
+          }
+        }
+      ],
+      "personagens": [
+        {
+          "id": "guia",
+          "preset": "construtor",
+          "pos": [
+            0,
+            0,
+            9
+          ],
+          "giro": 0,
+          "viraPara": [
+            {
+              "em": 54.482,
+              "alvo": "camera"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "wave",
+              "de": 54.482,
+              "ate": 60,
+              "expressao": "happy"
+            },
+            {
+              "clip": "talk",
+              "de": 54.482,
+              "ate": 60,
+              "fala": true,
+              "camada": 1,
+              "mascara": [
+                "head",
+                "face",
+                "armL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ajudante",
+          "preset": "servente",
+          "pos": [
+            -1.5,
+            0,
+            8
+          ],
+          "giro": 0,
+          "overrides": {
+            "held": {
+              "R": "none"
+            }
+          },
+          "acoes": [
+            {
+              "clip": "cheer",
+              "de": 54.482,
+              "ate": 60
+            }
+          ]
+        },
+        {
+          "id": "moradora",
+          "preset": "mulher",
+          "pos": [
+            1.2,
+            0,
+            7.8
+          ],
+          "movimentos": [
+            {
+              "de": 54.482,
+              "ate": 60,
+              "para": [
+                2,
+                7.8
+              ],
+              "clip": "walk"
+            }
+          ]
+        }
+      ],
+      "fluxos": [],
+      "textos": [
+        {
+          "texto": "Qual etapa você gostaria de ver por dentro?",
+          "de": 54.482,
+          "ate": 60,
+          "estilo": "pergunta"
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          0.8,
+          3.2,
+          18
+        ],
+        "olha": [
+          0.2,
+          1.3,
+          8
+        ],
+        "fov": 44
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "n": 1,
+  "texto": "Olá!",
+  "inicio": 0,
+  "fim": 0.42
+ },
+ {
+  "n": 2,
+  "texto": "Este é um teste de voz.",
+  "inicio": 0.7,
+  "fim": 2.46
+ },
+ {
+  "n": 3,
+  "texto": "Se você está me ouvindo, está tudo certo.",
+  "inicio": 3.18,
+  "fim": 5.3
+ }
+]

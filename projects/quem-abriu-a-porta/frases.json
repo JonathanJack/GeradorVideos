@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "texto": "A luz acabou.",
+  "inicio": 0,
+  "fim": 1.022
+ },
+ {
+  "n": 2,
+  "texto": "Se essa porta abrir enquanto você estiver no quarto, será que dá pra ouvir?",
+  "inicio": 1.254,
+  "fim": 5.004
+ },
+ {
+  "n": 3,
+  "texto": "Daqui da sala parece que sim.",
+  "inicio": 5.364,
+  "fim": 7.024
+ },
+ {
+  "n": 4,
+  "texto": "Mas anda até o quarto e escuta de novo.",
+  "inicio": 7.384,
+  "fim": 9.973
+ },
+ {
+  "n": 5,
+  "texto": "Você pega uma lata vazia, joga duas moedas dentro e dá uma sacudida.",
+  "inicio": 10.24,
+  "fim": 15.023
+ },
+ {
+  "n": 6,
+  "texto": "O som chega longe.",
+  "inicio": 15.255,
+  "fim": 16.451
+ },
+ {
+  "n": 7,
+  "texto": "Então você pendura a lata do lado do batente e testa.",
+  "inicio": 16.498,
+  "fim": 20.108
+ },
+ {
+  "n": 8,
+  "texto": "A porta abre, a lata continua parada e as moedas nem saem do lugar.",
+  "inicio": 20.294,
+  "fim": 25.472
+ },
+ {
+  "n": 9,
+  "texto": "Olha de cima.",
+  "inicio": 25.774,
+  "fim": 26.54
+ },
+ {
+  "n": 10,
+  "texto": "Faltou só um pouquinho pra borda encostar nela.",
+  "inicio": 26.621,
+  "fim": 29.118
+ },
+ {
+  "n": 11,
+  "texto": "Você muda o barbante de posição e deixa a lata bem onde a porta passa.",
+  "inicio": 29.385,
+  "fim": 33.703
+ },
+ {
+  "n": 12,
+  "texto": "Agora a borda dá um toque, a lata balança e as duas moedas batem no metal.",
+  "inicio": 34.191,
+  "fim": 39.973
+ },
+ {
+  "n": 13,
+  "texto": "Mas o teste que interessa é lá do quarto, com a chuva caindo.",
+  "inicio": 40.333,
+  "fim": 44.048
+ },
+ {
+  "n": 14,
+  "texto": "A porta mal abriu um palmo e você já virou pra olhar.",
+  "inicio": 44.466,
+  "fim": 48.39
+ }
+]

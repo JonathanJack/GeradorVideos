@@ -1,0 +1,26 @@
+﻿{
+  "ok": true,
+  "erros": [],
+  "avisos": [
+    "Cena 1 (0–4s): 139 objetos; muitos objetos deixam o render lento.",
+    "Cena 2 (4–8s): 137 objetos; muitos objetos deixam o render lento.",
+    "Cena 3 (8–12s): 85 objetos; muitos objetos deixam o render lento.",
+    "Cena 4 (12–15s): 102 objetos; muitos objetos deixam o render lento.",
+    "Cena 5 (15–17.8s): 102 objetos; muitos objetos deixam o render lento.",
+    "Cena 6 (17.8–20s): 103 objetos; muitos objetos deixam o render lento.",
+    "Cena 7 (20–22s): 103 objetos; muitos objetos deixam o render lento.",
+    "Cena 8 (22–25.85s): 119 objetos; muitos objetos deixam o render lento.",
+    "Cena 9 (25.85–29.32s): 118 objetos; muitos objetos deixam o render lento.",
+    "Cena 10 (29.32–33s): 119 objetos; muitos objetos deixam o render lento.",
+    "Cena 11 (33–36.55s): 119 objetos; muitos objetos deixam o render lento.",
+    "Cena 12 (36.55–39.32s): 126 objetos; muitos objetos deixam o render lento.",
+    "Cena 13 (39.32–42s): 143 objetos; muitos objetos deixam o render lento.",
+    "Cena 14 (42–45.9s): 129 objetos; muitos objetos deixam o render lento.",
+    "Cena 15 (45.9–49s): 146 objetos; muitos objetos deixam o render lento.",
+    "Cena 16 (49–52s): 146 objetos; muitos objetos deixam o render lento.",
+    "Cena 17 (52–56.12s): 147 objetos; muitos objetos deixam o render lento.",
+    "Cena 18 (56.12–60s): 147 objetos; muitos objetos deixam o render lento.",
+    "Gancho: a primeira cena não tem texto na tela nos primeiros 3 s (título/pergunta que prende).",
+    "Final: a última cena não tem a pergunta para comentar na tela (texto com \"?\")."
+  ]
+}

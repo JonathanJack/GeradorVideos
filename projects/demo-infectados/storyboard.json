@@ -1,0 +1,302 @@
+{
+  "versao": 1,
+  "titulo": "Ensaio de perseguicao",
+  "formato": {
+    "largura": 540,
+    "altura": 960,
+    "fps": 8
+  },
+  "duracao": 8,
+  "ambiente": {
+    "fundo": "campo",
+    "chao": "grama"
+  },
+  "qualidade": "basica",
+  "legendas": {
+    "ativo": false
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 4,
+      "objetos": [
+        {
+          "id": "casa",
+          "asset": "casa_simples",
+          "pos": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "id": "barricada",
+          "asset": "barricada_madeira",
+          "pos": [
+            -4,
+            0,
+            -3
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "sobrevivente",
+          "preset": "sobrevivente_mochila",
+          "pos": [
+            0,
+            0,
+            2
+          ],
+          "movimentos": [
+            {
+              "de": 0,
+              "ate": 4,
+              "para": [
+                4,
+                2
+              ],
+              "clip": "run"
+            }
+          ]
+        },
+        {
+          "id": "z0",
+          "preset": "zumbi_civil",
+          "pos": [
+            -3,
+            0,
+            2
+          ],
+          "movimentos": [
+            {
+              "de": 0,
+              "ate": 4,
+              "para": [
+                1,
+                2
+              ],
+              "clip": "perseguir"
+            }
+          ]
+        },
+        {
+          "id": "z1",
+          "preset": "zumbi_trabalhador",
+          "pos": [
+            -3.75,
+            0,
+            1.3
+          ],
+          "movimentos": [
+            {
+              "de": 0,
+              "ate": 4,
+              "para": [
+                0.25,
+                1.3
+              ],
+              "clip": "perseguir"
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "preset": "zumbi_casaco",
+          "pos": [
+            -4.5,
+            0,
+            0.6000000000000001
+          ],
+          "movimentos": [
+            {
+              "de": 0,
+              "ate": 4,
+              "para": [
+                -0.5,
+                0.6000000000000001
+              ],
+              "clip": "cambalear"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          1,
+          3,
+          13
+        ],
+        "olha": [
+          0,
+          1,
+          0
+        ],
+        "fov": 45
+      },
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            -2,
+            0.1,
+            2
+          ],
+          "destino": [
+            2,
+            1,
+            2
+          ],
+          "de": 0,
+          "ate": 4,
+          "taxa": 1,
+          "tamanho": 0.08
+        }
+      ]
+    },
+    {
+      "inicio": 4,
+      "fim": 8,
+      "objetos": [
+        {
+          "id": "casa",
+          "asset": "casa_simples",
+          "pos": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "id": "barricada",
+          "asset": "barricada_madeira",
+          "pos": [
+            -4,
+            0,
+            -3
+          ]
+        }
+      ],
+      "personagens": [
+        {
+          "id": "sobrevivente",
+          "preset": "sobrevivente_mochila",
+          "pos": [
+            4,
+            0,
+            2
+          ],
+          "giro": 270,
+          "acoes": [
+            {
+              "clip": "surprised",
+              "de": 4,
+              "ate": 8
+            }
+          ]
+        },
+        {
+          "id": "z0",
+          "preset": "zumbi_civil",
+          "pos": [
+            1,
+            0,
+            2
+          ],
+          "giro": 90,
+          "movimentos": [
+            {
+              "de": 4,
+              "ate": 5,
+              "para": [
+                2.4,
+                2
+              ],
+              "clip": "perseguir"
+            }
+          ],
+          "acoes": [
+            {
+              "clip": "ataque_zumbi",
+              "de": 5,
+              "ate": 6.4
+            },
+            {
+              "clip": "cair",
+              "de": 6.4,
+              "ate": 8
+            }
+          ]
+        },
+        {
+          "id": "z1",
+          "preset": "zumbi_trabalhador",
+          "pos": [
+            0.25,
+            0,
+            1.3
+          ],
+          "giro": 90,
+          "acoes": [
+            {
+              "clip": "cambalear",
+              "de": 4,
+              "ate": 8
+            }
+          ]
+        },
+        {
+          "id": "z2",
+          "preset": "zumbi_casaco",
+          "pos": [
+            -0.5,
+            0,
+            0.6
+          ],
+          "giro": 90,
+          "acoes": [
+            {
+              "clip": "cambalear",
+              "de": 4,
+              "ate": 8
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "tipo": "fixa",
+        "pos": [
+          1.5,
+          3,
+          15
+        ],
+        "olha": [
+          1.2,
+          1,
+          1
+        ],
+        "fov": 48
+      },
+      "fluxos": [
+        {
+          "material": "poeira",
+          "origem": [
+            2.5,
+            0.1,
+            2
+          ],
+          "destino": [
+            3,
+            0.7,
+            2
+          ],
+          "de": 6.5,
+          "ate": 7.8,
+          "taxa": 1,
+          "tamanho": 0.08
+        }
+      ]
+    }
+  ]
+}

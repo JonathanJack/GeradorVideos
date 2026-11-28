@@ -1,0 +1,26 @@
+# Plano de animação — Cadê a borracha do pneu careca?
+
+Tempos do áudio final em frases.json. As partículas são ampliadas para visualização. O percurso até o rio é um caminho possível; não representa o destino de toda a borracha. O corte da drenagem é uma simplificação espacial.
+
+| Frase e tempo | A ideia vira | O que se move | O que flui | O que se transforma | Quem faz | Cenário e plano |
+|---|---|---|---|---|---|---|
+| 1. 0.00–2.78 s: Se o pneu ficou careca, cadê a borracha que sumiu? | dois pneus, um com sulcos e outro liso | fragmentos se afastam do contato | resíduos pretos junto ao pneu | fragmentos aparecem depois de dois segundos | narrador externo | rua urbana; comparação frontal em três quartos |
+| 2. 3.52–6.50 s: Ela se soltou em partículas enquanto você rodava. | pneu em uso | carro atravessa a rua com rodas girando | resíduos ficam no trajeto | rastro cresce atrás do contato | motorista e pedestre | plano baixo lateral, aproximação da roda |
+| 3. 7.20–10.18 s: O atrito com o asfalto desgasta a superfície do pneu. | atrito no contato | roda gira e raios evidenciam o giro | fragmentos saem do contato com o asfalto | novos fragmentos aparecem | observador aponta | close baixo do pneu e pista |
+| 4. 10.74–13.38 s: A borracha é arrancada aos poucos, a cada viagem. | perda gradual de material | aro gira e fragmentos seguem pela pista | resíduos pretos se separam da borracha | pequenos fragmentos são revelados | observador agachado | macro do contato, novo ângulo |
+| 5. 14.06–16.86 s: Aqui, ampliamos esses pedacinhos para você enxergar. | ampliação didática | câmera se aproxima do fragmento | resíduos menores continuam passando | partícula protagonista aumenta visualmente | narrador externo | macro sobre asfalto claro |
+| 6. 17.58–19.76 s: Eles também se misturam à poeira da rua. | mistura com poeira | protagonista desliza entre grãos | resíduos pretos e poeira se cruzam | mistura fica visível | observador agachado | pista e sarjeta, plano de detalhe |
+| 7. 20.38–22.64 s: Parte fica na pista e no solo ao redor. | resíduos na pista e solo | fragmentos alcançam borda e gramado | parte segue para o solo lateral | resíduos se acumulam na borda | pedestre olha para baixo | lateral da rua, plano baixo |
+| 8. 23.34–25.48 s: Uma fração também pode ir para o ar. | fração no ar | pedestre caminha e carro passa | poeira sobe a partir do contato | nuvem de resíduos aparece | pedestre | plano baixo voltado à rua e céu |
+| 9. 26.10–27.94 s: Mas o que acontece quando chove? | chegada da chuva | gotas caem e carro continua rodando | chuva e água iniciam escoamento | película molhada e poças surgem | pedestre | rua chuvosa, plano baixo com brilho |
+| 10. 27.94–32.46 s: A água escorre pelo asfalto e pode carregar parte dessas partículas. | parte é carregada | partícula se desloca na lâmina de água | água e resíduos percorrem asfalto | poças e faixas úmidas se revelam | narrador externo | macro rente ao chão molhado |
+| 11. 33.02–35.28 s: A água segue o caminho mais baixo da rua. | água busca o ponto mais baixo | protagonista vai até a sarjeta | água segue a borda da rua | caminho molhado se completa | pedestre ao fundo | travelling baixo até o meio-fio |
+| 12. 35.98–37.98 s: Vamos seguir uma delas pela sarjeta. | seguir a partícula | protagonista avança pela sarjeta | água e resíduos a acompanham | pontos de brilho mudam com a câmera | narrador externo | travelling que acompanha o fragmento |
+| 13. 38.60–40.92 s: Ela passa pelo bueiro e entra na drenagem. | entrada pelo bueiro | fragmento avança sob a grade | água e partículas entram na abertura | fragmento some atrás da grade | observador agachado | close do bueiro e corte para drenagem |
+| 14. 41.66–45.66 s: Se essa rede deságua em um rio, partículas podem chegar junto com a água. | possível ligação da rede ao rio | mesmo fragmento atravessa cano em corte | água e resíduos percorrem o tubo | transparência revela o caminho interno | observador aponta | corte didático da drenagem urbana |
+| 15. 46.26–47.80 s: Esse é um dos caminhos possíveis. | um dos caminhos possíveis | fragmento sai do cano e flutua na água | água segue ao canal | revelação gradual da margem | narrador externo | saída de drenagem perto do rio |
+| 16. 48.54–50.40 s: Nem toda a borracha chega aos rios. | nem todas as partículas chegam aos rios | carro segue e pedestre caminha | resíduos permanecem no solo e ar | novos resíduos ficam na borda | pedestre | volta breve à rua e solo |
+| 17. 51.18–53.94 s: O pneu perde material, e ele se espalha pelo ambiente. | material disperso no ambiente | carro afasta e partículas seguem destinos diferentes | resíduos no ar, pista e drenagem | rastro mostra dispersão | pedestre | plano geral urbano |
+| 18. 54.46–58.20 s: Antes de ver o vídeo, onde você achava que essa borracha ia parar? | rio e pergunta final | partícula deriva; câmera sobe revelando o rio | corrente de água continua em movimento | revelação do rio e painel da pergunta | guia e pedestre na margem | plano baixo para grande plano do rio |
+
+Limites do pack: anim.pos está indisponível; são usados movimentos XZ, rotação, escala, oscilação, aparecimento e fluxos nativos. Brilho e reflexo de ambiente em película/poças representam o asfalto molhado; não há reflexo espelhado de veículos. Nenhuma alteração em engine/ ou assets/.

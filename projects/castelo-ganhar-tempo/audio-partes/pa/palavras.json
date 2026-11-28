@@ -1,0 +1,52 @@
+[
+ {
+  "palavra": "Uma",
+  "inicio": 0,
+  "fim": 0.186
+ },
+ {
+  "palavra": "pá",
+  "inicio": 0.244,
+  "fim": 0.372
+ },
+ {
+  "palavra": "corta",
+  "inicio": 0.43,
+  "fim": 0.697
+ },
+ {
+  "palavra": "a",
+  "inicio": 0.72,
+  "fim": 0.743
+ },
+ {
+  "palavra": "terra.",
+  "inicio": 0.813,
+  "fim": 1.184
+ },
+ {
+  "palavra": "O",
+  "inicio": 1.428,
+  "fim": 1.498
+ },
+ {
+  "palavra": "torrão",
+  "inicio": 1.579,
+  "fim": 1.811
+ },
+ {
+  "palavra": "cai",
+  "inicio": 1.846,
+  "fim": 1.974
+ },
+ {
+  "palavra": "no",
+  "inicio": 2.009,
+  "fim": 2.067
+ },
+ {
+  "palavra": "carrinho.",
+  "inicio": 2.113,
+  "fim": 2.833
+ }
+]

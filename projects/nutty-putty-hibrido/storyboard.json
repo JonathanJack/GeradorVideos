@@ -1,0 +1,370 @@
+{
+  "versao": 1,
+  "motor": "stickman",
+  "titulo": "TRAGÉDIA NA CAVERNA NUTTY PUTTY",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 300,
+  "legendas": {
+    "ativo": false
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 16.3291,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "arte": "assets/cena-01.svg",
+        "tipo": "cover",
+        "subtitulo": "Uma aventura que não terminou",
+        "animar": true
+      }
+    },
+    {
+      "inicio": 16.3291,
+      "fim": 29.2405,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "arte": "assets/cena-02.svg",
+        "tipo": "people",
+        "subtitulo": "John Edward Jones • 26 anos",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 29.2405,
+      "fim": 40.6329,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "arte": "assets/cena-03.svg",
+        "tipo": "family",
+        "subtitulo": "Uma visita em família",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 40.6329,
+      "fim": 52.7848,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "arte": "assets/cena-04.svg",
+        "tipo": "map",
+        "subtitulo": "Estados Unidos • Utah",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 52.7848,
+      "fim": 64.1772,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "arte": "assets/cena-05.svg",
+        "tipo": "photo",
+        "subtitulo": "Entrada da caverna • registro de 2019",
+        "animar": false,
+        "foto": "assets/entrada.jpg",
+        "credito": "Dave Cawley / Wikimedia Commons • CC BY 4.0 • 2019"
+      }
+    },
+    {
+      "inicio": 64.1772,
+      "fim": 75.9494,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "arte": "assets/cena-06.svg",
+        "tipo": "gear",
+        "subtitulo": "O kit de um explorador",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 75.9494,
+      "fim": 88.481,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "arte": "assets/cena-07.svg",
+        "tipo": "joke",
+        "subtitulo": "A natureza não oferece botão de desfazer",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 88.481,
+      "fim": 99.4937,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "arte": "assets/cena-08.svg",
+        "tipo": "cave",
+        "subtitulo": "Uma rede de passagens",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 99.4937,
+      "fim": 112.0253,
+      "cenario": "vazio",
+      "frases": [
+        9
+      ],
+      "hibrido": {
+        "arte": "assets/cena-09.svg",
+        "tipo": "timeline",
+        "subtitulo": "2006 • fechamento temporário",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 112.0253,
+      "fim": 123.4177,
+      "cenario": "vazio",
+      "frases": [
+        10
+      ],
+      "hibrido": {
+        "arte": "assets/cena-10.svg",
+        "tipo": "people",
+        "subtitulo": "24 de novembro de 2009",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 123.4177,
+      "fim": 135.9493,
+      "cenario": "vazio",
+      "frases": [
+        11
+      ],
+      "hibrido": {
+        "arte": "assets/cena-11.svg",
+        "tipo": "tight",
+        "subtitulo": "Espaço insuficiente",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 135.9493,
+      "fim": 148.4809,
+      "cenario": "vazio",
+      "frases": [
+        12
+      ],
+      "hibrido": {
+        "arte": "assets/cena-12.svg",
+        "tipo": "diagram",
+        "subtitulo": "Ilustração • sem escala",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 148.4809,
+      "fim": 161.0125,
+      "cenario": "vazio",
+      "frases": [
+        13
+      ],
+      "hibrido": {
+        "arte": "assets/cena-13.svg",
+        "tipo": "rescue",
+        "subtitulo": "Pedido de socorro",
+        "animar": true
+      }
+    },
+    {
+      "inicio": 161.0125,
+      "fim": 172.0252,
+      "cenario": "vazio",
+      "frases": [
+        14
+      ],
+      "hibrido": {
+        "arte": "assets/cena-14.svg",
+        "tipo": "team",
+        "subtitulo": "Mais de 130 voluntários",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 172.0252,
+      "fim": 184.9366,
+      "cenario": "vazio",
+      "frases": [
+        15
+      ],
+      "hibrido": {
+        "arte": "assets/cena-15.svg",
+        "tipo": "cave",
+        "subtitulo": "Trabalhar em espaço confinado",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 184.9366,
+      "fim": 196.329,
+      "cenario": "vazio",
+      "frases": [
+        16
+      ],
+      "hibrido": {
+        "arte": "assets/cena-16.svg",
+        "tipo": "equipment",
+        "subtitulo": "Cordas e equipamentos",
+        "animar": true
+      }
+    },
+    {
+      "inicio": 196.329,
+      "fim": 207.3417,
+      "cenario": "vazio",
+      "frases": [
+        17
+      ],
+      "hibrido": {
+        "arte": "assets/cena-17.svg",
+        "tipo": "clock",
+        "subtitulo": "O tempo continuava passando",
+        "animar": true
+      }
+    },
+    {
+      "inicio": 207.3417,
+      "fim": 219.1139,
+      "cenario": "vazio",
+      "frases": [
+        18
+      ],
+      "hibrido": {
+        "arte": "assets/cena-18.svg",
+        "tipo": "diagram",
+        "subtitulo": "Um resgate tecnicamente difícil",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 219.1139,
+      "fim": 229.7468,
+      "cenario": "vazio",
+      "frases": [
+        19
+      ],
+      "hibrido": {
+        "arte": "assets/cena-19.svg",
+        "tipo": "team",
+        "subtitulo": "Uma operação coletiva",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 229.7468,
+      "fim": 240.3797,
+      "cenario": "vazio",
+      "frases": [
+        20
+      ],
+      "hibrido": {
+        "arte": "assets/cena-20.svg",
+        "tipo": "clock",
+        "subtitulo": "27 horas de esforços",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 240.3797,
+      "fim": 252.9113,
+      "cenario": "vazio",
+      "frases": [
+        21
+      ],
+      "hibrido": {
+        "arte": "assets/cena-21.svg",
+        "tipo": "quiet",
+        "subtitulo": "25 de novembro de 2009",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 252.9113,
+      "fim": 264.6835,
+      "cenario": "vazio",
+      "frases": [
+        22
+      ],
+      "hibrido": {
+        "arte": "assets/cena-22.svg",
+        "tipo": "meeting",
+        "subtitulo": "Uma decisão difícil",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 264.6835,
+      "fim": 276.8354,
+      "cenario": "vazio",
+      "frases": [
+        23
+      ],
+      "hibrido": {
+        "arte": "assets/cena-23.svg",
+        "tipo": "photo",
+        "subtitulo": "O local após o fechamento",
+        "animar": false,
+        "foto": "assets/entrada.jpg",
+        "credito": "Dave Cawley / Wikimedia Commons • CC BY 4.0 • 2019"
+      }
+    },
+    {
+      "inicio": 276.8354,
+      "fim": 288.2278,
+      "cenario": "vazio",
+      "frases": [
+        24
+      ],
+      "hibrido": {
+        "arte": "assets/cena-24.svg",
+        "tipo": "gear",
+        "subtitulo": "O que podemos aprender",
+        "animar": false
+      }
+    },
+    {
+      "inicio": 288.2278,
+      "fim": 300,
+      "cenario": "vazio",
+      "frases": [
+        25
+      ],
+      "hibrido": {
+        "arte": "assets/cena-25.svg",
+        "tipo": "end",
+        "subtitulo": "Em memória de John Edward Jones",
+        "animar": false
+      }
+    }
+  ]
+}

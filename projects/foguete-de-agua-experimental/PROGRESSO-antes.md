@@ -1,0 +1,61 @@
+﻿# Progresso do gerador
+
+Atualizado em 22/11/2026. Esta revisão não alterou o código do gerador, não instalou dependências e não realizou chamadas pagas.
+
+## Estado e histórico
+
+A pasta não contém um repositório Git acessível: `git status` e `git diff` falharam com “not a git repository”. Portanto, não foi possível identificar arquivos alterados ou novos não rastreados, nem atribuir com segurança as melhorias a uma mudança específica. Não havia `PROGRESSO.md` na raiz. `AGENTS.md`, `AGENTE.md`, `PROMPT.md` e `docs/auditoria.md` foram consultados.
+
+A auditoria existente e os testes identificam no estado atual: movimentos e rastreamento de câmera; dissolvência e varredura com tempos absolutos; associação de cenas a frases; legendas por tempo e SRT opcional; mixagem de voz, música e efeitos; proteção da exportação anterior em caso de falha; e prévia local com navegação por trechos de mídia. A auditoria registra também uma demonstração anterior com áudio local. A ausência de histórico Git impede confirmar quais dessas capacidades foram introduzidas no trabalho anterior.
+
+ElevenLabs permanece como provedor principal: `config/voz.json` o seleciona e `provedorNarracao` o usa como padrão quando não há escolha; Kokoro pode ser escolhido explicitamente. A integração foi exercitada por resposta simulada, sem síntese paga nesta revisão.
+
+## Verificações desta etapa
+
+- `npm test`: passou, 16 testes, nenhuma falha ou teste ignorado.
+- `npm run check`: passou; verificou personagens, animações, assets e storyboards existentes.
+- `npm run test:video`: passou, 6 testes, nenhuma falha ou teste ignorado. Usou navegador, FFmpeg e ffprobe locais; verificou player, transições, exportação e decodificação de MP4 e SRT com mídia sintética.
+- Ambiente observado: Node.js 24.18.0, navegador, FFmpeg e ffprobe disponíveis.
+
+## Pendências priorizadas
+
+1. Recuperar ou identificar o repositório e a referência anterior, caso existam, para conferir o diff e os arquivos não rastreados sem substituir o estado atual.
+2. Revisar os filtros de `npm run empacotar`: a auditoria aponta que `.tools/`, versões antigas do pack e amostras em `teste-vozes/` podem entrar no ZIP. Não gerar ou compartilhar pacote antes de verificar seu conteúdo.
+3. Quando houver uma mudança audiovisual ou uma entrega concreta, validar o projeto e revisar o MP4 em reprodução: legibilidade, ritmo, continuidade e inteligibilidade separadamente. Os testes automatizados desta etapa não substituem essa revisão; a auditoria anterior aponta que fluidez e nível percebido ainda pedem escuta e reprodução.
+4. A síntese real do ElevenLabs não foi verificada nesta etapa; qualquer teste que consuma créditos depende de autorização prévia.
+
+## Revisão audiovisual — coleta de água, 22/11/2026
+
+### Arquivos analisados
+
+- Projeto principal: `projects/a-torneira-secou-v2/`, a versão mais recente localizada do episódio de coleta de chuva. MP4 existente: `render/video.mp4`; nenhum vídeo novo foi renderizado.
+- `storyboard.json`, `narracao.txt`, `frases.json`, `palavras.json`, `voz.json`, `trilha.wav`, `narracao.mp3`, `som/montagem.json` e referências de efeitos em `som/`. A faixa usada pelo storyboard é `trilha.wav`; a montagem documenta narração, chuva e efeitos, sem música identificada na lista.
+- Foram extraídos do MP4 57 quadros, incluindo o meio das 17 cenas, amostras antes e depois de cada corte e amostras adicionais da ação principal e do final, em `projects/a-torneira-secou-v2/render/analise-mp4-20261122-232746/`. `indice.txt` associa arquivos a tempos; `contato-01.jpg` a `contato-03.jpg` reúnem as amostras. As três folhas foram inspecionadas visualmente.
+
+### Resultados e observações confirmadas
+
+- FFprobe: 1080 × 1920, 30 fps, H.264, 1.545 quadros, 51,5 s, áudio AAC estéreo a 48 kHz com 51,5 s. FFmpeg decodificou vídeo e áudio até o fim sem erro. A faixa de voz original tem 50,991 s. A sinalização do vídeo é `yuvj420p` em faixa completa; compatibilidade de cor em aparelhos específicos não foi testada.
+- `blackdetect` (mínimo 0,2 s) e `freezedetect` (mínimo 1 s, limiar -45 dB) não apontaram intervalos; isso não exclui defeitos mais curtos ou mascarados pela chuva. As amostras vistas não mostram tela preta.
+- As legendas estão desativadas no storyboard, não há faixa de legenda no MP4 nem SRT encontrado no render. O título inicial aparece nas amostras; não se trata de legenda da narração. `palavras.json` e `frases.json` existem, mas sincronização e legibilidade de legendas efetivas não são avaliáveis neste MP4. Os tempos das frases terminam em 50,991 s, compatíveis com a duração da narração; isso não prova alinhamento palavra por palavra.
+- Os quadros mostram mudança de posição do morador e balde, chuva, lona e poça; entre 29 e 41 s, o personagem altera a ponta e surge o escoamento. O close final mostra água entrando no balde. Esses quadros comprovam mudanças entre instantes, não a fluidez nem cada gesto em tempo real. A sequência geral corresponde aos tempos registrados das frases, sem comprovar sincronismo preciso da fala.
+- São 17 cenas, com cortes previstos e câmeras majoritariamente em travelling. A cena 13 ocupa 28,99–41,61 s (12,62 s): nela o plano se mantém semelhante por muito tempo, embora a ação e a água mudem. O plano final aproxima bastante o balde e aos 51,4 s a borda está parcialmente cortada; a passagem do nível por uma marca interna não é claramente demonstrada nessa amostra.
+- `node tools/validar.mjs projects/a-torneira-secou-v2`: sem erros, 469 avisos, muitos sobre fluxos que extrapolam cenas e grande quantidade de objetos; também aponta ausência de pergunta final. Os avisos não são, por si só, prova de falha visual.
+- O volume medido da mixagem final foi -19,3 dB médio e -1,7 dB de pico de amostra. O arquivo de montagem registra efeitos de gotas, lona e jato em tempos específicos; essas medições não comprovam inteligibilidade nem o sincronismo sonoro percebido.
+
+### Suspeitas e revisão humana
+
+- Assistir em velocidade normal, sobretudo 28,99–41,61 s: verificar se o gesto de soltar, baixar e puxar a ponta é claro, se a poça parece se deslocar e se a duração do plano mantém o interesse. Quadros isolados não resolvem essas questões.
+- Ouvir a mixagem em celular e fones: conferir voz sobre chuva, equilíbrio do jato e coincidência de impactos e movimentos. Não houve escuta nem reprodução contínua nesta análise.
+- Rever o final em tela de celular: o close e o fluxo são visíveis, mas a marca de nível e a comparação antes/depois podem não ser suficientemente claras. Verificar também continuidade dos cortes e legibilidade do título em reprodução.
+
+### Melhorias recomendadas por prioridade
+
+1. Se a revisão humana confirmar baixa clareza, dar mais destaque à relação mão → ponta da lona → poça → saída, preservando a tomada de voz e seus tempos.
+2. Tornar o resultado final e a marca do nível reconhecíveis no enquadramento, com comparação visual explícita antes/depois quando adequada.
+3. Avaliar o ritmo do plano de 12,62 s e inserir variação de enquadramento apenas se a reprodução demonstrar perda de atenção ou gesto pouco legível.
+4. Se legendas forem desejadas para esta entrega, gerar e revisar legendas com os tempos da tomada existente; a ausência atual é uma opção configurada, não um defeito automático.
+5. Revisar separadamente os avisos do validador e o custo de cenas com muitos objetos; distinguir fluxos intencionalmente contínuos de problemas reais.
+
+### Limitações e testes
+
+Os testes automatizados da etapa anterior passaram: 16 em `npm test` e 6 em `npm run test:video`, além de `npm run check`. Nesta etapa foram executados o validador do projeto, FFprobe, decodificação integral e detectores locais; os testes de regressão não foram repetidos. Sem audição ou reprodução contínua, ritmo, inteligibilidade, sincronização exata e falhas sutis permanecem sujeitos a revisão humana. Nenhuma dependência foi instalada e nenhuma chamada paga foi feita.

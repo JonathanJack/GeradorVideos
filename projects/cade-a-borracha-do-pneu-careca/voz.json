@@ -1,0 +1,31 @@
+{
+  "provedor": "kokoro",
+  "audio": "narracao-mix.wav",
+  "duracao": 59.5,
+  "palavras": 159,
+  "frases": 18,
+  "voz": "pm_santa",
+  "coberturaTempos": 1,
+  "tempoSintese": 30.21,
+  "geradoEm": "2026-11-15T18:50:02.085Z",
+  "audioOriginal": "narracao.wav",
+  "duracaoOriginal": 58.88,
+  "velocidadeSintese": 1.1,
+  "ajuste": "Somente silencio final, sem alterar velocidade ou tempos de fala",
+  "normalizacao": {
+    "alvoLUFS": -16,
+    "picoMaximoDBTP": -1.5,
+    "entrada": {
+      "input_i": "-25.77",
+      "input_tp": "-5.09",
+      "input_lra": "1.90",
+      "input_thresh": "-36.34",
+      "output_i": "-16.72",
+      "output_tp": "-1.50",
+      "output_lra": "1.60",
+      "output_thresh": "-27.27",
+      "normalization_type": "dynamic",
+      "target_offset": "0.72"
+    }
+  }
+}
