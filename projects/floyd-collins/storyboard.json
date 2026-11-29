@@ -217,6 +217,9 @@
             "subtitulo": "Marcador histórico • fotografia posterior",
             "movimento": "out"
           }
+        ],
+        "alternativas": [
+          "assets/geradas/floyd-010.png"
         ]
       }
     }

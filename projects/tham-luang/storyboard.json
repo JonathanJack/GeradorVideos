@@ -135,12 +135,11 @@
             "documento": "assets/mapa.png",
             "subtitulo": "Mapa publicado da operação • reconstrução cartográfica",
             "movimento": "out"
-          },
-          {
-            "ilustracao": "assets/geradas/tham-009.png",
-            "subtitulo": "O desafio da retirada",
-            "movimento": "in"
           }
+        ],
+        "alternativas": [
+          "assets/geradas/tham-007.png",
+          "assets/geradas/tham-002.png"
         ]
       }
     },
@@ -214,9 +213,18 @@
         "planos": [
           {
             "documento": "assets/campanha.jpg",
-            "subtitulo": "Tham Luang • registro visual da operação",
+            "subtitulo": "Equipes internacionais reunidas • 1º de julho de 2018",
             "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/tham-009.png",
+            "movimento": "out",
+            "subtitulo": "O que essas histórias ensinam"
           }
+        ],
+        "alternativas": [
+          "assets/geradas/tham-009.png",
+          "assets/geradas/tham-011.png"
         ]
       }
     }

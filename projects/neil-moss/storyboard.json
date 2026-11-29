@@ -36,6 +36,10 @@
             "subtitulo": "Vista histórica de Peak Cavern",
             "movimento": "out"
           }
+        ],
+        "alternativas": [
+          "assets/geradas/neil-010.png",
+          "assets/geradas/neil-006.png"
         ]
       }
     },

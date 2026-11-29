@@ -3,24 +3,44 @@
     "arquivo": "equipamento.jpg",
     "titulo": "Rescue equipment in Tham Luang entrance chamber.jpg",
     "rotulo": "Equipamentos e equipes • junho de 2018",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Rescue_equipment_in_Tham_Luang_entrance_chamber.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Rescue_equipment_in_Tham_Luang_entrance_chamber.jpg",
+    "diretoCommons": true,
+    "autor": "NBT",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sha1": "9e1b51044489b2b64831768d6d2cd8c984a514c8"
   },
   {
     "arquivo": "mergulhadores.jpg",
     "titulo": "4547292 Cave rescue divers prepare dive equipment at Tham Luang cave.jpg",
     "rotulo": "Mergulhadores preparando equipamentos • julho de 2018",
-    "fonte": "https://commons.wikimedia.org/wiki/File:4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:4547292_Cave_rescue_divers_prepare_dive_equipment_at_Tham_Luang_cave.jpg",
+    "diretoCommons": true,
+    "autor": "Capt. Jessica Tait / U.S. Air Force",
+    "licenca": "Public domain (US)",
+    "licencaUrl": "https://www.dvidshub.net/about/copyright",
+    "urls": [
+      "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1807/4547292/1000w_q95.jpg"
+    ]
   },
   {
     "arquivo": "mapa.png",
     "titulo": "Tham Luang 2018 Cave Rescue Map.png",
     "rotulo": "Mapa publicado da operação • reconstrução cartográfica",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Tham_Luang_2018_Cave_Rescue_Map.png"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Tham_Luang_2018_Cave_Rescue_Map.png",
+    "diretoCommons": true,
+    "autor": "BekRad, adaptado de Ellis (2018)",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha1": "1f800814b43a809432f324003c03c2371311c6b4"
   },
   {
     "arquivo": "campanha.jpg",
-    "titulo": "Tham Luang - rescue operation.jpg",
-    "rotulo": "Tham Luang • registro visual da operação",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Tham_Luang_-_rescue_operation.jpg"
+    "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1807/4547311/1000w_q95.jpg",
+    "autor": "Capt. Jessica Tait / U.S. Air Force",
+    "licenca": "Public domain (US)",
+    "licencaUrl": "https://www.dvidshub.net/about/copyright",
+    "fonte": "https://www.dvidshub.net/image/4547311/us-support-missing-thai-nationals-tham-luang-cave",
+    "rotulo": "Equipes internacionais reunidas • 1º de julho de 2018"
   }
 ]

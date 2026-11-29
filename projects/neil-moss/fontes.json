@@ -3,24 +3,42 @@
     "arquivo": "entrada.jpg",
     "titulo": "Entrance to Peak Cavern, Castleton - geograph.org.uk - 1652866.jpg",
     "rotulo": "Peak Cavern • entrada, fotografia posterior",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Entrance_to_Peak_Cavern%2C_Castleton_-_geograph.org.uk_-_1652866.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Entrance_to_Peak_Cavern%2C_Castleton_-_geograph.org.uk_-_1652866.jpg",
+    "diretoCommons": true,
+    "autor": "Neil Theasby",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sha1": "a84cba73b0b4bc7321a2328e5006031bd83a51b8"
   },
   {
     "arquivo": "interior.jpg",
     "titulo": "Peak cavern.jpg",
     "rotulo": "Interior de Peak Cavern • fotografia posterior",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Peak_cavern.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Peak_cavern.jpg",
+    "diretoCommons": true,
+    "autor": "Iankelsall1",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "arquivo": "paisagem.jpg",
     "titulo": "Castleton - View from Peak Cavern Entrance - geograph.org.uk - 940825.jpg",
     "rotulo": "Castleton • vista da região",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Castleton_-_View_from_Peak_Cavern_Entrance_-_geograph.org.uk_-_940825.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Castleton_-_View_from_Peak_Cavern_Entrance_-_geograph.org.uk_-_940825.jpg",
+    "diretoCommons": true,
+    "autor": "Alan Heardman",
+    "licenca": "CC BY-SA 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
     "arquivo": "historica.jpg",
     "titulo": "Peak Cavern, Castleton, Derbyshire, England-LCCN2002696668.jpg",
     "rotulo": "Vista histórica de Peak Cavern",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Peak_Cavern%2C_Castleton%2C_Derbyshire%2C_England-LCCN2002696668.jpg"
+    "fonte": "https://commons.wikimedia.org/wiki/File:Peak_Cavern%2C_Castleton%2C_Derbyshire%2C_England-LCCN2002696668.jpg",
+    "diretoCommons": true,
+    "autor": "Photochrom Print Collection / Library of Congress",
+    "licenca": "Public domain (US)",
+    "licencaUrl": "https://www.loc.gov/pictures/item/2002696668/",
+    "sha1": "a0b3097bb453570a71922a4662e2d305a1e1bf2d"
   }
 ]

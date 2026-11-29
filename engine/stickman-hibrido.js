@@ -8,24 +8,24 @@ export async function prepararHibrido(sb,url){
  const resolved=new Map();
  if(sb.visualEstrito){
   const used=new Set(), available=(f,doc=false)=>f&&cache.has(f)&&(!doc||!!credits[f]);
+  // Reserve primary images for their own scenes before choosing any fallback.
   for(const s of sb.cenas){
    const a=s.hibrido;if(!a)continue;
    const result=[];
    for(const p of a.planos||[a]){
-    const options=[{f:p.documento,doc:true},{f:p.ilustracao,doc:false},...(a.alternativas||[]).map(f=>({f,doc:false}))].filter(x=>available(x.f,x.doc));
+    const options=[{f:p.documento,doc:true},{f:p.ilustracao,doc:false}].filter(x=>available(x.f,x.doc));
     const choice=options.find(x=>!used.has(x.f));
-    if(choice){used.add(choice.f);result.push({...p,documento:choice.doc?choice.f:undefined,ilustracao:choice.doc?undefined:choice.f,subtitulo:choice.doc?p.subtitulo:a.subtitulo});}
+    if(choice){used.add(choice.f);result.push({...p,documento:choice.doc?choice.f:undefined,ilustracao:choice.doc?undefined:choice.f});}
    }
-   // Never substitute an unrelated image. If all candidates were consumed, hold a relevant image explicitly.
-   if(!result.length){
-    const p=(a.planos||[a]).find(p=>available(p.documento,true)||available(p.ilustracao));
-    const f=(a.alternativas||[]).find(f=>available(f));
-    if(p)result.push({...p,documento:available(p.documento,true)?p.documento:undefined,ilustracao:available(p.documento,true)?undefined:p.ilustracao});
-    else if(f)result.push({ilustracao:f,subtitulo:a.subtitulo});
-    if(result.length)console.warn('[VISUAL] Repetição necessária por falta de alternativa:',a.subtitulo);
-   }
-   if(!result.length)console.error('[VISUAL] Cena sem imagem apropriada:',a.subtitulo);
    resolved.set(s,result);
+  }
+  for(const [s,result] of resolved){
+   if(result.length)continue;
+   const a=s.hibrido;
+   const options=[...(a.alternativas||[]).map(f=>({f,doc:false})),...(a.planos||[a]).flatMap(p=>[{f:p.documento,doc:true},{f:p.ilustracao,doc:false}])].filter(x=>available(x.f,x.doc));
+   const choice=options.find(x=>!used.has(x.f))||options[0];
+   if(choice){if(used.has(choice.f))console.warn('[VISUAL] Repetição necessária:',a.subtitulo);used.add(choice.f);result.push({documento:choice.doc?choice.f:undefined,ilustracao:choice.doc?undefined:choice.f,subtitulo:a.subtitulo,movimento:'out'});}
+   else console.error('[VISUAL] Cena sem imagem apropriada:',a.subtitulo);
   }
   console.info('[VISUAL] Imagens distintas selecionadas:',used.size,'| cenas sem imagem:',[...resolved.values()].filter(x=>!x.length).length);
  }
