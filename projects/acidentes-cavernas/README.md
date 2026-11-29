@@ -17,3 +17,9 @@ Com os quatro áudios principais prontos, rode `node tools/cavernas-aberturas.mj
 Se uma cena ficar sem mídia, o player usa outra ilustração aprovada do mesmo capítulo, priorizando imagens ainda não utilizadas e cenas próximas. Não inclui os PNGs excluídos historicamente. Se todas as imagens de um capítulo estiverem ausentes ou ilegíveis, a montagem/player interrompe com diagnóstico, em vez de produzir um vídeo com telas de erro.
 
 Exportação HD a 30 FPS: `node tools/render.mjs projects/acidentes-cavernas --720p`. Captura e codificação diretamente em 1280×720, sem reduzir FPS. Sem a opção, permanece a resolução original.
+
+## Renderização rápida (recomendada para este documentário)
+
+`node tools/render-rapido.mjs projects/acidentes-cavernas --720p --saida documentario.mp4`
+
+Prepara as ilustrações, fotos, títulos e cartões uma vez no navegador, reutilizando a mesma seleção de mídia do player; FFmpeg gera zoom, fades, vídeo e áudio sem capturas por quadro. Usa 30 FPS e 720p por padrão. Para testar os primeiros 20 segundos, acrescente `--ate 20 --saida teste-rapido.mp4` (apenas uma opção --saida). Aceita `--fps 24` ou `--1080p`. O renderizador anterior permanece para vídeos 3D. Requer Chrome/Edge, FFmpeg e FFprobe; não utiliza ElevenLabs. Não há garantia de tempo em hardware específico.

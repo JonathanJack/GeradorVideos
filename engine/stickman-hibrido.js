@@ -22,7 +22,9 @@ function selecionarFallback(a,pool,used,available) {
  return local.find(f=>!used.has(f))||candidates.find(f=>!used.has(f))||local[0]||candidates[0];
 }
 
-export async function prepararHibrido(sb,url){
+function cabecalhoCinema(c,s,sb,photo,credit){const g=c.createLinearGradient(0,0,0,156);g.addColorStop(0,'rgba(9,17,34,.95)');g.addColorStop(1,'rgba(9,17,34,0)');c.fillStyle=g;c.fillRect(0,0,1920,156);c.textAlign='center';c.font='bold 47px Georgia';c.fillStyle='#fff0cc';c.shadowColor='#000';c.shadowBlur=8;c.fillText(s.tituloCapitulo||sb.titulo,960,65,1740);c.shadowBlur=0;c.strokeStyle='#d3a85b';c.lineWidth=2;c.beginPath();c.moveTo(170,83);c.lineTo(1750,83);c.stroke();c.font='19px Arial';c.fillStyle='#fff';if(photo)c.fillText((credit?.autor||'')+' • '+(credit?.licenca||'')+(credit?.rotulo?' • '+credit.rotulo:''),960,111,1740);}
+
+export async function prepararHibrido(sb,url,{exportar=false}={}){
  const cache=new Map();
  const files=[...new Set(sb.cenas.flatMap(s=>{const a=s.hibrido;return a?[a.arte,a.foto,...(a.alternativas||[]),...(a.fallbackCapitulo||[]),...(a.planos||[]).flatMap(p=>[p.arte,p.documento,p.ilustracao])]:[]}).filter(Boolean))];
  await Promise.all(files.map(f=>new Promise(resolve=>{const im=new Image();im.onload=()=>{cache.set(f,im);console.info('[VISUAL] OK',f);resolve()};im.onerror=()=>{console.warn('[VISUAL] AUSENTE',f,url(f));resolve()};im.src=url(f)})));
@@ -67,6 +69,33 @@ export async function prepararHibrido(sb,url){
   }
   console.info('[VISUAL] Imagens distintas selecionadas:',used.size,'| cenas sem imagem:',[...resolved.values()].filter(x=>!x.length).length);
  }
+ // A exportação rápida reutiliza exatamente a seleção de mídia do player.
+ if(exportar){
+  if(!sb.visualEstrito||!sb.visualCinema)throw Error('Exportação rápida requer documentário híbrido cinematográfico.');
+  const planos=sb.cenas.map(s=>{
+   if(s.pausaCapitulo||s.aberturaCapitulo)return [{tipo:s.pausaCapitulo?'pausa':'abertura'}];
+   const list=resolved.get(s);
+   if(!list?.length)throw Error('Cena sem imagem: '+(s.hibrido?.subtitulo||s.inicio));
+   return list.map(p=>({tipo:'imagem',movimento:p.movimento||'in',mapa:!!p.documento&&/mapa|diagrama/i.test(p.documento),arquivo:p.documento||p.ilustracao}));
+  });
+  function imagem(i,j,W,H){
+   const s=sb.cenas[i],p=resolved.get(s)?.[j],info=planos[i][j];
+   const canvas=(w,h)=>{const cv=document.createElement('canvas');cv.width=w;cv.height=h;return cv;};
+   if(info.tipo!=='imagem'){
+    const cv=canvas(W,H);quadroCapitulo(cv.getContext('2d'),s,(s.inicio+s.fim)/2,W,H);
+    return {base:cv.toDataURL('image/jpeg',.97)};
+   }
+   const im=cache.get(info.arquivo);if(!im)throw Error('Imagem não carregada: '+info.arquivo);
+   const k=info.mapa?1:2,cv=canvas(W*k,H*k),ctx=cv.getContext('2d');
+   ctx.fillStyle='#fff';ctx.fillRect(0,0,cv.width,cv.height);
+   const ratio=(info.mapa?Math.min:Math.max)(cv.width/im.width,cv.height/im.height);
+   const iw=im.width*ratio,ih=im.height*ratio;ctx.drawImage(im,(cv.width-iw)/2,(cv.height-ih)/2,iw,ih);
+   const overlay=canvas(W,H),c=overlay.getContext('2d');
+   c.scale(W/1920,H/1080);cabecalhoCinema(c,s,sb,!!p.documento,credits[p.documento]);
+   return {base:cv.toDataURL('image/jpeg',.96),overlay:overlay.toDataURL('image/png')};
+  }
+  return {planos,imagem};
+ }
  return (c,s,t,W,H)=>{
  if(s.pausaCapitulo||s.aberturaCapitulo)return quadroCapitulo(c,s,t,W,H);
  const a=s.hibrido;if(!a)return false;
@@ -80,7 +109,7 @@ export async function prepararHibrido(sb,url){
  
  if(photo||ai){const k=plans?(p.movimento==='out'?1.08-.08*u:1+.08*u):a.animar?1+.025*progress:1;const box=cinema?{x:0,y:0,w:1920,h:1080}:{x:0,y:100,w:1920,h:980};c.save();c.beginPath();c.rect(box.x,box.y,box.w,box.h);c.clip();const ratio=(photo&&/mapa|diagrama/i.test(doc)?Math.min(box.w/im.width,box.h/im.height):Math.max(box.w/im.width,box.h/im.height)*k);const iw=im.width*ratio,ih=im.height*ratio;c.drawImage(im,box.x+(box.w-iw)/2,box.y+(box.h-ih)/2,iw,ih);c.restore();}
  else if(sb.visualEstrito){c.restore();throw new Error('Falha visual inesperada: '+a.subtitulo);}else{c.save();c.translate(0,100);if(im){const r=Math.min(1920/im.width,980/im.height);c.drawImage(im,(1920-im.width*r)/2,(980-im.height*r)/2,im.width*r,im.height*r);}else quadroIlustrado(c,a.tipo,index);c.restore();}
- if(cinema){const g=c.createLinearGradient(0,0,0,156);g.addColorStop(0,'rgba(9,17,34,.95)');g.addColorStop(1,'rgba(9,17,34,0)');c.fillStyle=g;c.fillRect(0,0,1920,156);c.textAlign='center';c.font='bold 47px Georgia';c.fillStyle='#fff0cc';c.shadowColor='#000';c.shadowBlur=8;c.fillText(s.tituloCapitulo||sb.titulo,960,65,1740);c.shadowBlur=0;c.strokeStyle='#d3a85b';c.lineWidth=2;c.beginPath();c.moveTo(170,83);c.lineTo(1750,83);c.stroke();c.font='19px Arial';c.fillStyle='#fff';if(photo)c.fillText((credit?.autor||'')+' • '+(credit?.licenca||'')+(credit?.rotulo?' • '+credit.rotulo:''),960,111,1740);fadeCapitulo(c,s,t);c.restore();return true;}
+ if(cinema){cabecalhoCinema(c,s,sb,photo,credit);fadeCapitulo(c,s,t);c.restore();return true;}
  c.fillStyle='#fff';c.fillRect(0,0,1920,100);c.fillStyle='#222';c.textAlign='center';c.font='bold 49px Arial';c.fillText(sb.titulo,960,66,1840);c.fillStyle='rgba(0,0,0,.73)';c.fillRect(0,974,1920,106);c.fillStyle='#fff';c.font='bold 32px Arial';c.fillText(photo?p.subtitulo||a.subtitulo:a.subtitulo,960,1014,1820);c.font='21px Arial';c.fillText(photo?(credit?credit.autor+' • '+credit.licenca:a.credito||'Fotografia'):'',960,1050,1820);
  c.restore();return true;
  };
