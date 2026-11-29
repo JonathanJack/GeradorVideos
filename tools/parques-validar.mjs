@@ -1,18 +1,39 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import {capitulos} from './parques-capitulos.mjs';
-let errors=0;
-const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
-function valid(f){try{const r=execFileSync('ffprobe',['-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','json',f],{encoding:'utf8',stdio:['ignore','pipe','ignore'],windowsHide:true});const s=JSON.parse(r).streams?.[0];return s?.width>0&&s?.height>0;}catch{return false;}}
-for(const cap of capitulos){
- const root=path.join('projects',cap.slug),sb=read(path.join(root,'storyboard-base.json'));
- const art=new Set(sb.cenas.flatMap(c=>c.hibrido.planos.map(p=>p.ilustracao).filter(Boolean)));
- let credits={};try{credits=read(path.join(root,'assets','creditos.json'));}catch{}
- const docs=new Set(sb.cenas.flatMap(c=>c.hibrido.planos.map(p=>p.documento).filter(Boolean)));
- for(const f of art)if(!valid(path.join(root,f))){console.error('FALTA OU INVÁLIDA:',path.join(root,f));errors++;}
- let ok=0;for(const f of docs){if(credits[f]&&valid(path.join(root,f)))ok++;else console.warn('FOTO OPCIONAL PENDENTE:',path.join(root,f));}
- if(!fs.existsSync(path.join(root,'storyboard.json'))){console.error('Execute o importador para '+cap.slug);errors++;}
- console.log(cap.slug+': '+art.size+' ilustrações previstas, '+ok+'/'+docs.size+' fotos disponíveis.');
+import {grupos,agruparCenas} from './parques-visuais.mjs';
+export function imagemValida(f){
+ try{
+  const r=execFileSync('ffprobe',['-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','json',f],{encoding:'utf8',stdio:['ignore','pipe','ignore'],windowsHide:true});
+  const s=JSON.parse(r).streams?.[0];return s?.width>=1280&&s?.height>=720;
+ }catch{return false;}
 }
-if(errors){console.error('Corrija os arquivos antes de gerar voz.');process.exitCode=1;}else console.log('Validação concluída. Fotografias opcionais não bloqueiam a geração.');
+export function selecionarImagens(root,cap,sb,hashes){
+ const read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
+ const manifest=read('fontes.json');let credits={};try{credits=read('assets/creditos.json');}catch{}
+ const escolhidos={};
+ const cenas=agruparCenas(sb,cap,manifest,(f,doc)=>{
+  const file=path.join(root,f);
+  if(doc&&(!credits[f]?.autor||!credits[f]?.licenca||!credits[f]?.fonte))return false;
+  if(!imagemValida(file))return false;
+  const hash=createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+  if(hashes.has(hash))return false;
+  hashes.add(hash);if(doc)escolhidos[f]=credits[f];return true;
+ });
+ return {cenas,local:escolhidos};
+}
+if(process.argv[1]&&path.basename(process.argv[1])==='parques-validar.mjs'){
+ let erros=0;const hashes=new Set();
+ for(const cap of capitulos){
+  try{
+   const root=path.join('projects',cap.slug),sb=JSON.parse(fs.readFileSync(path.join(root,'storyboard.json'),'utf8'));
+   const {cenas,local}=selecionarImagens(root,cap,sb,hashes);
+   const planos=cenas.flatMap(c=>c.hibrido.planos);
+   console.log(cap.slug+': '+planos.filter(p=>p.ilustracao).length+' ilustrações nativas; '+Object.keys(local).length+' fotos válidas e únicas.');
+  }catch(e){console.error(e.message);erros++;}
+ }
+ if(!imagemValida('assets/fim-ilustrado/finalizacao.png')){console.error('Finalização ausente ou inválida. Importe o pacote Revisao_3.');erros++;}
+ if(erros)process.exitCode=1;else console.log('Validação concluída. Nenhum arquivo de imagem repetido; fotos opcionais ausentes não bloqueiam.');
+}

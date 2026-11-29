@@ -4,6 +4,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {capitulos} from './cavernas-capitulos.mjs';
 import {duracaoAudio} from './voz/gerar.mjs';
+import {anexarFinalizacao} from './fim-ilustrado-finalizacao.mjs';
 const out=path.resolve('projects/acidentes-cavernas');fs.mkdirSync(out,{recursive:true});
 const fps=30, pausaFrames=Math.round(.5*fps), segundos=f=>f/fps;
 const read=(root,f)=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
@@ -61,6 +62,7 @@ for(const [i,x] of sources.entries()){
  }
  offset+=bodyFrames;
 }
+if(fs.existsSync('assets/fim-ilustrado/finalizacao.png'))offset=anexarFinalizacao(out,cenas,offset,segment,fps);
 filters.push(labels.join('')+'concat=n='+labels.length+':v=0:a=1[final]');
 const duration=segundos(offset);
 const tmp=path.join(out,'narracao-temporaria.mp3');
