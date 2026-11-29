@@ -1,11 +1,11 @@
-// Une os capítulos existentes com aberturas faladas e um segundo exato de silêncio.
+// Une os capítulos existentes com aberturas faladas e meio segundo exato de silêncio.
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {capitulos} from './cavernas-capitulos.mjs';
 import {duracaoAudio} from './voz/gerar.mjs';
 const out=path.resolve('projects/acidentes-cavernas');fs.mkdirSync(out,{recursive:true});
-const fps=30, frames=s=>Math.round(s*fps), segundos=f=>f/fps;
+const fps=30, pausaFrames=Math.round(.5*fps), segundos=f=>f/fps;
 const read=(root,f)=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
 const sources=capitulos.map(cap=>{
  const root=path.resolve('projects',cap.slug),sb=read(root,'storyboard.json'),voz=read(root,'voz.json');
@@ -18,9 +18,15 @@ const sources=capitulos.map(cap=>{
  try{intro=read(introRoot,'voz.json');introAudio=path.join(introRoot,intro.audio);introDur=duracaoAudio(introAudio);if(!(introDur>0)||fs.readFileSync(path.join(introRoot,'narracao.txt'),'utf8').trim()!==cap.fala)throw Error('abertura inválida');}
  catch{throw Error('Abertura ausente: '+cap.slug+'. Rode node tools/cavernas-aberturas.mjs primeiro.');}
  let local={};try{local=read(root,'assets/creditos.json')}catch{}
- return {cap,sb,audio,introAudio,introFrames:Math.ceil((introDur+.25)*fps),local};
+ // Apenas imagens aprovadas/referenciadas no storyboard. Não incluir PNGs excluídos por incorreções históricas.
+ const fallbackCapitulo=[...new Set(sb.cenas.flatMap(c=>{
+  const a=c.hibrido;if(!a)return [];
+  return [...(a.alternativas||[]),a.arte,...(a.planos||[]).flatMap(p=>[p.ilustracao,p.arte])];
+ }).filter(f=>typeof f==='string'&&/\.(png|jpe?g|webp)$/i.test(f)&&fs.existsSync(path.join(root,f))&&fs.statSync(path.join(root,f)).size>0))];
+ if(!fallbackCapitulo.length)throw Error('Nenhuma ilustração disponível no capítulo '+cap.slug+'. Restaure os PNGs antes de montar.');
+ return {cap,sb,audio,introAudio,introFrames:Math.ceil((introDur+.25)*fps),local,fallbackCapitulo};
 });
-const fixedFrames=sources.reduce((n,x)=>n+x.introFrames,0)+(sources.length-1)*fps;
+const fixedFrames=sources.reduce((n,x)=>n+x.introFrames,0)+(sources.length-1)*pausaFrames;
 const body=sources.reduce((n,x)=>n+x.sb.duracao,0), bruto=body+segundos(fixedFrames);
 const factor=bruto>=630&&bruto<=650?1:body/(640-segundos(fixedFrames));
 if(!Number.isFinite(factor)||factor<.85||factor>1.15)throw Error('Duração bruta '+bruto.toFixed(1)+'s; ajuste o roteiro antes de alterar demais a velocidade da voz.');
@@ -32,8 +38,8 @@ function segment(audio, duration, speed=1){
  labels.push('['+label+']');
 }
 function silence(){
- const label='a'+labels.length;filters.push('anullsrc=r=48000:cl=stereo,atrim=end_sample=48000,'+normal+'['+label+']');labels.push('['+label+']');
- cenas.push({inicio:segundos(offset),fim:segundos(offset+fps),pausaCapitulo:true});offset+=fps;
+ const label='a'+labels.length;filters.push('anullsrc=r=48000:cl=stereo,atrim=end_sample='+Math.round(segundos(pausaFrames)*48000)+','+normal+'['+label+']');labels.push('['+label+']');
+ cenas.push({inicio:segundos(offset),fim:segundos(offset+pausaFrames),pausaCapitulo:true});offset+=pausaFrames;
 }
 for(const [i,x] of sources.entries()){
  const {cap,sb,local}=x;
@@ -49,8 +55,8 @@ for(const [i,x] of sources.entries()){
   const c=structuredClone(c0);c.inicio=segundos(offset)+c0.inicio/factor;c.fim=segundos(offset)+c0.fim/factor;
   if(j===0){c.inicio=segundos(offset);c.fadeInicioCapitulo=.3;}
   if(j===sb.cenas.length-1){c.fim=segundos(offset+bodyFrames);c.fadeFinalCapitulo=.35;}
-  c.tituloCapitulo=sb.titulo;const a=c.hibrido;
-  if(a){for(const k of ['arte','foto'])if(a[k])a[k]=rel(a[k]);a.alternativas=(a.alternativas||[]).map(rel);for(const p of a.planos||[])for(const k of ['arte','documento','ilustracao'])if(p[k])p[k]=rel(p[k]);}
+  c.tituloCapitulo=sb.titulo;c.slugCapitulo=cap.slug;const a=c.hibrido;
+  if(a){for(const k of ['arte','foto'])if(a[k])a[k]=rel(a[k]);a.alternativas=(a.alternativas||[]).map(rel);a.fallbackCapitulo=x.fallbackCapitulo.map(rel);for(const p of a.planos||[])for(const k of ['arte','documento','ilustracao'])if(p[k])p[k]=rel(p[k]);}
   cenas.push(c);
  }
  offset+=bodyFrames;
@@ -62,4 +68,4 @@ execFileSync('ffmpeg',['-y','-v','error',...inputs,'-filter_complex',filters.joi
 fs.renameSync(tmp,path.join(out,'narracao.mp3'));
 fs.writeFileSync(path.join(out,'creditos.json'),JSON.stringify(credits,null,2));
 fs.writeFileSync(path.join(out,'storyboard.json'),JSON.stringify({versao:4,motor:'stickman',titulo:'ACIDENTES EM CAVERNAS',formato:{largura:1920,altura:1080,fps},duracao:duration,audio:'narracao.mp3',legendas:{ativo:false},visualEstrito:true,visualCinema:true,fontesVisuais:'creditos.json',cenas},null,2));
-console.log('Vídeo unificado: '+duration.toFixed(2)+' segundos; fator de voz '+factor.toFixed(3)+'; 3 pausas de 1 segundo.');
+console.log('Vídeo unificado: '+duration.toFixed(2)+' segundos; fator de voz '+factor.toFixed(3)+'; 3 pausas de 0,5 segundo.');
