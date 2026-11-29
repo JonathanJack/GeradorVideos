@@ -9,3 +9,7 @@ Para baixar fontes reais: `node tools/stickman-documentos.mjs projects/floyd-col
 Após autorização para gastar créditos, gere as três vozes com tools/voz.mjs, que alinha automaticamente. Se necessário, alinhe Nutty Putty com tools/stickman-cenas-alinhar.mjs. Em seguida `node tools/cavernas-montar.mjs`, `npm run preview`, abra `http://localhost:5173/engine/player.html?projeto=projects/acidentes-cavernas`. O montador preserva as vozes, e só ajusta moderadamente o tempo de áudio/visual caso a duração bruta fique fora de 10:30–10:50. Requer FFmpeg. Se a diferença for grande, ele interrompe em vez de distorcer a voz.
 
 Render: `node tools/render.mjs projects/acidentes-cavernas`.
+
+## Aberturas cinematográficas
+
+Com os quatro áudios principais prontos, rode `node tools/cavernas-aberturas.mjs` (usa a voz de cada capítulo e reaproveita as aberturas já válidas). Depois rode `node tools/cavernas-montar.mjs` e `npm run preview`. Há uma pausa de um segundo entre capítulos, preservada mesmo se a velocidade dos áudios principais for ajustada. Os créditos das ilustrações ficam na documentação/descrição, não na tela.
