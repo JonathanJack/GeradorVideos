@@ -1,0 +1,224 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "NEIL MOSS — PEAK CAVERN",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 130,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 13.558,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Derbyshire, 1959",
+        "planos": [
+          {
+            "documento": "assets/paisagem.jpg",
+            "subtitulo": "Castleton • vista da região",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/historica.jpg",
+            "subtitulo": "Vista histórica de Peak Cavern",
+            "movimento": "out"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 13.558,
+      "fim": 27.116,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O estudante",
+        "planos": [
+          {
+            "documento": "assets/entrada.jpg",
+            "subtitulo": "Peak Cavern • entrada, fotografia posterior",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/neil-006.png",
+            "subtitulo": "O estudante",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 27.116,
+      "fim": 39.478,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A passagem estreita",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-002.png",
+            "subtitulo": "A passagem estreita",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 39.478,
+      "fim": 51.84,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A mobilização",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-001.png",
+            "subtitulo": "A mobilização",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 51.84,
+      "fim": 65.398,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um perigo invisível",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-007.png",
+            "subtitulo": "Um perigo invisível",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 65.398,
+      "fim": 78.159,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "As dificuldades aumentam",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-005.png",
+            "subtitulo": "As dificuldades aumentam",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 78.159,
+      "fim": 90.521,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Recursos e apoio",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-008.png",
+            "subtitulo": "Recursos e apoio",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 90.521,
+      "fim": 102.085,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A decisão",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-009.png",
+            "subtitulo": "A decisão",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 102.085,
+      "fim": 115.643,
+      "cenario": "vazio",
+      "frases": [
+        9
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A memória",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/neil-010.png",
+            "subtitulo": "A memória",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 115.643,
+      "fim": 130,
+      "cenario": "vazio",
+      "frases": [
+        10
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma lição para os resgates",
+        "planos": [
+          {
+            "documento": "assets/interior.jpg",
+            "subtitulo": "Interior de Peak Cavern • fotografia posterior",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/neil-003.png",
+            "subtitulo": "Uma lição para os resgates",
+            "movimento": "in"
+          }
+        ]
+      }
+    }
+  ]
+}

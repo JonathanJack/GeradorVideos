@@ -1,0 +1,15 @@
+// Une os capítulos já narrados sem regenerar o áudio de Nutty Putty.
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+const slugs=['nutty-putty-hibrido-v2','floyd-collins','neil-moss','tham-luang'];
+const out=path.resolve('projects/acidentes-cavernas');fs.mkdirSync(out,{recursive:true});
+const read=(root,f)=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
+const inputs=[],filters=[],cenas=[],credits={};let offset=0;
+for(const [i,slug] of slugs.entries()){const root=path.resolve('projects',slug),sb=read(root,'storyboard.json'),voz=read(root,'voz.json');if(slug==='nutty-putty-hibrido-v2'&&voz.palavras>600)throw Error('Nutty Putty ainda usa a narração antiga de 791 palavras. Gere a versão reduzida antes de montar.');if(!sb.audio||!fs.existsSync(path.join(root,sb.audio))||Math.abs(sb.duracao-voz.duracao)>.1)throw Error('Narração não alinhada: '+slug);const rel=f=>f?'../'+slug+'/'+f:undefined;let local={};try{local=read(root,'assets/creditos.json')}catch{}for(const [f,v] of Object.entries(local))credits[rel(f)]=v;inputs.push('-i',path.join(root,sb.audio));filters.push('['+i+':a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asetpts=N/SR/TB,apad,atrim=duration='+sb.duracao+'[a'+i+']');for(const c0 of sb.cenas){const c=structuredClone(c0);c.inicio+=offset;c.fim+=offset;c.tituloCapitulo=sb.titulo;const a=c.hibrido;for(const k of ['arte','foto'])if(a[k])a[k]=rel(a[k]);a.alternativas=(a.alternativas||[]).map(rel);for(const p of a.planos||[])for(const k of ['arte','documento','ilustracao'])if(p[k])p[k]=rel(p[k]);cenas.push(c);}offset+=sb.duracao;}
+const target=640;const factor=offset>=630&&offset<=650?1:offset/target;if(factor<.85||factor>1.15)throw Error('Duração bruta '+offset.toFixed(1)+'s; ajuste os roteiros antes de comprimir ou esticar demais a voz.');
+if(factor!==1)for(const c of cenas){c.inicio/=factor;c.fim/=factor;}
+filters.push(slugs.map((_,i)=>'[a'+i+']').join('')+'concat=n='+slugs.length+':v=0:a=1'+(factor!==1?',atempo='+factor:'')+'[final]');
+const duration=Math.ceil(offset/factor*30)/30;cenas.at(-1).fim=duration;
+execFileSync('ffmpeg',['-y','-v','error',...inputs,'-filter_complex',filters.join(';'),'-map','[final]','-c:a','libmp3lame','-b:a','192k',path.join(out,'narracao.mp3')],{stdio:'inherit'});
+fs.writeFileSync(path.join(out,'creditos.json'),JSON.stringify(credits,null,2));fs.writeFileSync(path.join(out,'storyboard.json'),JSON.stringify({versao:3,motor:'stickman',titulo:'ACIDENTES EM CAVERNAS',formato:{largura:1920,altura:1080,fps:30},duracao:duration,audio:'narracao.mp3',legendas:{ativo:false},visualEstrito:true,visualCinema:true,fontesVisuais:'creditos.json',cenas},null,2));console.log('Vídeo unificado: '+duration.toFixed(2)+' segundos; fator de voz '+factor.toFixed(3));

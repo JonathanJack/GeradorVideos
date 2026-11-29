@@ -1,0 +1,224 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "FLOYD COLLINS — SAND CAVE",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 145,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 15.379,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Kentucky, 1925",
+        "planos": [
+          {
+            "documento": "assets/entrada.jpg",
+            "subtitulo": "Sand Cave • fotografia posterior",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/retrato.jpg",
+            "subtitulo": "Retrato histórico de Floyd Collins",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/floyd-001.png",
+            "subtitulo": "Kentucky, 1925",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 15.379,
+      "fim": 29,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um explorador experiente",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-002.png",
+            "subtitulo": "Um explorador experiente",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 29,
+      "fim": 42.621,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O acidente",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-003.png",
+            "subtitulo": "O acidente",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 42.621,
+      "fim": 56.682,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Primeiros esforços",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-005.png",
+            "subtitulo": "Primeiros esforços",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 56.682,
+      "fim": 71.182,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um jornalista no subterrâneo",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-004.png",
+            "subtitulo": "Um jornalista no subterrâneo",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 71.182,
+      "fim": 86.561,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A imprensa e o público",
+        "planos": [
+          {
+            "documento": "assets/multidao.jpg",
+            "subtitulo": "Pessoas reunidas durante o caso de 1925",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/floyd-008.png",
+            "subtitulo": "A imprensa e o público",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 86.561,
+      "fim": 101.061,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A escavação",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-006.png",
+            "subtitulo": "A escavação",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 101.061,
+      "fim": 116,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma longa espera",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-009.png",
+            "subtitulo": "Uma longa espera",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 116,
+      "fim": 129.621,
+      "cenario": "vazio",
+      "frases": [
+        9
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O desfecho",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/floyd-010.png",
+            "subtitulo": "O desfecho",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 129.621,
+      "fim": 145,
+      "cenario": "vazio",
+      "frases": [
+        10
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Legado",
+        "planos": [
+          {
+            "documento": "assets/marcador.jpg",
+            "subtitulo": "Marcador histórico • fotografia posterior",
+            "movimento": "out"
+          }
+        ]
+      }
+    }
+  ]
+}

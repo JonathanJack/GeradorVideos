@@ -1,0 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const slugs=['floyd-collins','neil-moss','tham-luang'];
+let missing=0;
+for(const slug of slugs){const root=path.join('projects',slug);const sb=JSON.parse(fs.readFileSync(path.join(root,'storyboard.json'),'utf8'));const required=new Set(sb.cenas.flatMap(s=>s.hibrido.planos.map(p=>p.ilustracao).filter(Boolean)));let credits={};try{credits=JSON.parse(fs.readFileSync(path.join(root,'assets','creditos.json'),'utf8'));}catch{}const docs=new Set(sb.cenas.flatMap(s=>s.hibrido.planos.map(p=>p.documento).filter(Boolean)));for(const f of required){if(!fs.existsSync(path.join(root,f))){console.error('FALTA',path.join(root,f));missing++;}}for(const f of docs)if(!fs.existsSync(path.join(root,f))||!credits[f])console.warn('DOCUMENTO PENDENTE',path.join(root,f));for(const s of sb.cenas){if(!s.hibrido.planos.some(p=>p.ilustracao&&fs.existsSync(path.join(root,p.ilustracao))||p.documento&&credits[p.documento]&&fs.existsSync(path.join(root,p.documento)))){console.error('SEM VISUAL',slug,s.hibrido.subtitulo);missing++;}}console.log(slug,required.size,'ilustrações previstas;',docs.size,'documentos previstos');}
+if(missing){console.error('Corrija os arquivos ausentes antes de gerar.');process.exitCode=1;}else console.log('Validação concluída.');

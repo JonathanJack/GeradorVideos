@@ -1,0 +1,224 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "THAM LUANG — TAILÂNDIA",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 145,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 15.285,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Tailândia, 2018",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-011.png",
+            "subtitulo": "Tailândia, 2018",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 15.285,
+      "fim": 30.57,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A inundação",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-001.png",
+            "subtitulo": "A inundação",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 30.57,
+      "fim": 42.963,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A busca",
+        "planos": [
+          {
+            "documento": "assets/equipamento.jpg",
+            "subtitulo": "Equipamentos e equipes • junho de 2018",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/tham-002.png",
+            "subtitulo": "A busca",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 42.963,
+      "fim": 56.595,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma missão internacional",
+        "planos": [
+          {
+            "documento": "assets/mergulhadores.jpg",
+            "subtitulo": "Mergulhadores preparando equipamentos • julho de 2018",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/tham-007.png",
+            "subtitulo": "Uma missão internacional",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 56.595,
+      "fim": 71.88,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Encontrados vivos",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-004.png",
+            "subtitulo": "Encontrados vivos",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 71.88,
+      "fim": 85.512,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O desafio da retirada",
+        "planos": [
+          {
+            "documento": "assets/mapa.png",
+            "subtitulo": "Mapa publicado da operação • reconstrução cartográfica",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/tham-009.png",
+            "subtitulo": "O desafio da retirada",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 85.512,
+      "fim": 100.384,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma perda durante a missão",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-005.png",
+            "subtitulo": "Uma perda durante a missão",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 100.384,
+      "fim": 113.603,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O plano de resgate",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-006.png",
+            "subtitulo": "O plano de resgate",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 113.603,
+      "fim": 129.301,
+      "cenario": "vazio",
+      "frases": [
+        9
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Todos de volta",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/tham-010.png",
+            "subtitulo": "Todos de volta",
+            "movimento": "in"
+          }
+        ]
+      }
+    },
+    {
+      "inicio": 129.301,
+      "fim": 145,
+      "cenario": "vazio",
+      "frases": [
+        10
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O que essas histórias ensinam",
+        "planos": [
+          {
+            "documento": "assets/campanha.jpg",
+            "subtitulo": "Tham Luang • registro visual da operação",
+            "movimento": "out"
+          }
+        ]
+      }
+    }
+  ]
+}

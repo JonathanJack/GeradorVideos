@@ -1,0 +1,11 @@
+# Documentário: acidentes em cavernas
+
+Copie apenas os PNGs numerados dos ZIPs para `projects/floyd-collins/assets/geradas`, `projects/neil-moss/assets/geradas` e `projects/tham-luang/assets/geradas`. Preserve Nutty Putty. Não use os ZIPs antigos incompletos.
+
+Os três roteiros estão escritos e os planos vinculados aos parágrafos. Não há narração nova no Git. O alinhamento exato acontece depois de gerar a voz. Alguns PNGs não foram selecionados por representarem cenas historicamente incorretas (Floyd 007; Tham 003, 008 e 012). As outras ilustrações são aproximações artísticas, não documentação.
+
+Para baixar fontes reais: `node tools/stickman-documentos.mjs projects/floyd-collins` (repita para neil-moss e tham-luang). Depois rode `node tools/cavernas-validar.mjs`. Se uma cena documental não tiver imagem, corrija antes de gerar.
+
+Após autorização para gastar créditos, gere as três vozes com tools/voz.mjs, que alinha automaticamente. Se necessário, alinhe Nutty Putty com tools/stickman-cenas-alinhar.mjs. Em seguida `node tools/cavernas-montar.mjs`, `npm run preview`, abra `http://localhost:5173/engine/player.html?projeto=projects/acidentes-cavernas`. O montador preserva as vozes, e só ajusta moderadamente o tempo de áudio/visual caso a duração bruta fique fora de 10:30–10:50. Requer FFmpeg. Se a diferença for grande, ele interrompe em vez de distorcer a voz.
+
+Render: `node tools/render.mjs projects/acidentes-cavernas`.
