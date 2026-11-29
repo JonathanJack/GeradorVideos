@@ -1,6 +1,6 @@
 ﻿// Exportação do player 3D existente via Chrome/Edge e FFmpeg.
 // node tools/render.mjs projects/<nome> [--previa | --quadros | --capa T]
-//     [--de S --ate S] [--legendas] [--cpu] [--saida arquivo.mp4]
+//     [--de S --ate S] [--legendas] [--cpu] [--720p] [--saida arquivo.mp4]
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +17,7 @@ import { gerarSrt, validarPalavras } from './legendas.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const opcoesValor = new Set(['--saida', '--capa', '--de', '--ate']);
-const opcoesFlag = new Set(['--previa', '--quadros', '--cpu', '--legendas']);
+const opcoesFlag = new Set(['--previa', '--quadros', '--cpu', '--legendas', '--720p']);
 
 function lerArgumentos(args) {
   const opcoes = {};
@@ -31,7 +31,7 @@ function lerArgumentos(args) {
     else if (arg.startsWith('--') || opcoes.projeto) throw new Error(`Argumento inválido: "${arg}".`);
     else opcoes.projeto = arg;
   }
-  if (!opcoes.projeto) throw new Error('Uso: node tools/render.mjs projects/<nome> [--previa | --quadros | --capa T] [--de S --ate S] [--legendas] [--cpu] [--saida arquivo.mp4]');
+  if (!opcoes.projeto) throw new Error('Uso: node tools/render.mjs projects/<nome> [--previa | --quadros | --capa T] [--de S --ate S] [--legendas] [--cpu] [--720p] [--saida arquivo.mp4]');
   return opcoes;
 }
 
@@ -81,6 +81,13 @@ async function codificar(page, params, audio, saida) {
   }
 }
 
+function dimensoesRender(largura,altura,previa,hd){
+ if(![largura,altura].every(n=>Number.isInteger(n)&&n>0))throw new Error('Confira as dimensões do storyboard.');
+ // Limita o lado menor a 720px, preservando a proporção e sem ampliar fontes menores.
+ const escala=hd?Math.min(1,720/Math.min(largura,altura)):previa?.5:1;
+ return {W:Math.max(2,Math.round(largura*escala/2)*2),H:Math.max(2,Math.round(altura*escala/2)*2)};
+}
+
 async function main() {
   const opcoes = lerArgumentos(process.argv.slice(2));
   const pasta = path.resolve(raiz, opcoes.projeto);
@@ -94,12 +101,12 @@ async function main() {
   }
 
   const { previa, cpu } = opcoes;
-  const escala = previa ? 0.5 : 1;
+  const hd = !!opcoes['720p'];
+  if(hd && previa) throw new Error('Escolha --720p ou --previa, não ambos.');
   const largura = sb.formato?.largura ?? 1080;
   const altura = sb.formato?.altura ?? 1920;
   const fpsOriginal = sb.formato?.fps ?? 30;
-  const W = Math.round(largura * escala);
-  const H = Math.round(altura * escala);
+  const {W,H} = dimensoesRender(largura,altura,previa,hd);
   const fps = previa ? Math.min(fpsOriginal, 24) : fpsOriginal;
   const capa = opcoes.capa === undefined ? undefined : Number(opcoes.capa);
   const quadros = capa === undefined && opcoes.quadros;
@@ -183,7 +190,7 @@ async function main() {
       return;
     }
 
-    const saida = opcoes.saida || path.join(saidaDir, previa ? 'previa.mp4' : 'video.mp4');
+    const saida = opcoes.saida || path.join(saidaDir, previa ? 'previa.mp4' : hd ? 'video-720p.mp4' : 'video.mp4');
     const parcial = arquivoParcial(saida);
     temporarios.push(parcial);
     if (srt !== undefined) {

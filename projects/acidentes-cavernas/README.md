@@ -15,3 +15,5 @@ Render: `node tools/render.mjs projects/acidentes-cavernas`.
 Com os quatro áudios principais prontos, rode `node tools/cavernas-aberturas.mjs` (usa a voz de cada capítulo e reaproveita as aberturas já válidas). Depois rode `node tools/cavernas-montar.mjs` e `npm run preview`. Há uma pausa de meio segundo entre capítulos, preservada mesmo se a velocidade dos áudios principais for ajustada. Os créditos das ilustrações ficam na documentação/descrição, não na tela.
 
 Se uma cena ficar sem mídia, o player usa outra ilustração aprovada do mesmo capítulo, priorizando imagens ainda não utilizadas e cenas próximas. Não inclui os PNGs excluídos historicamente. Se todas as imagens de um capítulo estiverem ausentes ou ilegíveis, a montagem/player interrompe com diagnóstico, em vez de produzir um vídeo com telas de erro.
+
+Exportação HD a 30 FPS: `node tools/render.mjs projects/acidentes-cavernas --720p`. Captura e codificação diretamente em 1280×720, sem reduzir FPS. Sem a opção, permanece a resolução original.
