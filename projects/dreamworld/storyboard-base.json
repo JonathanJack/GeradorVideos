@@ -1,0 +1,268 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "THUNDER RIVER RAPIDS — 2016",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 144,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 18.278637770897834,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma atração familiar",
+        "planos": [
+          {
+            "documento": "assets/real-03.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-05.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-005-operacao-generica.png",
+            "subtitulo": "Uma atração familiar",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png",
+            "subtitulo": "Uma atração familiar",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-005-operacao-generica.png",
+          "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 18.278637770897834,
+      "fim": 34.77399380804954,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A água e o retorno",
+        "planos": [
+          {
+            "documento": "assets/real-01.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-02.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "A água e o retorno",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-005-operacao-generica.png",
+            "subtitulo": "A água e o retorno",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+          "assets/geradas/dreamworld-005-operacao-generica.png"
+        ]
+      }
+    },
+    {
+      "inicio": 34.77399380804954,
+      "fim": 53.49845201238391,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O nível da água",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "O nível da água",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png",
+            "subtitulo": "O nível da água",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+          "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 53.49845201238391,
+      "fim": 71.3312693498452,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O acidente",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "O acidente",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-005-operacao-generica.png",
+            "subtitulo": "O acidente",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+          "assets/geradas/dreamworld-005-operacao-generica.png"
+        ]
+      }
+    },
+    {
+      "inicio": 71.3312693498452,
+      "fim": 88.71826625386997,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A investigação",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "A investigação",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-005-operacao-generica.png",
+            "subtitulo": "A investigação",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+          "assets/geradas/dreamworld-005-operacao-generica.png"
+        ]
+      }
+    },
+    {
+      "inicio": 88.71826625386997,
+      "fim": 105.6594427244582,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "As conclusões",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "As conclusões",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png",
+            "subtitulo": "As conclusões",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+          "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 105.6594427244582,
+      "fim": 123.4922600619195,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Além dos operadores",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/dreamworld-005-operacao-generica.png",
+            "subtitulo": "Além dos operadores",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png",
+            "subtitulo": "Além dos operadores",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-005-operacao-generica.png",
+          "assets/geradas/dreamworld-007-esteira-conceitual-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 123.4922600619195,
+      "fim": 144,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "As pessoas por trás do caso",
+        "planos": [
+          {
+            "documento": "assets/real-04.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-008-homenagem-simbolica-prancha.png",
+            "subtitulo": "As pessoas por trás do caso",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png",
+            "subtitulo": "As pessoas por trás do caso",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/dreamworld-008-homenagem-simbolica-prancha.png",
+          "assets/geradas/dreamworld-006-boia-em-operacao-prancha.png"
+        ]
+      }
+    }
+  ]
+}

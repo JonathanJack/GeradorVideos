@@ -1,0 +1,274 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "VERRÜCKT — 2016",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 146,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 16.46951219512195,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um recorde de altura",
+        "planos": [
+          {
+            "documento": "assets/real-01.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-005-entrada-prancha.png",
+            "subtitulo": "Um recorde de altura",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-007-visitantes-prancha.png",
+            "subtitulo": "Um recorde de altura",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-011-piscina-prancha.png",
+            "subtitulo": "Um recorde de altura",
+            "movimento": "in"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-005-entrada-prancha.png",
+          "assets/geradas/verruckt-007-visitantes-prancha.png",
+          "assets/geradas/verruckt-011-piscina-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 16.46951219512195,
+      "fim": 32.048780487804876,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma descida diferente",
+        "planos": [
+          {
+            "documento": "assets/real-02.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-03.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-006-torre-prancha.png",
+            "subtitulo": "Uma descida diferente",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-008-vista-lateral-prancha.png",
+            "subtitulo": "Uma descida diferente",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-006-torre-prancha.png",
+          "assets/geradas/verruckt-008-vista-lateral-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 32.048780487804876,
+      "fim": 48.073170731707314,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O percurso",
+        "planos": [
+          {
+            "documento": "assets/real-04.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-009-escadaria-prancha.png",
+            "subtitulo": "O percurso",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-010-boia-vazia-prancha.png",
+            "subtitulo": "O percurso",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-009-escadaria-prancha.png",
+          "assets/geradas/verruckt-010-boia-vazia-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 48.073170731707314,
+      "fim": 67.21341463414635,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O dia do acidente",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/verruckt-007-visitantes-prancha.png",
+            "subtitulo": "O dia do acidente",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-010-boia-vazia-prancha.png",
+            "subtitulo": "O dia do acidente",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-007-visitantes-prancha.png",
+          "assets/geradas/verruckt-010-boia-vazia-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 67.21341463414635,
+      "fim": 86.35365853658537,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A boia saiu do percurso previsto",
+        "planos": [
+          {
+            "documento": "assets/real-05.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-012-rede-protecao-prancha.png",
+            "subtitulo": "A boia saiu do percurso previsto",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-008-vista-lateral-prancha.png",
+            "subtitulo": "A boia saiu do percurso previsto",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-012-rede-protecao-prancha.png",
+          "assets/geradas/verruckt-008-vista-lateral-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 86.35365853658537,
+      "fim": 104.15853658536585,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A atração interditada",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/verruckt-013-interdicao-prancha.png",
+            "subtitulo": "A atração interditada",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-014-pericia-conceitual-prancha.png",
+            "subtitulo": "A atração interditada",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-013-interdicao-prancha.png",
+          "assets/geradas/verruckt-014-pericia-conceitual-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 104.15853658536585,
+      "fim": 127.30487804878048,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O processo judicial",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/verruckt-014-pericia-conceitual-prancha.png",
+            "subtitulo": "O processo judicial",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-013-interdicao-prancha.png",
+            "subtitulo": "O processo judicial",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-014-pericia-conceitual-prancha.png",
+          "assets/geradas/verruckt-013-interdicao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 127.30487804878048,
+      "fim": 146,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O fim do recorde",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/verruckt-015-desmontagem-prancha.png",
+            "subtitulo": "O fim do recorde",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/verruckt-006-torre-prancha.png",
+            "subtitulo": "O fim do recorde",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/verruckt-015-desmontagem-prancha.png",
+          "assets/geradas/verruckt-006-torre-prancha.png"
+        ]
+      }
+    }
+  ]
+}

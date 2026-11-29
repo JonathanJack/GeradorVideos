@@ -1,0 +1,274 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "LA TOUR EIFFEL — 2012",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 148,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 21.397590361445783,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um passeio no interior paulista",
+        "planos": [
+          {
+            "documento": "assets/real-03.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-04.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-005-entrada-prancha.png",
+            "subtitulo": "Um passeio no interior paulista",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-014-entrada-generica.png",
+            "subtitulo": "Um passeio no interior paulista",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-005-entrada-prancha.png",
+          "assets/geradas/hopi-014-entrada-generica.png"
+        ]
+      }
+    },
+    {
+      "inicio": 21.397590361445783,
+      "fim": 38.33734939759036,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A torre",
+        "planos": [
+          {
+            "documento": "assets/real-01.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-02.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-006-torre-prancha.png",
+            "subtitulo": "A torre",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-010-vista-aerea-prancha.png",
+            "subtitulo": "A torre",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-006-torre-prancha.png",
+          "assets/geradas/hopi-010-vista-aerea-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 38.33734939759036,
+      "fim": 56.614457831325296,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A confiança no equipamento",
+        "planos": [
+          {
+            "documento": "assets/real-05.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-007-fila-prancha.png",
+            "subtitulo": "A confiança no equipamento",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-008-assentos-prancha.png",
+            "subtitulo": "A confiança no equipamento",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-013-passeio-generico.png",
+            "subtitulo": "A confiança no equipamento",
+            "movimento": "in"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-007-fila-prancha.png",
+          "assets/geradas/hopi-008-assentos-prancha.png",
+          "assets/geradas/hopi-013-passeio-generico.png"
+        ]
+      }
+    },
+    {
+      "inicio": 56.614457831325296,
+      "fim": 73.55421686746988,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Um lugar que deveria estar vazio",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/hopi-008-assentos-prancha.png",
+            "subtitulo": "Um lugar que deveria estar vazio",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-009-manutencao-prancha.png",
+            "subtitulo": "Um lugar que deveria estar vazio",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-008-assentos-prancha.png",
+          "assets/geradas/hopi-009-manutencao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 73.55421686746988,
+      "fim": 90.49397590361446,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O acidente",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/hopi-010-vista-aerea-prancha.png",
+            "subtitulo": "O acidente",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-006-torre-prancha.png",
+            "subtitulo": "O acidente",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-010-vista-aerea-prancha.png",
+          "assets/geradas/hopi-006-torre-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 90.49397590361446,
+      "fim": 107.43373493975903,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma investigação decisiva",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/hopi-011-investigacao-prancha.png",
+            "subtitulo": "Uma investigação decisiva",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-009-manutencao-prancha.png",
+            "subtitulo": "Uma investigação decisiva",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-011-investigacao-prancha.png",
+          "assets/geradas/hopi-009-manutencao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 107.43373493975903,
+      "fim": 126.1566265060241,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "As consequências",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/hopi-012-parque-vazio-prancha.png",
+            "subtitulo": "As consequências",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-011-investigacao-prancha.png",
+            "subtitulo": "As consequências",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-012-parque-vazio-prancha.png",
+          "assets/geradas/hopi-011-investigacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 126.1566265060241,
+      "fim": 148,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A lição",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/hopi-015-visitantes-genericos.png",
+            "subtitulo": "A lição",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/hopi-012-parque-vazio-prancha.png",
+            "subtitulo": "A lição",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/hopi-015-visitantes-genericos.png",
+          "assets/geradas/hopi-012-parque-vazio-prancha.png"
+        ]
+      }
+    }
+  ]
+}

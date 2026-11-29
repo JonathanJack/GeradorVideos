@@ -1,0 +1,268 @@
+{
+  "versao": 3,
+  "motor": "stickman",
+  "titulo": "THE SMILER — 2015",
+  "formato": {
+    "largura": 1920,
+    "altura": 1080,
+    "fps": 30
+  },
+  "duracao": 138,
+  "legendas": {
+    "ativo": false
+  },
+  "visualEstrito": true,
+  "visualCinema": true,
+  "fontesVisuais": "assets/creditos.json",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 16.025806451612905,
+      "cenario": "vazio",
+      "frases": [
+        1
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Uma montanha-russa famosa",
+        "planos": [
+          {
+            "documento": "assets/real-01.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-02.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "Uma montanha-russa famosa",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "Uma montanha-russa famosa",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 16.025806451612905,
+      "fim": 31.60645161290323,
+      "cenario": "vazio",
+      "frases": [
+        2
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "Trens na mesma pista",
+        "planos": [
+          {
+            "documento": "assets/real-03.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "documento": "assets/real-04.jpg",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "Trens na mesma pista",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "Trens na mesma pista",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 31.60645161290323,
+      "fim": 49.41290322580645,
+      "cenario": "vazio",
+      "frases": [
+        3
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O dia da colisão",
+        "planos": [
+          {
+            "documento": "assets/real-05.png",
+            "subtitulo": "Vista documental da atração ou do parque",
+            "movimento": "out"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "O dia da colisão",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "O dia da colisão",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 49.41290322580645,
+      "fim": 63.65806451612903,
+      "cenario": "vazio",
+      "frases": [
+        4
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O impacto",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "O impacto",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "O impacto",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 63.65806451612903,
+      "fim": 81.90967741935484,
+      "cenario": "vazio",
+      "frases": [
+        5
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O atendimento",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/smiler-007-socorro-generico-prancha.png",
+            "subtitulo": "O atendimento",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "O atendimento",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-007-socorro-generico-prancha.png",
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 81.90967741935484,
+      "fim": 99.27096774193548,
+      "cenario": "vazio",
+      "frases": [
+        6
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O que a perícia encontrou",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/smiler-001.png",
+            "subtitulo": "O que a perícia encontrou",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "O que a perícia encontrou",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-001.png",
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png"
+        ]
+      }
+    },
+    {
+      "inicio": 99.27096774193548,
+      "fim": 117.0774193548387,
+      "cenario": "vazio",
+      "frases": [
+        7
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "A responsabilidade",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "A responsabilidade",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-001.png",
+            "subtitulo": "A responsabilidade",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+          "assets/geradas/smiler-001.png"
+        ]
+      }
+    },
+    {
+      "inicio": 117.0774193548387,
+      "fim": 138,
+      "cenario": "vazio",
+      "frases": [
+        8
+      ],
+      "hibrido": {
+        "tipo": "documental",
+        "subtitulo": "O que os quatro casos ensinam",
+        "planos": [
+          {
+            "ilustracao": "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+            "subtitulo": "O que os quatro casos ensinam",
+            "movimento": "in"
+          },
+          {
+            "ilustracao": "assets/geradas/smiler-005-fachada-atracao-prancha.png",
+            "subtitulo": "O que os quatro casos ensinam",
+            "movimento": "out"
+          }
+        ],
+        "alternativas": [
+          "assets/geradas/smiler-006-trem-em-operacao-prancha.png",
+          "assets/geradas/smiler-005-fachada-atracao-prancha.png"
+        ]
+      }
+    }
+  ]
+}
